@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $P'$ jest symetryczny do punktu $P=(-4,7)$ względem osi $Oy$. Punkt $P'$ ma współrzędne",
+  "options": [
+    "$(-4,-7)$",
+    "$(4,7)$",
+    "$(4,-7)$",
+    "$(7,-4)$"
+  ],
+  "answer": 1,
+  "solution": "Symetria względem osi $Oy$ zmienia znak pierwszej współrzędnej, a druga się nie zmienia. Stąd $P'=(4,7)$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-systems-17",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Suma cyfr pewnej liczby dwucyfrowej jest równa $12$. Po przestawieniu jej cyfr otrzymujemy liczbę o $18$ większą od początkowej.",
+  "blanks": [
+    {
+      "text": "Początkowa liczba to",
+      "answers": [
+        "57"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza cyfrę dziesiątek, a $y$ – cyfrę jedności. Wtedy $x+y=12$ oraz $10y+x=10x+y+18$, czyli $y-x=2$. Stąd $y=7$ i $x=5$, więc szukana liczba to $57$."
+}

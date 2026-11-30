@@ -1,0 +1,17 @@
+{
+  "id": "mathness-combinatorics-24",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Z cyfr $1$, $2$ i $3$ tworzymy liczby trzycyfrowe. W każdej liczbie każda z tych cyfr występuje dokładnie raz. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Można w ten sposób utworzyć dokładnie $6$ liczb.",
+      "answer": true
+    },
+    {
+      "text": "Dokładnie $3$ z utworzonych liczb są parzyste.",
+      "answer": false
+    }
+  ],
+  "solution": "Liczb jest $3\\cdot 2\\cdot 1=6$. Parzyste są te, w których cyfrą jedności jest $2$, czyli tylko $132$ i $312$."
+}

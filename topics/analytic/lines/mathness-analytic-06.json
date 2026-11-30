@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ prosta przechodząca przez punkty $(0,3)$ oraz $(2,7)$ ma równanie",
+  "options": [
+    "$y=2x+3$",
+    "$y=\\frac{1}{2}x+3$",
+    "$y=3x+2$",
+    "$y=2x+7$"
+  ],
+  "answer": 0,
+  "solution": "Współczynnik kierunkowy jest równy $\\frac{7-3}{2-0}=2$. Punkt $(0,3)$ leży na osi $Oy$, więc wyraz wolny jest równy $3$."
+}

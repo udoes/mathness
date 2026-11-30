@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-09",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Trójmian $x^2-7x+12$ jest równy iloczynowi",
+  "options": [
+    "$(x+3)(x+4)$",
+    "$(x-3)(x-4)$",
+    "$(x-2)(x-6)$",
+    "$(x-1)(x-12)$"
+  ],
+  "answer": 1,
+  "solution": "Szukamy liczb o sumie $7$ i iloczynie $12$. Są to $3$ i $4$, więc $x^2-7x+12=(x-3)(x-4)$."
+}

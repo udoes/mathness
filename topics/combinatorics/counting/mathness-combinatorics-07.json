@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-07",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pan Jan ma $8$ koszul i $3$ krawaty. Zawsze zakłada jedną koszulę, a do tego jeden krawat albo żaden.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych zestawów jest równa",
+      "answers": [
+        "32"
+      ]
+    }
+  ],
+  "solution": "Koszulę można wybrać na $8$ sposobów. Krawat można wybrać na $3$ sposoby albo go nie założyć, czyli są $4$ możliwości. Razem jest $8\\cdot 4=32$ zestawów."
+}

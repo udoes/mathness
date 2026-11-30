@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-06",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pewien graniastosłup ma $24$ krawędzie.",
+  "blanks": [
+    {
+      "text": "Liczba wierzchołków tego graniastosłupa jest równa",
+      "answers": [
+        "16"
+      ]
+    }
+  ],
+  "solution": "Graniastosłup o podstawie $n$-kąta ma $3n$ krawędzi i $2n$ wierzchołków. Stąd $n=8$, więc ma $16$ wierzchołków."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdej liczby rzeczywistej $x$ wyrażenie $x^3-9x$ jest równe",
+  "options": [
+    "$x(x-3)^2$",
+    "$x^2(x-9)$",
+    "$(x-3)(x^2+3)$",
+    "$x(x-3)(x+3)$"
+  ],
+  "answer": 3,
+  "solution": "Wyłączamy $x$ przed nawias: $x(x^2-9)$, a potem stosujemy wzór na różnicę kwadratów: $x(x-3)(x+3)$."
+}

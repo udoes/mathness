@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkty $A=(1,2)$ oraz $C=(5,10)$ są przeciwległymi wierzchołkami kwadratu $ABCD$. Pole tego kwadratu jest równe",
+  "options": [
+    "$4\\sqrt{5}$",
+    "$20$",
+    "$80$",
+    "$40$"
+  ],
+  "answer": 3,
+  "solution": "Przekątna kwadratu spełnia warunek $|AC|^2=4^2+8^2=80$, więc pole jest równe $\\frac{80}{2}=40$."
+}

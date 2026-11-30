@@ -1,0 +1,8 @@
+{
+  "id": "mathness-functions-08",
+  "points": 3,
+  "type": "open",
+  "prompt": "Wykresem funkcji kwadratowej $f$ jest parabola o wierzchołku w punkcie $(2,-9)$, która przechodzi przez punkt $(0,-5)$. Wyznacz wzór funkcji $f$ w postaci kanonicznej oraz jej miejsca zerowe.",
+  "answer": "$f(x)=(x-2)^2-9$, a miejsca zerowe to $-1$ oraz $5$.",
+  "solution": "$f(x)=a(x-2)^2-9$. Z warunku $f(0)=-5$ mamy $4a-9=-5$, więc $a=1$. Z równania $(x-2)^2=9$ otrzymujemy $x-2=3$ lub $x-2=-3$, czyli $x=5$ lub $x=-1$."
+}

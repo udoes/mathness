@@ -1,0 +1,15 @@
+{
+  "id": "mathness-numbers-04",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Liczbę $4^{15}+4^{15}+4^{15}+4^{15}$ zapisano w postaci potęgi liczby $2$.",
+  "blanks": [
+    {
+      "text": "Wykładnik tej potęgi jest równy",
+      "answers": [
+        "32"
+      ]
+    }
+  ],
+  "solution": "$4\\cdot 4^{15}=4^{16}=(2^2)^{16}=2^{32}$."
+}

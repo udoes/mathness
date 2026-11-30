@@ -1,0 +1,15 @@
+{
+  "id": "mathness-probability-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Ze zbioru wszystkich liczb naturalnych od $1$ do $30$ losujemy jedną liczbę. Każda liczba ma jednakową szansę wylosowania.",
+  "blanks": [
+    {
+      "text": "Prawdopodobieństwo wylosowania liczby podzielnej przez $4$ jest równe (zapisz ułamek zwykły)",
+      "answers": [
+        "7/30"
+      ]
+    }
+  ],
+  "solution": "Przez $4$ dzielą się liczby $4,8,\\ldots,28$, czyli $7$ liczb. Prawdopodobieństwo jest równe $\\frac{7}{30}$."
+}

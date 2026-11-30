@@ -1,0 +1,15 @@
+{
+  "id": "mathness-numbers-18",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dane są przedziały $A=(-5,6]$ oraz $B=[2,9)$.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich liczb całkowitych należących do zbioru $A\\cap B$ jest równa",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "$A\\cap B=[2,6]$. Do tego przedziału należą liczby całkowite $2$, $3$, $4$, $5$, $6$, czyli $5$ liczb."
+}

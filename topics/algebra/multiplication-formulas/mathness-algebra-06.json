@@ -1,0 +1,17 @@
+{
+  "id": "mathness-algebra-06",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Oceń, czy podana równość jest prawdziwa dla wszystkich liczb rzeczywistych $x$ i $y$.",
+  "statements": [
+    {
+      "text": "$(x+y)^2=x^2+y^2$",
+      "answer": false
+    },
+    {
+      "text": "$(x-y)^2=(y-x)^2$",
+      "answer": true
+    }
+  ],
+  "solution": "Liczby $x-y$ oraz $y-x$ są przeciwne, więc ich kwadraty są równe. Równość $(x+y)^2=x^2+y^2$ jest fałszywa np. dla $x=y=1$: po lewej stronie otrzymujemy $4$, a po prawej $2$."
+}

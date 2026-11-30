@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przekątna prostokąta ma długość $10$ i tworzy z dłuższym bokiem kąt $30^\\circ$. Pole tego prostokąta jest równe",
+  "options": [
+    "$25\\sqrt{3}$",
+    "$25$",
+    "$50\\sqrt{3}$",
+    "$100$"
+  ],
+  "answer": 0,
+  "solution": "Boki prostokąta mają długości $10\\cos 30^\\circ=5\\sqrt{3}$ oraz $10\\sin 30^\\circ=5$. Pole jest równe $25\\sqrt{3}$."
+}

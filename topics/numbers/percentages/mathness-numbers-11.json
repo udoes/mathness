@@ -1,0 +1,16 @@
+{
+  "id": "mathness-numbers-11",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Po obniżce ceny o $15\\%$ kurtka kosztuje $340$ zł.",
+  "blanks": [
+    {
+      "text": "Cena kurtki przed obniżką, w złotych, była równa",
+      "answers": [
+        "400",
+        "400 zł"
+      ]
+    }
+  ],
+  "solution": "Cena po obniżce to $85\\%$ ceny początkowej $x$, więc $0{,}85x=340$ i $x=400$."
+}

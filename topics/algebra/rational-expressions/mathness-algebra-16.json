@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-16",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla $x\\neq 0$ i $x\\neq 3$ wyrażenie $\\frac{x^2-3x}{x^2}\\cdot\\frac{2x}{x-3}$ jest równe",
+  "options": [
+    "$2x$",
+    "$2$",
+    "$\\frac{2}{x}$",
+    "$x-3$"
+  ],
+  "answer": 1,
+  "solution": "$\\frac{x(x-3)}{x^2}\\cdot\\frac{2x}{x-3}=\\frac{2x^2(x-3)}{x^2(x-3)}=2$."
+}

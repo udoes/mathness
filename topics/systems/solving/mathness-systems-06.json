@@ -1,0 +1,8 @@
+{
+  "id": "mathness-systems-06",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozwiąż układ równań\n\n$$\\begin{cases}2(x-1)+y=5\\\\ 3x-(y+2)=6\\end{cases}$$",
+  "answer": "$x=3$ i $y=1$",
+  "solution": "Po uporządkowaniu mamy $2x+y=7$ oraz $3x-y=8$. Dodajemy równania stronami: $5x=15$, więc $x=3$ i $y=1$."
+}

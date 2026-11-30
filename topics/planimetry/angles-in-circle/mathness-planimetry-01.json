@@ -1,0 +1,16 @@
+{
+  "id": "mathness-planimetry-01",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Kąt środkowy oparty na pewnym łuku okręgu ma miarę $124^\\circ$.",
+  "blanks": [
+    {
+      "text": "Miara kąta wpisanego opartego na tym samym łuku, w stopniach, jest równa",
+      "answers": [
+        "62",
+        "62°"
+      ]
+    }
+  ],
+  "solution": "Kąt wpisany jest dwa razy mniejszy od kąta środkowego opartego na tym samym łuku, więc ma miarę $62^\\circ$."
+}

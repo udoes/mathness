@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $(2-\\sqrt{3})^2+4\\sqrt{3}$ jest równa",
+  "options": [
+    "$1$",
+    "$7+8\\sqrt{3}$",
+    "$7$",
+    "$7-4\\sqrt{3}$"
+  ],
+  "answer": 2,
+  "solution": "$(2-\\sqrt{3})^2=4-4\\sqrt{3}+3=7-4\\sqrt{3}$. Po dodaniu $4\\sqrt{3}$ otrzymujemy $7$."
+}

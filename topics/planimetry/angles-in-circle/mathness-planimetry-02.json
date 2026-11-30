@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-02",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Odcinek $AB$ jest średnicą okręgu, a punkt $C$ leży na tym okręgu. Kąt $BAC$ ma miarę $37^\\circ$. Kąt $ABC$ ma miarę",
+  "options": [
+    "$37^\\circ$",
+    "$53^\\circ$",
+    "$63^\\circ$",
+    "$143^\\circ$"
+  ],
+  "answer": 1,
+  "solution": "Kąt $ACB$ jest oparty na średnicy, więc jest prosty. Kąt $ABC$ ma miarę $90^\\circ-37^\\circ=53^\\circ$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-systems-16",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W hotelu jest $30$ pokoi: dwuosobowych i trzyosobowych. Łącznie może w nich nocować $74$ gości.",
+  "blanks": [
+    {
+      "text": "Liczba pokoi trzyosobowych jest równa",
+      "answers": [
+        "14"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza liczbę pokoi dwuosobowych, a $y$ – trzyosobowych. Wtedy $x+y=30$ oraz $2x+3y=74$. Od drugiego równania odejmujemy pierwsze pomnożone przez $2$ i otrzymujemy $y=14$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczby różne od zera $x$ i $y$ spełniają warunek $\\frac{x}{y}=\\frac{2}{3}$. Wartość wyrażenia $\\frac{3x+y}{y}$ jest równa",
+  "options": [
+    "$2$",
+    "$\\frac{11}{3}$",
+    "$3$",
+    "$\\frac{9}{2}$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac{3x+y}{y}=3\\cdot\\frac{x}{y}+1=3\\cdot\\frac{2}{3}+1=3$."
+}

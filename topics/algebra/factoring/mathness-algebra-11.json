@@ -1,0 +1,8 @@
+{
+  "id": "mathness-algebra-11",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozłóż wielomian $x^3-2x^2-4x+8$ na czynniki stopnia pierwszego.",
+  "answer": "$(x-2)^2(x+2)$",
+  "solution": "Grupujemy wyrazy: $x^2(x-2)-4(x-2)=(x-2)(x^2-4)$. Ze wzoru na różnicę kwadratów otrzymujemy $(x-2)(x-2)(x+2)=(x-2)^2(x+2)$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-probability-16",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Średnia arytmetyczna liczb $4$, $9$, $x$, $11$ jest równa $8$.",
+  "blanks": [
+    {
+      "text": "Liczba $x$ jest równa",
+      "answers": [
+        "8"
+      ]
+    }
+  ],
+  "solution": "Suma tych liczb jest równa $4\\cdot 8=32$, więc $x=32-4-9-11=8$."
+}

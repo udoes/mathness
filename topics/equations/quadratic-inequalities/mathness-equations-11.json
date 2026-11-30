@@ -1,0 +1,15 @@
+{
+  "id": "mathness-equations-11",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dana jest nierówność $(x+3)(x-2)\\leq 0$.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich liczb całkowitych spełniających tę nierówność jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "Zbiorem rozwiązań jest przedział $[-3,2]$. Należą do niego liczby całkowite $-3$, $-2$, $-1$, $0$, $1$, $2$, czyli $6$ liczb."
+}

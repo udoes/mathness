@@ -1,386 +1,856 @@
 {
-    "api": 0,
-    "compatibleVersions": [
-        ">=1.0.0"
-    ],
-    "rawUserData": "https://raw.githubusercontent.com/udoes/mathness/main",
-    "exams": {
-        "cke-2026-05-p": {
-            "name": {
-                "pl": "Matura 2026, maj – poziom podstawowy",
-                "en": "Matura 2026, May – basic level"
-            },
-            "publisher": "CKE",
-            "date": "2026-05-05",
-            "level": "basic",
-            "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
-        }
-    },
-    "tree": {
-        "algebra": {
-            "name": {
-                "pl": "Wyrażenia algebraiczne",
-                "en": "Algebraic expressions"
-            },
-            "subtopics": {
-                "algebraic-expressions": {
-                    "name": {
-                        "pl": "Przekształcanie wyrażeń",
-                        "en": "Simplifying expressions"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-06.json"
-                    ]
-                }
-            }
-        },
-        "analytic": {
-            "name": {
-                "pl": "Geometria analityczna",
-                "en": "Analytic geometry"
-            },
-            "subtopics": {
-                "circles": {
-                    "name": {
-                        "pl": "Okrąg w układzie współrzędnych",
-                        "en": "Circles on the plane"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-25.json"
-                    ]
-                },
-                "lines": {
-                    "name": {
-                        "pl": "Proste",
-                        "en": "Lines"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-26.json"
-                    ]
-                },
-                "triangles-in-plane": {
-                    "name": {
-                        "pl": "Trójkąty w układzie współrzędnych",
-                        "en": "Triangles on the plane"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-24-1.json",
-                        "cke-2026-05-p-24-2.json"
-                    ]
-                }
-            }
-        },
-        "combinatorics": {
-            "name": {
-                "pl": "Kombinatoryka",
-                "en": "Combinatorics"
-            },
-            "subtopics": {
-                "counting": {
-                    "name": {
-                        "pl": "Reguła mnożenia",
-                        "en": "Counting"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-29.json"
-                    ]
-                }
-            }
-        },
-        "equations": {
-            "name": {
-                "pl": "Równania i nierówności",
-                "en": "Equations and inequalities"
-            },
-            "subtopics": {
-                "polynomial-equations": {
-                    "name": {
-                        "pl": "Równania wielomianowe",
-                        "en": "Polynomial equations"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-08.json"
-                    ]
-                },
-                "quadratic-inequalities": {
-                    "name": {
-                        "pl": "Nierówności kwadratowe",
-                        "en": "Quadratic inequalities"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-10.json"
-                    ]
-                },
-                "rational-equations": {
-                    "name": {
-                        "pl": "Równania wymierne",
-                        "en": "Rational equations"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-09.json"
-                    ]
-                }
-            }
-        },
-        "functions": {
-            "name": {
-                "pl": "Funkcje",
-                "en": "Functions"
-            },
-            "subtopics": {
-                "linear-function": {
-                    "name": {
-                        "pl": "Funkcja liniowa",
-                        "en": "Linear function"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-13-1.json",
-                        "cke-2026-05-p-13-2.json"
-                    ]
-                },
-                "quadratic-applications": {
-                    "name": {
-                        "pl": "Zastosowania funkcji kwadratowej",
-                        "en": "Quadratic models"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-33-1.json",
-                        "cke-2026-05-p-33-2.json"
-                    ]
-                },
-                "quadratic-function": {
-                    "name": {
-                        "pl": "Funkcja kwadratowa",
-                        "en": "Quadratic function"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-14.json"
-                    ]
-                },
-                "reading-graphs": {
-                    "name": {
-                        "pl": "Odczytywanie z wykresu",
-                        "en": "Reading graphs"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-12-1.json",
-                        "cke-2026-05-p-12-2.json"
-                    ]
-                }
-            }
-        },
-        "numbers": {
-            "name": {
-                "pl": "Liczby rzeczywiste",
-                "en": "Real numbers"
-            },
-            "subtopics": {
-                "divisibility": {
-                    "name": {
-                        "pl": "Podzielność liczb",
-                        "en": "Divisibility"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-05.json",
-                        "cke-2026-05-p-07.json"
-                    ]
-                },
-                "logarithms": {
-                    "name": {
-                        "pl": "Logarytmy",
-                        "en": "Logarithms"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-04.json"
-                    ]
-                },
-                "percentages": {
-                    "name": {
-                        "pl": "Procenty",
-                        "en": "Percentages"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-02.json"
-                    ]
-                },
-                "powers-and-roots": {
-                    "name": {
-                        "pl": "Potęgi i pierwiastki",
-                        "en": "Powers and roots"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-01.json",
-                        "cke-2026-05-p-03.json"
-                    ]
-                }
-            }
-        },
-        "planimetry": {
-            "name": {
-                "pl": "Planimetria",
-                "en": "Plane geometry"
-            },
-            "subtopics": {
-                "angles-in-circle": {
-                    "name": {
-                        "pl": "Kąty w okręgu",
-                        "en": "Angles in a circle"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-19.json"
-                    ]
-                },
-                "area-proofs": {
-                    "name": {
-                        "pl": "Dowody geometryczne",
-                        "en": "Geometry proofs"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-21.json"
-                    ]
-                },
-                "inscribed-circumscribed": {
-                    "name": {
-                        "pl": "Okręgi wpisane i opisane",
-                        "en": "Inscribed and circumscribed circles"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-22.json"
-                    ]
-                },
-                "thales-theorem": {
-                    "name": {
-                        "pl": "Twierdzenie Talesa",
-                        "en": "Intercept theorem"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-20.json"
-                    ]
-                }
-            }
-        },
-        "probability": {
-            "name": {
-                "pl": "Prawdopodobieństwo i statystyka",
-                "en": "Probability and statistics"
-            },
-            "subtopics": {
-                "classical-probability": {
-                    "name": {
-                        "pl": "Prawdopodobieństwo klasyczne",
-                        "en": "Classical probability"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-30.json"
-                    ]
-                },
-                "statistics": {
-                    "name": {
-                        "pl": "Statystyka",
-                        "en": "Statistics"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-31.json",
-                        "cke-2026-05-p-32.json"
-                    ]
-                }
-            }
-        },
-        "sequences": {
-            "name": {
-                "pl": "Ciągi",
-                "en": "Sequences"
-            },
-            "subtopics": {
-                "arithmetic-sequence": {
-                    "name": {
-                        "pl": "Ciąg arytmetyczny",
-                        "en": "Arithmetic sequence"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-16.json"
-                    ]
-                },
-                "geometric-sequence": {
-                    "name": {
-                        "pl": "Ciąg geometryczny",
-                        "en": "Geometric sequence"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-15.json",
-                        "cke-2026-05-p-17.json"
-                    ]
-                }
-            }
-        },
-        "stereometry": {
-            "name": {
-                "pl": "Stereometria",
-                "en": "Solid geometry"
-            },
-            "subtopics": {
-                "pyramids": {
-                    "name": {
-                        "pl": "Ostrosłupy",
-                        "en": "Pyramids"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-27.json"
-                    ]
-                },
-                "solids-of-revolution": {
-                    "name": {
-                        "pl": "Bryły obrotowe",
-                        "en": "Solids of revolution"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-28.json"
-                    ]
-                }
-            }
-        },
-        "systems": {
-            "name": {
-                "pl": "Układy równań",
-                "en": "Systems of equations"
-            },
-            "subtopics": {
-                "word-problems": {
-                    "name": {
-                        "pl": "Zadania tekstowe",
-                        "en": "Word problems"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-11.json"
-                    ]
-                }
-            }
-        },
-        "trigonometry": {
-            "name": {
-                "pl": "Trygonometria",
-                "en": "Trigonometry"
-            },
-            "subtopics": {
-                "identities": {
-                    "name": {
-                        "pl": "Tożsamości trygonometryczne",
-                        "en": "Trigonometric identities"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-23.json"
-                    ]
-                },
-                "right-triangle": {
-                    "name": {
-                        "pl": "Trójkąt prostokątny",
-                        "en": "Right triangle"
-                    },
-                    "tasks": [
-                        "cke-2026-05-p-18.json"
-                    ]
-                }
-            }
-        }
+  "api": 0,
+  "compatibleVersions": [
+    ">=1.0.0"
+  ],
+  "rawUserData": "https://raw.githubusercontent.com/udoes/mathness/main",
+  "exams": {
+    "cke-2026-05-p": {
+      "name": {
+        "pl": "Matura 2026, maj – poziom podstawowy",
+        "en": "Matura 2026, May – basic level"
+      },
+      "publisher": "CKE",
+      "date": "2026-05-05",
+      "level": "basic",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
     }
+  },
+  "tree": {
+    "algebra": {
+      "name": {
+        "pl": "Wyrażenia algebraiczne",
+        "en": "Algebraic expressions"
+      },
+      "subtopics": {
+        "algebra-proofs": {
+          "name": {
+            "pl": "Dowody algebraiczne",
+            "en": "Algebra proofs"
+          },
+          "tasks": [
+            "mathness-algebra-21.json",
+            "mathness-algebra-22.json",
+            "mathness-algebra-23.json",
+            "mathness-algebra-24.json"
+          ]
+        },
+        "algebraic-expressions": {
+          "name": {
+            "pl": "Przekształcanie wyrażeń",
+            "en": "Simplifying expressions"
+          },
+          "tasks": [
+            "cke-2026-05-p-06.json",
+            "mathness-algebra-12.json",
+            "mathness-algebra-13.json",
+            "mathness-algebra-14.json",
+            "mathness-algebra-15.json"
+          ]
+        },
+        "factoring": {
+          "name": {
+            "pl": "Rozkład na czynniki",
+            "en": "Factoring"
+          },
+          "tasks": [
+            "mathness-algebra-07.json",
+            "mathness-algebra-08.json",
+            "mathness-algebra-09.json",
+            "mathness-algebra-10.json",
+            "mathness-algebra-11.json"
+          ]
+        },
+        "multiplication-formulas": {
+          "name": {
+            "pl": "Wzory skróconego mnożenia",
+            "en": "Special products"
+          },
+          "tasks": [
+            "mathness-algebra-01.json",
+            "mathness-algebra-02.json",
+            "mathness-algebra-03.json",
+            "mathness-algebra-04.json",
+            "mathness-algebra-05.json",
+            "mathness-algebra-06.json"
+          ]
+        },
+        "rational-expressions": {
+          "name": {
+            "pl": "Wyrażenia wymierne",
+            "en": "Rational expressions"
+          },
+          "tasks": [
+            "mathness-algebra-16.json",
+            "mathness-algebra-17.json",
+            "mathness-algebra-18.json",
+            "mathness-algebra-19.json",
+            "mathness-algebra-20.json"
+          ]
+        }
+      }
+    },
+    "analytic": {
+      "name": {
+        "pl": "Geometria analityczna",
+        "en": "Analytic geometry"
+      },
+      "subtopics": {
+        "circles": {
+          "name": {
+            "pl": "Okrąg w układzie współrzędnych",
+            "en": "Circles on the plane"
+          },
+          "tasks": [
+            "cke-2026-05-p-25.json",
+            "mathness-analytic-14.json",
+            "mathness-analytic-15.json",
+            "mathness-analytic-16.json",
+            "mathness-analytic-17.json",
+            "mathness-analytic-18.json"
+          ]
+        },
+        "lines": {
+          "name": {
+            "pl": "Proste",
+            "en": "Lines"
+          },
+          "tasks": [
+            "cke-2026-05-p-26.json",
+            "mathness-analytic-06.json",
+            "mathness-analytic-07.json",
+            "mathness-analytic-08.json",
+            "mathness-analytic-09.json",
+            "mathness-analytic-10.json",
+            "mathness-analytic-11.json",
+            "mathness-analytic-12.json",
+            "mathness-analytic-13.json"
+          ]
+        },
+        "segments": {
+          "name": {
+            "pl": "Długość i środek odcinka",
+            "en": "Segment length and midpoint"
+          },
+          "tasks": [
+            "mathness-analytic-01.json",
+            "mathness-analytic-02.json",
+            "mathness-analytic-03.json",
+            "mathness-analytic-04.json",
+            "mathness-analytic-05.json"
+          ]
+        },
+        "triangles-in-plane": {
+          "name": {
+            "pl": "Trójkąty w układzie współrzędnych",
+            "en": "Triangles on the plane"
+          },
+          "tasks": [
+            "cke-2026-05-p-24-1.json",
+            "cke-2026-05-p-24-2.json",
+            "mathness-analytic-19.json",
+            "mathness-analytic-20.json",
+            "mathness-analytic-21.json"
+          ]
+        }
+      }
+    },
+    "combinatorics": {
+      "name": {
+        "pl": "Kombinatoryka",
+        "en": "Combinatorics"
+      },
+      "subtopics": {
+        "arrangements": {
+          "name": {
+            "pl": "Ustawienia i wybory",
+            "en": "Arrangements and selections"
+          },
+          "tasks": [
+            "mathness-combinatorics-17.json",
+            "mathness-combinatorics-18.json",
+            "mathness-combinatorics-19.json",
+            "mathness-combinatorics-20.json",
+            "mathness-combinatorics-21.json",
+            "mathness-combinatorics-22.json",
+            "mathness-combinatorics-23.json",
+            "mathness-combinatorics-24.json"
+          ]
+        },
+        "counting": {
+          "name": {
+            "pl": "Reguła mnożenia",
+            "en": "Counting"
+          },
+          "tasks": [
+            "cke-2026-05-p-29.json",
+            "mathness-combinatorics-01.json",
+            "mathness-combinatorics-02.json",
+            "mathness-combinatorics-03.json",
+            "mathness-combinatorics-04.json",
+            "mathness-combinatorics-05.json",
+            "mathness-combinatorics-06.json",
+            "mathness-combinatorics-07.json",
+            "mathness-combinatorics-08.json"
+          ]
+        },
+        "digits": {
+          "name": {
+            "pl": "Liczby o podanych własnościach",
+            "en": "Numbers with given digits"
+          },
+          "tasks": [
+            "mathness-combinatorics-09.json",
+            "mathness-combinatorics-10.json",
+            "mathness-combinatorics-11.json",
+            "mathness-combinatorics-12.json",
+            "mathness-combinatorics-13.json",
+            "mathness-combinatorics-14.json",
+            "mathness-combinatorics-15.json",
+            "mathness-combinatorics-16.json"
+          ]
+        }
+      }
+    },
+    "equations": {
+      "name": {
+        "pl": "Równania i nierówności",
+        "en": "Equations and inequalities"
+      },
+      "subtopics": {
+        "absolute-value-equations": {
+          "name": {
+            "pl": "Równania i nierówności z wartością bezwzględną",
+            "en": "Absolute value equations"
+          },
+          "tasks": [
+            "mathness-equations-20.json",
+            "mathness-equations-21.json",
+            "mathness-equations-22.json"
+          ]
+        },
+        "linear-inequalities": {
+          "name": {
+            "pl": "Nierówności liniowe",
+            "en": "Linear inequalities"
+          },
+          "tasks": [
+            "mathness-equations-01.json",
+            "mathness-equations-02.json",
+            "mathness-equations-03.json",
+            "mathness-equations-04.json"
+          ]
+        },
+        "polynomial-equations": {
+          "name": {
+            "pl": "Równania wielomianowe",
+            "en": "Polynomial equations"
+          },
+          "tasks": [
+            "cke-2026-05-p-08.json",
+            "mathness-equations-17.json",
+            "mathness-equations-18.json",
+            "mathness-equations-19.json"
+          ]
+        },
+        "quadratic-equations": {
+          "name": {
+            "pl": "Równania kwadratowe",
+            "en": "Quadratic equations"
+          },
+          "tasks": [
+            "mathness-equations-05.json",
+            "mathness-equations-06.json",
+            "mathness-equations-07.json",
+            "mathness-equations-08.json",
+            "mathness-equations-09.json"
+          ]
+        },
+        "quadratic-inequalities": {
+          "name": {
+            "pl": "Nierówności kwadratowe",
+            "en": "Quadratic inequalities"
+          },
+          "tasks": [
+            "cke-2026-05-p-10.json",
+            "mathness-equations-10.json",
+            "mathness-equations-11.json",
+            "mathness-equations-12.json"
+          ]
+        },
+        "rational-equations": {
+          "name": {
+            "pl": "Równania wymierne",
+            "en": "Rational equations"
+          },
+          "tasks": [
+            "cke-2026-05-p-09.json",
+            "mathness-equations-13.json",
+            "mathness-equations-14.json",
+            "mathness-equations-15.json",
+            "mathness-equations-16.json"
+          ]
+        }
+      }
+    },
+    "functions": {
+      "name": {
+        "pl": "Funkcje",
+        "en": "Functions"
+      },
+      "subtopics": {
+        "exponential-function": {
+          "name": {
+            "pl": "Funkcja wykładnicza",
+            "en": "Exponential function"
+          },
+          "tasks": [
+            "mathness-functions-15.json",
+            "mathness-functions-16.json"
+          ]
+        },
+        "function-values": {
+          "name": {
+            "pl": "Wartości i własności funkcji",
+            "en": "Function values and properties"
+          },
+          "tasks": [
+            "mathness-functions-09.json",
+            "mathness-functions-10.json",
+            "mathness-functions-11.json",
+            "mathness-functions-19.json"
+          ]
+        },
+        "linear-function": {
+          "name": {
+            "pl": "Funkcja liniowa",
+            "en": "Linear function"
+          },
+          "tasks": [
+            "cke-2026-05-p-13-1.json",
+            "cke-2026-05-p-13-2.json",
+            "mathness-functions-01.json",
+            "mathness-functions-02.json",
+            "mathness-functions-03.json",
+            "mathness-functions-04.json"
+          ]
+        },
+        "quadratic-applications": {
+          "name": {
+            "pl": "Zastosowania funkcji kwadratowej",
+            "en": "Quadratic models"
+          },
+          "tasks": [
+            "cke-2026-05-p-33-1.json",
+            "cke-2026-05-p-33-2.json",
+            "mathness-functions-17.json",
+            "mathness-functions-18.json"
+          ]
+        },
+        "quadratic-function": {
+          "name": {
+            "pl": "Funkcja kwadratowa",
+            "en": "Quadratic function"
+          },
+          "tasks": [
+            "cke-2026-05-p-14.json",
+            "mathness-functions-05.json",
+            "mathness-functions-06.json",
+            "mathness-functions-07.json",
+            "mathness-functions-08.json"
+          ]
+        },
+        "reading-graphs": {
+          "name": {
+            "pl": "Odczytywanie z wykresu",
+            "en": "Reading graphs"
+          },
+          "tasks": [
+            "cke-2026-05-p-12-1.json",
+            "cke-2026-05-p-12-2.json"
+          ]
+        },
+        "transformations": {
+          "name": {
+            "pl": "Przesunięcia wykresów",
+            "en": "Shifting graphs"
+          },
+          "tasks": [
+            "mathness-functions-12.json",
+            "mathness-functions-13.json",
+            "mathness-functions-14.json"
+          ]
+        }
+      }
+    },
+    "numbers": {
+      "name": {
+        "pl": "Liczby rzeczywiste",
+        "en": "Real numbers"
+      },
+      "subtopics": {
+        "divisibility": {
+          "name": {
+            "pl": "Podzielność liczb",
+            "en": "Divisibility"
+          },
+          "tasks": [
+            "cke-2026-05-p-05.json",
+            "cke-2026-05-p-07.json",
+            "mathness-numbers-14.json",
+            "mathness-numbers-15.json",
+            "mathness-numbers-16.json"
+          ]
+        },
+        "intervals": {
+          "name": {
+            "pl": "Przedziały i wartość bezwzględna",
+            "en": "Intervals and absolute value"
+          },
+          "tasks": [
+            "mathness-numbers-17.json",
+            "mathness-numbers-18.json",
+            "mathness-numbers-19.json"
+          ]
+        },
+        "logarithms": {
+          "name": {
+            "pl": "Logarytmy",
+            "en": "Logarithms"
+          },
+          "tasks": [
+            "cke-2026-05-p-04.json",
+            "mathness-numbers-06.json",
+            "mathness-numbers-07.json",
+            "mathness-numbers-08.json",
+            "mathness-numbers-09.json",
+            "mathness-numbers-20.json"
+          ]
+        },
+        "percentages": {
+          "name": {
+            "pl": "Procenty",
+            "en": "Percentages"
+          },
+          "tasks": [
+            "cke-2026-05-p-02.json",
+            "mathness-numbers-10.json",
+            "mathness-numbers-11.json",
+            "mathness-numbers-12.json",
+            "mathness-numbers-13.json"
+          ]
+        },
+        "powers-and-roots": {
+          "name": {
+            "pl": "Potęgi i pierwiastki",
+            "en": "Powers and roots"
+          },
+          "tasks": [
+            "cke-2026-05-p-01.json",
+            "cke-2026-05-p-03.json",
+            "mathness-numbers-01.json",
+            "mathness-numbers-02.json",
+            "mathness-numbers-03.json",
+            "mathness-numbers-04.json",
+            "mathness-numbers-05.json"
+          ]
+        }
+      }
+    },
+    "planimetry": {
+      "name": {
+        "pl": "Planimetria",
+        "en": "Plane geometry"
+      },
+      "subtopics": {
+        "angles-in-circle": {
+          "name": {
+            "pl": "Kąty w okręgu",
+            "en": "Angles in a circle"
+          },
+          "tasks": [
+            "cke-2026-05-p-19.json",
+            "mathness-planimetry-01.json",
+            "mathness-planimetry-02.json",
+            "mathness-planimetry-03.json",
+            "mathness-planimetry-04.json",
+            "mathness-planimetry-05.json",
+            "mathness-planimetry-06.json"
+          ]
+        },
+        "area-proofs": {
+          "name": {
+            "pl": "Dowody geometryczne",
+            "en": "Geometry proofs"
+          },
+          "tasks": [
+            "cke-2026-05-p-21.json",
+            "mathness-planimetry-18.json",
+            "mathness-planimetry-19.json"
+          ]
+        },
+        "inscribed-circumscribed": {
+          "name": {
+            "pl": "Okręgi wpisane i opisane",
+            "en": "Inscribed and circumscribed circles"
+          },
+          "tasks": [
+            "cke-2026-05-p-22.json",
+            "mathness-planimetry-15.json",
+            "mathness-planimetry-16.json",
+            "mathness-planimetry-17.json"
+          ]
+        },
+        "quadrilaterals": {
+          "name": {
+            "pl": "Czworokąty i ich pola",
+            "en": "Quadrilaterals and their areas"
+          },
+          "tasks": [
+            "mathness-planimetry-20.json",
+            "mathness-planimetry-21.json",
+            "mathness-planimetry-22.json",
+            "mathness-planimetry-23.json"
+          ]
+        },
+        "similarity": {
+          "name": {
+            "pl": "Podobieństwo figur i środkowe trójkąta",
+            "en": "Similar figures and medians"
+          },
+          "tasks": [
+            "mathness-planimetry-11.json",
+            "mathness-planimetry-12.json",
+            "mathness-planimetry-13.json",
+            "mathness-planimetry-14.json"
+          ]
+        },
+        "thales-theorem": {
+          "name": {
+            "pl": "Twierdzenie Talesa",
+            "en": "Intercept theorem"
+          },
+          "tasks": [
+            "cke-2026-05-p-20.json",
+            "mathness-planimetry-07.json",
+            "mathness-planimetry-08.json",
+            "mathness-planimetry-09.json",
+            "mathness-planimetry-10.json"
+          ]
+        }
+      }
+    },
+    "probability": {
+      "name": {
+        "pl": "Prawdopodobieństwo i statystyka",
+        "en": "Probability and statistics"
+      },
+      "subtopics": {
+        "classical-probability": {
+          "name": {
+            "pl": "Prawdopodobieństwo klasyczne",
+            "en": "Classical probability"
+          },
+          "tasks": [
+            "cke-2026-05-p-30.json",
+            "mathness-probability-01.json",
+            "mathness-probability-02.json",
+            "mathness-probability-03.json",
+            "mathness-probability-04.json",
+            "mathness-probability-05.json",
+            "mathness-probability-06.json",
+            "mathness-probability-07.json",
+            "mathness-probability-08.json",
+            "mathness-probability-09.json"
+          ]
+        },
+        "multi-stage": {
+          "name": {
+            "pl": "Losowanie dwóch elementów",
+            "en": "Drawing two items"
+          },
+          "tasks": [
+            "mathness-probability-10.json",
+            "mathness-probability-11.json",
+            "mathness-probability-12.json",
+            "mathness-probability-13.json",
+            "mathness-probability-14.json"
+          ]
+        },
+        "statistics": {
+          "name": {
+            "pl": "Statystyka",
+            "en": "Statistics"
+          },
+          "tasks": [
+            "cke-2026-05-p-31.json",
+            "cke-2026-05-p-32.json",
+            "mathness-probability-15.json",
+            "mathness-probability-16.json",
+            "mathness-probability-17.json",
+            "mathness-probability-18.json",
+            "mathness-probability-19.json",
+            "mathness-probability-20.json",
+            "mathness-probability-21.json",
+            "mathness-probability-22.json"
+          ]
+        }
+      }
+    },
+    "sequences": {
+      "name": {
+        "pl": "Ciągi",
+        "en": "Sequences"
+      },
+      "subtopics": {
+        "applications": {
+          "name": {
+            "pl": "Zastosowania ciągów",
+            "en": "Sequence applications"
+          },
+          "tasks": [
+            "mathness-sequences-20.json",
+            "mathness-sequences-21.json",
+            "mathness-sequences-22.json"
+          ]
+        },
+        "arithmetic-sequence": {
+          "name": {
+            "pl": "Ciąg arytmetyczny",
+            "en": "Arithmetic sequence"
+          },
+          "tasks": [
+            "cke-2026-05-p-16.json",
+            "mathness-sequences-06.json",
+            "mathness-sequences-07.json",
+            "mathness-sequences-08.json",
+            "mathness-sequences-09.json",
+            "mathness-sequences-10.json",
+            "mathness-sequences-11.json",
+            "mathness-sequences-12.json",
+            "mathness-sequences-13.json"
+          ]
+        },
+        "general-term": {
+          "name": {
+            "pl": "Wzór ogólny ciągu",
+            "en": "General term"
+          },
+          "tasks": [
+            "mathness-sequences-01.json",
+            "mathness-sequences-02.json",
+            "mathness-sequences-03.json",
+            "mathness-sequences-04.json",
+            "mathness-sequences-05.json",
+            "mathness-sequences-23.json"
+          ]
+        },
+        "geometric-sequence": {
+          "name": {
+            "pl": "Ciąg geometryczny",
+            "en": "Geometric sequence"
+          },
+          "tasks": [
+            "cke-2026-05-p-15.json",
+            "cke-2026-05-p-17.json",
+            "mathness-sequences-14.json",
+            "mathness-sequences-15.json",
+            "mathness-sequences-16.json",
+            "mathness-sequences-17.json",
+            "mathness-sequences-18.json",
+            "mathness-sequences-19.json"
+          ]
+        }
+      }
+    },
+    "stereometry": {
+      "name": {
+        "pl": "Stereometria",
+        "en": "Solid geometry"
+      },
+      "subtopics": {
+        "angles-in-solids": {
+          "name": {
+            "pl": "Kąty w bryłach",
+            "en": "Angles in solids"
+          },
+          "tasks": [
+            "mathness-stereometry-22.json",
+            "mathness-stereometry-23.json",
+            "mathness-stereometry-24.json"
+          ]
+        },
+        "prisms": {
+          "name": {
+            "pl": "Graniastosłupy",
+            "en": "Prisms"
+          },
+          "tasks": [
+            "mathness-stereometry-01.json",
+            "mathness-stereometry-02.json",
+            "mathness-stereometry-03.json",
+            "mathness-stereometry-04.json",
+            "mathness-stereometry-05.json",
+            "mathness-stereometry-06.json",
+            "mathness-stereometry-07.json",
+            "mathness-stereometry-08.json"
+          ]
+        },
+        "pyramids": {
+          "name": {
+            "pl": "Ostrosłupy",
+            "en": "Pyramids"
+          },
+          "tasks": [
+            "cke-2026-05-p-27.json",
+            "mathness-stereometry-09.json",
+            "mathness-stereometry-10.json",
+            "mathness-stereometry-11.json",
+            "mathness-stereometry-12.json",
+            "mathness-stereometry-13.json",
+            "mathness-stereometry-14.json"
+          ]
+        },
+        "solids-of-revolution": {
+          "name": {
+            "pl": "Bryły obrotowe",
+            "en": "Solids of revolution"
+          },
+          "tasks": [
+            "cke-2026-05-p-28.json",
+            "mathness-stereometry-15.json",
+            "mathness-stereometry-16.json",
+            "mathness-stereometry-17.json",
+            "mathness-stereometry-18.json",
+            "mathness-stereometry-19.json",
+            "mathness-stereometry-20.json",
+            "mathness-stereometry-21.json"
+          ]
+        }
+      }
+    },
+    "systems": {
+      "name": {
+        "pl": "Układy równań",
+        "en": "Systems of equations"
+      },
+      "subtopics": {
+        "interpretation": {
+          "name": {
+            "pl": "Interpretacja geometryczna",
+            "en": "Geometric interpretation"
+          },
+          "tasks": [
+            "mathness-systems-10.json",
+            "mathness-systems-11.json",
+            "mathness-systems-12.json",
+            "mathness-systems-13.json",
+            "mathness-systems-14.json"
+          ]
+        },
+        "solving": {
+          "name": {
+            "pl": "Rozwiązywanie układów",
+            "en": "Solving systems"
+          },
+          "tasks": [
+            "mathness-systems-01.json",
+            "mathness-systems-02.json",
+            "mathness-systems-03.json",
+            "mathness-systems-04.json",
+            "mathness-systems-05.json",
+            "mathness-systems-06.json",
+            "mathness-systems-07.json",
+            "mathness-systems-08.json",
+            "mathness-systems-09.json"
+          ]
+        },
+        "word-problems": {
+          "name": {
+            "pl": "Zadania tekstowe",
+            "en": "Word problems"
+          },
+          "tasks": [
+            "cke-2026-05-p-11.json",
+            "mathness-systems-15.json",
+            "mathness-systems-16.json",
+            "mathness-systems-17.json",
+            "mathness-systems-18.json",
+            "mathness-systems-19.json",
+            "mathness-systems-20.json",
+            "mathness-systems-21.json",
+            "mathness-systems-22.json",
+            "mathness-systems-23.json",
+            "mathness-systems-24.json"
+          ]
+        }
+      }
+    },
+    "trigonometry": {
+      "name": {
+        "pl": "Trygonometria",
+        "en": "Trigonometry"
+      },
+      "subtopics": {
+        "angles-to-180": {
+          "name": {
+            "pl": "Kąty od 0° do 180°",
+            "en": "Angles from 0° to 180°"
+          },
+          "tasks": [
+            "mathness-trigonometry-16.json",
+            "mathness-trigonometry-17.json",
+            "mathness-trigonometry-18.json",
+            "mathness-trigonometry-19.json",
+            "mathness-trigonometry-20.json"
+          ]
+        },
+        "any-triangle": {
+          "name": {
+            "pl": "Pole trójkąta i twierdzenie cosinusów",
+            "en": "Triangle area and the law of cosines"
+          },
+          "tasks": [
+            "mathness-trigonometry-21.json",
+            "mathness-trigonometry-22.json",
+            "mathness-trigonometry-23.json",
+            "mathness-trigonometry-24.json"
+          ]
+        },
+        "identities": {
+          "name": {
+            "pl": "Tożsamości trygonometryczne",
+            "en": "Trigonometric identities"
+          },
+          "tasks": [
+            "cke-2026-05-p-23.json",
+            "mathness-trigonometry-09.json",
+            "mathness-trigonometry-10.json",
+            "mathness-trigonometry-11.json",
+            "mathness-trigonometry-12.json",
+            "mathness-trigonometry-13.json",
+            "mathness-trigonometry-14.json",
+            "mathness-trigonometry-15.json"
+          ]
+        },
+        "right-triangle": {
+          "name": {
+            "pl": "Trójkąt prostokątny",
+            "en": "Right triangle"
+          },
+          "tasks": [
+            "cke-2026-05-p-18.json",
+            "mathness-trigonometry-01.json",
+            "mathness-trigonometry-02.json",
+            "mathness-trigonometry-03.json",
+            "mathness-trigonometry-04.json",
+            "mathness-trigonometry-05.json",
+            "mathness-trigonometry-06.json",
+            "mathness-trigonometry-07.json",
+            "mathness-trigonometry-08.json"
+          ]
+        }
+      }
+    }
+  }
 }

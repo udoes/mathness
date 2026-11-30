@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Pole wycinka koła o promieniu $6$ i kącie środkowym $100^\\circ$ jest równe",
+  "options": [
+    "$\\frac{10}{3}\\pi$",
+    "$20\\pi$",
+    "$10\\pi$",
+    "$36\\pi$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac{100^\\circ}{360^\\circ}\\cdot\\pi\\cdot 6^2=\\frac{5}{18}\\cdot 36\\pi=10\\pi$."
+}

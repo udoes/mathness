@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Układ równań\n\n$$\\begin{cases}x-2y=3\\\\ -2x+my=-6\\end{cases}$$\n\nma nieskończenie wiele rozwiązań. Liczba $m$ jest równa",
+  "options": [
+    "$-4$",
+    "$1$",
+    "$2$",
+    "$4$"
+  ],
+  "answer": 3,
+  "solution": "Mnożymy pierwsze równanie przez $-2$: $-2x+4y=-6$. Układ ma nieskończenie wiele rozwiązań, gdy to równanie jest takie samo jak drugie, czyli dla $m=4$."
+}

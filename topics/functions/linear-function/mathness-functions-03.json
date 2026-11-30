@@ -1,0 +1,21 @@
+{
+  "id": "mathness-functions-03",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Wykres funkcji liniowej $f(x)=ax+b$ przechodzi przez punkty $(1,5)$ oraz $(3,1)$.",
+  "blanks": [
+    {
+      "text": "Współczynnik $a$ jest równy",
+      "answers": [
+        "-2"
+      ]
+    },
+    {
+      "text": "Współczynnik $b$ jest równy",
+      "answers": [
+        "7"
+      ]
+    }
+  ],
+  "solution": "$a=\\frac{1-5}{3-1}=-2$. Z warunku $f(1)=5$ otrzymujemy $-2+b=5$, więc $b=7$."
+}

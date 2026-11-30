@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pole powierzchni całkowitej sześcianu jest równe $150$.",
+  "blanks": [
+    {
+      "text": "Objętość tego sześcianu jest równa",
+      "answers": [
+        "125"
+      ]
+    }
+  ],
+  "solution": "$6a^2=150$, więc $a^2=25$ i $a=5$. Objętość jest równa $5^3=125$."
+}

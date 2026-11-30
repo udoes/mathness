@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Kąt $\\alpha$ jest ostry oraz $\\cos\\alpha=\\frac{12}{13}$. Tangens kąta $\\alpha$ jest równy",
+  "options": [
+    "$\\frac{1}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{5}{13}$",
+    "$\\frac{12}{5}$"
+  ],
+  "answer": 1,
+  "solution": "$\\sin^2\\alpha=1-\\frac{144}{169}=\\frac{25}{169}$. Kąt jest ostry, więc $\\sin\\alpha=\\frac{5}{13}$ oraz $\\tg\\alpha=\\frac{5}{13}:\\frac{12}{13}=\\frac{5}{12}$."
+}

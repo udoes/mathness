@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Krawędź czworościanu foremnego ma długość $6$. Pole powierzchni całkowitej tego czworościanu jest równe",
+  "options": [
+    "$9\\sqrt{3}$",
+    "$36\\sqrt{3}$",
+    "$18\\sqrt{3}$",
+    "$36$"
+  ],
+  "answer": 1,
+  "solution": "Każda z czterech ścian jest trójkątem równobocznym o polu $\\frac{6^2\\sqrt{3}}{4}=9\\sqrt{3}$. Pole powierzchni całkowitej jest równe $36\\sqrt{3}$."
+}

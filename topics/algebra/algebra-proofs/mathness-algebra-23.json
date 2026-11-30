@@ -1,0 +1,7 @@
+{
+  "id": "mathness-algebra-23",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Liczby rzeczywiste $a$ i $b$ spełniają warunek $a+b=6$. Wykaż, że $a^2+b^2\\geq 18$.",
+  "solution": "Podstawiamy $b=6-a$. Wtedy $a^2+(6-a)^2-18=2a^2-12a+18=2(a-3)^2$.\n\nDla każdej liczby rzeczywistej $a$ mamy $2(a-3)^2\\geq 0$, więc $a^2+b^2\\geq 18$, co należało wykazać."
+}

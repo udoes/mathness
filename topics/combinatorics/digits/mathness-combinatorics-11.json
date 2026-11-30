@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wszystkich liczb naturalnych dwucyfrowych, w których obie cyfry są nieparzyste, jest",
+  "options": [
+    "$25$",
+    "$20$",
+    "$45$",
+    "$50$"
+  ],
+  "answer": 0,
+  "solution": "Każdą cyfrę wybieramy spośród $1$, $3$, $5$, $7$, $9$, więc jest $5\\cdot 5=25$ takich liczb."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-stereometry-08",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Długość krawędzi sześcianu zwiększono dwukrotnie. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Pole powierzchni całkowitej zwiększyło się dwukrotnie.",
+      "answer": false
+    },
+    {
+      "text": "Objętość zwiększyła się sześciokrotnie.",
+      "answer": false
+    }
+  ],
+  "solution": "Pole zmienia się z $6a^2$ na $6(2a)^2=4\\cdot 6a^2$, a objętość z $a^3$ na $(2a)^3=8a^3$. Pole zwiększyło się więc czterokrotnie, a objętość ośmiokrotnie."
+}

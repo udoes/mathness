@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wykres funkcji $f(x)=x^2$ przesunięto o $3$ jednostki w prawo i o $1$ jednostkę w górę. Otrzymano wykres funkcji $g$ określonej wzorem",
+  "options": [
+    "$g(x)=(x+3)^2+1$",
+    "$g(x)=(x-3)^2-1$",
+    "$g(x)=(x-1)^2+3$",
+    "$g(x)=(x-3)^2+1$"
+  ],
+  "answer": 3,
+  "solution": "Przesunięcie o $3$ w prawo daje $f(x-3)$, a przesunięcie o $1$ w górę dodaje $1$. Stąd $g(x)=(x-3)^2+1$. Wierzchołek przechodzi z $(0,0)$ do $(3,1)$."
+}

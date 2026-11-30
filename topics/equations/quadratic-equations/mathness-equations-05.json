@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Suma wszystkich rozwiązań równania $2x^2-10x+3=0$ jest równa",
+  "options": [
+    "$-5$",
+    "$\\frac{3}{2}$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 2,
+  "solution": "$\\Delta=100-24=76>0$, więc równanie ma dwa rozwiązania: $x_1=\\frac{10-\\sqrt{76}}{4}$ oraz $x_2=\\frac{10+\\sqrt{76}}{4}$. Ich suma jest równa $\\frac{20}{4}=5$."
+}

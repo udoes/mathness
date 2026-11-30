@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-08",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wielomian $2x^3-6x^2+5x-15$ jest równy iloczynowi",
+  "options": [
+    "$(x+3)(2x^2-5)$",
+    "$(x-3)(2x^2+5)$",
+    "$(x-3)(2x^2-5)$",
+    "$(2x-3)(x^2+5)$"
+  ],
+  "answer": 1,
+  "solution": "Grupujemy wyrazy: $2x^2(x-3)+5(x-3)=(x-3)(2x^2+5)$."
+}

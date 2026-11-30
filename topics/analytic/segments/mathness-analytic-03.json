@@ -1,0 +1,21 @@
+{
+  "id": "mathness-analytic-03",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $S=(1,4)$ jest środkiem odcinka $AB$, gdzie $A=(-2,6)$.",
+  "blanks": [
+    {
+      "text": "Pierwsza współrzędna punktu $B$",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "text": "Druga współrzędna punktu $B$",
+      "answers": [
+        "2"
+      ]
+    }
+  ],
+  "solution": "Niech $B=(x,y)$. Wtedy $\\frac{-2+x}{2}=1$ oraz $\\frac{6+y}{2}=4$. Stąd $x=4$ i $y=2$."
+}

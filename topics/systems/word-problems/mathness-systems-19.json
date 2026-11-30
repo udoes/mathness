@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Obwód prostokąta jest równy $38$ cm, a jeden z jego boków jest o $5$ cm dłuższy od drugiego. Pole tego prostokąta, w cm$^2$, jest równe",
+  "options": [
+    "$70$",
+    "$78$",
+    "$84$",
+    "$90$"
+  ],
+  "answer": 2,
+  "solution": "Niech $a$ i $b$ oznaczają długości boków. Wtedy $a+b=19$ oraz $a-b=5$, więc $a=12$ i $b=7$. Pole jest równe $12\\cdot 7=84$ cm$^2$."
+}

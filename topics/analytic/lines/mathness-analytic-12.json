@@ -1,0 +1,8 @@
+{
+  "id": "mathness-analytic-12",
+  "points": 3,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są punkty $A=(-1,2)$ oraz $B=(5,4)$. Wyznacz równanie kierunkowe symetralnej odcinka $AB$.",
+  "answer": "$y=-3x+9$",
+  "solution": "Środkiem odcinka $AB$ jest punkt $(2,3)$, a współczynnik kierunkowy prostej $AB$ jest równy $\\frac{4-2}{5+1}=\\frac{1}{3}$. Symetralna ma więc współczynnik kierunkowy $-3$ i przechodzi przez punkt $(2,3)$. Z równania $3=-3\\cdot 2+b$ otrzymujemy $b=9$, czyli $y=-3x+9$."
+}

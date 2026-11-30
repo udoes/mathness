@@ -1,0 +1,16 @@
+{
+  "id": "mathness-numbers-13",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Na dwuletnią lokatę wpłacono $8000$ zł. Oprocentowanie wynosi $5\\%$ w skali roku, a odsetki są dopisywane na koniec każdego roku (procent składany). Pomijamy podatek.",
+  "blanks": [
+    {
+      "text": "Łączna kwota odsetek po dwóch latach, w złotych, jest równa",
+      "answers": [
+        "820",
+        "820 zł"
+      ]
+    }
+  ],
+  "solution": "Po dwóch latach na lokacie jest $8000\\cdot 1{,}05^2=8820$ zł. Odsetki wynoszą $8820-8000=820$ zł."
+}

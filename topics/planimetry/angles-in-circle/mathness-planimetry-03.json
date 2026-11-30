@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-03",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Punkty $A$, $B$ i $C$ leżą na okręgu o środku w punkcie $O$, przy czym punkt $C$ leży na dłuższym łuku $AB$. Kąt $OAB$ ma miarę $25^\\circ$. Kąt $ACB$ ma miarę",
+  "options": [
+    "$25^\\circ$",
+    "$50^\\circ$",
+    "$130^\\circ$",
+    "$65^\\circ$"
+  ],
+  "answer": 3,
+  "solution": "Trójkąt $AOB$ jest równoramienny, więc kąt $AOB$ ma miarę $180^\\circ-2\\cdot 25^\\circ=130^\\circ$. Kąt $ACB$ jest oparty na krótszym łuku $AB$, więc ma miarę $65^\\circ$."
+}

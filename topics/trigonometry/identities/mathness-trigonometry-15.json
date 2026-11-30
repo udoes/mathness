@@ -1,0 +1,16 @@
+{
+  "id": "mathness-trigonometry-15",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Kąt $\\alpha$ jest ostry oraz $\\sin\\alpha+\\cos\\alpha=\\frac{7}{5}$.",
+  "blanks": [
+    {
+      "text": "Iloczyn $\\sin\\alpha\\cdot\\cos\\alpha$ jest równy",
+      "answers": [
+        "12/25",
+        "0,48"
+      ]
+    }
+  ],
+  "solution": "Podnosimy równość do kwadratu: $1+2\\sin\\alpha\\cos\\alpha=\\frac{49}{25}$. Stąd $\\sin\\alpha\\cdot\\cos\\alpha=\\frac{12}{25}$."
+}

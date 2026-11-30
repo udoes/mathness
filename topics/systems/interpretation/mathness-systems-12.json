@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Proste o równaniach $y=3x-4$ oraz $y=-x+8$ przecinają się w punkcie",
+  "options": [
+    "$(1,7)$",
+    "$(3,5)$",
+    "$(2,2)$",
+    "$(5,3)$"
+  ],
+  "answer": 1,
+  "solution": "$3x-4=-x+8$, więc $4x=12$ i $x=3$. Wtedy $y=3\\cdot 3-4=5$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-trigonometry-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Przeciwprostokątna trójkąta prostokątnego ma długość $20$, a jeden z jego kątów ostrych ma miarę $30^\\circ$.",
+  "blanks": [
+    {
+      "text": "Długość przyprostokątnej leżącej naprzeciw kąta $30^\\circ$ jest równa",
+      "answers": [
+        "10"
+      ]
+    }
+  ],
+  "solution": "Szukana długość jest równa $20\\cdot\\sin 30^\\circ=20\\cdot\\frac{1}{2}=10$."
+}

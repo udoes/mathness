@@ -1,0 +1,15 @@
+{
+  "id": "mathness-systems-13",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Proste o równaniach $y=x+6$ oraz $y=-2x$ przecinają się w punkcie $P$.",
+  "blanks": [
+    {
+      "text": "Druga współrzędna punktu $P$ jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "$x+6=-2x$, więc $x=-2$. Wtedy $y=-2\\cdot(-2)=4$."
+}

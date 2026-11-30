@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdego kąta ostrego $\\alpha$ wyrażenie $\\frac{1-\\cos^2\\alpha}{\\sin\\alpha}$ jest równe",
+  "options": [
+    "$\\cos\\alpha$",
+    "$\\tg\\alpha$",
+    "$\\sin\\alpha$",
+    "$1$"
+  ],
+  "answer": 2,
+  "solution": "$1-\\cos^2\\alpha=\\sin^2\\alpha$, więc $\\frac{\\sin^2\\alpha}{\\sin\\alpha}=\\sin\\alpha$."
+}

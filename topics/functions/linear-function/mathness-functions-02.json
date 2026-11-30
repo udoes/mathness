@@ -1,0 +1,15 @@
+{
+  "id": "mathness-functions-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x)=-\\frac{3}{4}x+9$.",
+  "blanks": [
+    {
+      "text": "Miejscem zerowym funkcji $f$ jest liczba",
+      "answers": [
+        "12"
+      ]
+    }
+  ],
+  "solution": "$-\\frac{3}{4}x+9=0$, więc $\\frac{3}{4}x=9$ i $x=12$."
+}

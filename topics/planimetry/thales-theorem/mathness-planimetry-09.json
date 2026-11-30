@@ -1,0 +1,16 @@
+{
+  "id": "mathness-planimetry-09",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pionowy słup o wysokości $4{,}5$ m rzuca na poziome podłoże cień o długości $6$ m. W tym samym czasie i miejscu stoi osoba o wzroście $1{,}8$ m.",
+  "blanks": [
+    {
+      "text": "Długość cienia tej osoby, w metrach, jest równa",
+      "answers": [
+        "2,4",
+        "2,4 m"
+      ]
+    }
+  ],
+  "solution": "Stosunek długości cienia do wysokości jest taki sam: $\\frac{x}{1{,}8}=\\frac{6}{4{,}5}$. Stąd $x=2{,}4$ m."
+}

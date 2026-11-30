@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-14",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W ciągu geometrycznym $(a_n)$, określonym dla $n\\geq 1$, pierwszy wyraz jest równy $3$, a iloraz jest równy $-2$. Piąty wyraz tego ciągu jest równy",
+  "options": [
+    "$-48$",
+    "$-24$",
+    "$96$",
+    "$48$"
+  ],
+  "answer": 3,
+  "solution": "$a_5=a_1q^4=3\\cdot(-2)^4=48$."
+}

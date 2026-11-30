@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-09",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Krawędź podstawy ostrosłupa prawidłowego czworokątnego ma długość $6$, a wysokość tego ostrosłupa jest równa $10$.",
+  "blanks": [
+    {
+      "text": "Objętość tego ostrosłupa jest równa",
+      "answers": [
+        "120"
+      ]
+    }
+  ],
+  "solution": "$V=\\frac{1}{3}\\cdot 6^2\\cdot 10=120$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-analytic-16",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Okrąg o równaniu $(x-4)^2+(y+7)^2=r^2$, gdzie $r>0$, jest styczny do osi $Ox$.",
+  "blanks": [
+    {
+      "text": "Liczba $r$ jest równa",
+      "answers": [
+        "7"
+      ]
+    }
+  ],
+  "solution": "Środkiem okręgu jest punkt $(4,-7)$. Jego odległość od osi $Ox$ jest równa $7$, więc $r=7$."
+}

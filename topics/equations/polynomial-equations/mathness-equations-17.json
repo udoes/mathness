@@ -1,0 +1,27 @@
+{
+  "id": "mathness-equations-17",
+  "points": 3,
+  "type": "fill",
+  "prompt": "Rozwiąż równanie $x^3-5x^2-9x+45=0$.",
+  "blanks": [
+    {
+      "text": "Najmniejsze rozwiązanie",
+      "answers": [
+        "-3"
+      ]
+    },
+    {
+      "text": "Środkowe rozwiązanie",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "text": "Największe rozwiązanie",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "Grupujemy wyrazy: $x^2(x-5)-9(x-5)=0$, czyli $(x-5)(x^2-9)=0$. Stąd $(x-5)(x-3)(x+3)=0$, więc rozwiązaniami są $-3$, $3$ i $5$."
+}

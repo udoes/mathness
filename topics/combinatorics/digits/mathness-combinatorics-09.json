@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-09",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wszystkich liczb naturalnych trzycyfrowych parzystych jest",
+  "options": [
+    "$450$",
+    "$405$",
+    "$449$",
+    "$500$"
+  ],
+  "answer": 0,
+  "solution": "Cyfrę setek można wybrać na $9$ sposobów, cyfrę dziesiątek na $10$, a cyfrę jedności na $5$ sposobów. Razem jest $9\\cdot 10\\cdot 5=450$ liczb."
+}

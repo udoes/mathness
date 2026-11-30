@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Para liczb $(x,y)$ jest rozwiązaniem układu równań\n\n$$\\begin{cases}4x+3y=6\\\\ 2x-3y=12\\end{cases}$$\n\nSuma $x+y$ jest równa",
+  "options": [
+    "$1$",
+    "$-5$",
+    "$-1$",
+    "$5$"
+  ],
+  "answer": 0,
+  "solution": "Dodajemy równania stronami: $6x=18$, więc $x=3$. Wtedy $3y=6-12=-6$, czyli $y=-2$. Suma jest równa $1$."
+}

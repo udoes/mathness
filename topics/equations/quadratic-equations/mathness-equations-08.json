@@ -1,0 +1,21 @@
+{
+  "id": "mathness-equations-08",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozwiąż równanie $x^2-4x-21=0$.",
+  "blanks": [
+    {
+      "text": "Mniejsze rozwiązanie",
+      "answers": [
+        "-3"
+      ]
+    },
+    {
+      "text": "Większe rozwiązanie",
+      "answers": [
+        "7"
+      ]
+    }
+  ],
+  "solution": "$\\Delta=16+84=100$, więc $x_1=\\frac{4-10}{2}=-3$ oraz $x_2=\\frac{4+10}{2}=7$."
+}

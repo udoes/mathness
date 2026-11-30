@@ -1,0 +1,15 @@
+{
+  "id": "mathness-algebra-19",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Wyrażenie $\\frac{5x-1}{2x-8}$ ma wartość liczbową dla każdej liczby rzeczywistej $x$ z wyjątkiem jednej.",
+  "blanks": [
+    {
+      "text": "Tą liczbą jest",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Mianownik nie może być równy $0$. Z równania $2x-8=0$ otrzymujemy $x=4$."
+}

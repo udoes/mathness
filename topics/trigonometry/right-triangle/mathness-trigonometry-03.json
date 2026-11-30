@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-03",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W trójkącie prostokątnym tangens kąta ostrego $\\alpha$ jest równy $\\frac{2}{3}$, a przyprostokątna leżąca naprzeciw tego kąta ma długość $8$. Druga przyprostokątna ma długość",
+  "options": [
+    "$\\frac{16}{3}$",
+    "$10$",
+    "$12$",
+    "$24$"
+  ],
+  "answer": 2,
+  "solution": "Niech $x$ oznacza długość drugiej przyprostokątnej. Wtedy $\\frac{8}{x}=\\frac{2}{3}$, więc $x=12$."
+}

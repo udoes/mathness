@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W sześcian o krawędzi długości $6$ wpisano kulę styczną do wszystkich jego ścian. Objętość tej kuli jest równa",
+  "options": [
+    "$27\\pi$",
+    "$108\\pi$",
+    "$36\\pi$",
+    "$288\\pi$"
+  ],
+  "answer": 2,
+  "solution": "Średnica kuli jest równa krawędzi sześcianu, więc promień jest równy $3$. Objętość jest równa $\\frac{4}{3}\\pi\\cdot 3^3=36\\pi$."
+}

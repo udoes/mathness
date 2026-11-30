@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Rozwiązaniem równania $\\frac{4}{x-2}=\\frac{6}{x+1}$ jest liczba",
+  "options": [
+    "$-8$",
+    "$2$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 3,
+  "solution": "Dla $x\\neq 2$ i $x\\neq -1$ mamy $4(x+1)=6(x-2)$, czyli $4x+4=6x-12$. Stąd $x=8$."
+}

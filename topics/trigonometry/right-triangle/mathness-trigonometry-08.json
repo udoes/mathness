@@ -1,0 +1,17 @@
+{
+  "id": "mathness-trigonometry-08",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Kąt $\\alpha$ jest ostry oraz $\\cos\\alpha=\\frac{1}{2}$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Kąt $\\alpha$ ma miarę $60^\\circ$.",
+      "answer": true
+    },
+    {
+      "text": "$\\sin\\alpha<\\cos\\alpha$",
+      "answer": false
+    }
+  ],
+  "solution": "$\\cos 60^\\circ=\\frac{1}{2}$, więc $\\alpha=60^\\circ$. Wtedy $\\sin\\alpha=\\frac{\\sqrt{3}}{2}$, czyli więcej niż $\\frac{1}{2}$."
+}

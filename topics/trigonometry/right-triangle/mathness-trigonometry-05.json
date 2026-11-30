@@ -1,0 +1,16 @@
+{
+  "id": "mathness-trigonometry-05",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pionowe drzewo rzuca na poziome podłoże cień o długości $12$ m. Promienie słoneczne padają pod kątem $45^\\circ$ do podłoża.",
+  "blanks": [
+    {
+      "text": "Wysokość drzewa, w metrach, jest równa",
+      "answers": [
+        "12",
+        "12 m"
+      ]
+    }
+  ],
+  "solution": "Wysokość jest równa $12\\cdot\\tg 45^\\circ=12\\cdot 1=12$ m."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mathness-equations-04",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozwiąż nierówność $\\frac{2x-1}{4}<\\frac{x+2}{3}$.",
+  "answer": "$x\\in\\left(-\\infty,\\frac{11}{2}\\right)$",
+  "solution": "Mnożymy obie strony przez $12$: $3(2x-1)<4(x+2)$, czyli $6x-3<4x+8$. Stąd $2x<11$ i $x<\\frac{11}{2}$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba wszystkich przekątnych siedmiokąta wypukłego jest równa",
+  "options": [
+    "$21$",
+    "$14$",
+    "$28$",
+    "$42$"
+  ],
+  "answer": 1,
+  "solution": "Z każdego z $7$ wierzchołków wychodzą $4$ przekątne, a każdą liczymy wtedy dwa razy. Wszystkich przekątnych jest $\\frac{7\\cdot 4}{2}=14$."
+}

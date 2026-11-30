@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-09",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Kąt $\\alpha$ jest ostry oraz $\\sin\\alpha=\\frac{3}{5}$. Cosinus kąta $\\alpha$ jest równy",
+  "options": [
+    "$\\frac{4}{5}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{16}{25}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 0,
+  "solution": "$\\cos^2\\alpha=1-\\frac{9}{25}=\\frac{16}{25}$. Kąt jest ostry, więc $\\cos\\alpha=\\frac{4}{5}$."
+}

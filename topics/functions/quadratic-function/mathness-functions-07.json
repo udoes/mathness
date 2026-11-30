@@ -1,0 +1,21 @@
+{
+  "id": "mathness-functions-07",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Miejscami zerowymi funkcji kwadratowej $f(x)=a(x+1)(x-5)$ są liczby $-1$ i $5$. Ponadto $f(1)=-16$.",
+  "blanks": [
+    {
+      "text": "Współczynnik $a$ jest równy",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "text": "Najmniejsza wartość funkcji $f$ jest równa",
+      "answers": [
+        "-18"
+      ]
+    }
+  ],
+  "solution": "$f(1)=a\\cdot 2\\cdot(-4)=-8a=-16$, więc $a=2$. Pierwsza współrzędna wierzchołka to $\\frac{-1+5}{2}=2$, a najmniejsza wartość to $f(2)=2\\cdot 3\\cdot(-3)=-18$."
+}

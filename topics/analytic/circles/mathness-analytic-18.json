@@ -1,0 +1,17 @@
+{
+  "id": "mathness-analytic-18",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Dany jest okrąg o równaniu $x^2+(y-2)^2=16$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Odległość środka tego okręgu od punktu $(0,0)$ jest większa od promienia okręgu.",
+      "answer": false
+    },
+    {
+      "text": "Punkt $(0,6)$ leży na tym okręgu.",
+      "answer": true
+    }
+  ],
+  "solution": "$0^2+(6-2)^2=16$, więc punkt $(0,6)$ leży na okręgu. Środkiem jest punkt $(0,2)$, a promień jest równy $4$. Odległość środka od punktu $(0,0)$ jest równa $2$, czyli jest mniejsza od promienia."
+}

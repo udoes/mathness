@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Rozważamy liczby trzycyfrowe większe od $300$, zapisane wyłącznie za pomocą cyfr ze zbioru $\\{1,2,3,4,5\\}$. Cyfry w zapisie liczby nie mogą się powtarzać. Takich liczb jest",
+  "options": [
+    "$24$",
+    "$60$",
+    "$75$",
+    "$36$"
+  ],
+  "answer": 3,
+  "solution": "Cyfrą setek musi być $3$, $4$ lub $5$. Cyfrę dziesiątek można wtedy wybrać na $4$ sposoby, a cyfrę jedności na $3$. Razem jest $3\\cdot 4\\cdot 3=36$ liczb."
+}

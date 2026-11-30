@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wszystkie krawędzie graniastosłupa prawidłowego trójkątnego mają długość $4$. Objętość tego graniastosłupa jest równa",
+  "options": [
+    "$16$",
+    "$8\\sqrt{3}$",
+    "$64$",
+    "$16\\sqrt{3}$"
+  ],
+  "answer": 3,
+  "solution": "Pole podstawy jest równe $\\frac{4^2\\sqrt{3}}{4}=4\\sqrt{3}$, więc objętość jest równa $4\\sqrt{3}\\cdot 4=16\\sqrt{3}$."
+}

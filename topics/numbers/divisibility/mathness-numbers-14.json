@@ -1,0 +1,7 @@
+{
+  "id": "mathness-numbers-14",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej nieparzystej liczby całkowitej $n$ liczba $n^2+2n+5$ jest podzielna przez $4$.",
+  "solution": "Niech $n=2k+1$, gdzie $k$ jest liczbą całkowitą. Wtedy $n^2+2n+5=(4k^2+4k+1)+(4k+2)+5=4k^2+8k+8=4(k^2+2k+2)$.\n\nLiczba $k^2+2k+2$ jest całkowita, więc $n^2+2n+5$ dzieli się przez $4$, co należało wykazać."
+}

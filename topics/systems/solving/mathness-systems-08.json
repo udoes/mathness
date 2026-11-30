@@ -1,0 +1,15 @@
+{
+  "id": "mathness-systems-08",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Para liczb $(x,y)$ jest rozwiązaniem układu równań\n\n$$\\begin{cases}2x+3y=13\\\\ 3x+2y=12\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Suma $x+y$ jest równa",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "Po dodaniu równań stronami otrzymujemy $5x+5y=25$, więc $x+y=5$."
+}

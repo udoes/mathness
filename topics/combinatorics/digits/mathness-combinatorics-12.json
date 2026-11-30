@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-12",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Rozważamy wszystkie liczby naturalne czterocyfrowe podzielne przez $5$.",
+  "blanks": [
+    {
+      "text": "Liczba takich liczb jest równa",
+      "answers": [
+        "1800"
+      ]
+    }
+  ],
+  "solution": "Cyfrę tysięcy można wybrać na $9$ sposobów, cyfry setek i dziesiątek na $10$ sposobów każdą, a cyfrą jedności musi być $0$ lub $5$. Razem jest $9\\cdot 10\\cdot 10\\cdot 2=1800$ liczb."
+}

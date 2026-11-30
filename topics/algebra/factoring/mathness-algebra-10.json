@@ -1,0 +1,15 @@
+{
+  "id": "mathness-algebra-10",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Wielomian $W(x)=x^3+mx-10$ dla $x=2$ przyjmuje wartość $0$.",
+  "blanks": [
+    {
+      "text": "Liczba $m$ jest równa",
+      "answers": [
+        "1"
+      ]
+    }
+  ],
+  "solution": "$W(2)=8+2m-10=2m-2$. Z warunku $2m-2=0$ otrzymujemy $m=1$."
+}

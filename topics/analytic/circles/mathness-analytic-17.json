@@ -1,0 +1,27 @@
+{
+  "id": "mathness-analytic-17",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są punkty $A=(-2,1)$ oraz $B=(6,7)$. Odcinek $AB$ jest średnicą okręgu o środku $S$.",
+  "blanks": [
+    {
+      "text": "Pierwsza współrzędna punktu $S$",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "text": "Druga współrzędna punktu $S$",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "text": "Promień tego okręgu",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "$S=\\left(\\frac{-2+6}{2},\\frac{1+7}{2}\\right)=(2,4)$. $|AB|=\\sqrt{8^2+6^2}=10$, więc promień jest równy $5$."
+}

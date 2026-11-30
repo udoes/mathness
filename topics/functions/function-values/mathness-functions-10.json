@@ -1,0 +1,15 @@
+{
+  "id": "mathness-functions-10",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Funkcja $f$ każdej liczbie ze zbioru $\\{1,2,3,4,5,6\\}$ przyporządkowuje resztę z dzielenia kwadratu tej liczby przez $5$.",
+  "blanks": [
+    {
+      "text": "Liczba elementów zbioru wartości funkcji $f$ jest równa",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "Kwadraty podanych liczb to $1$, $4$, $9$, $16$, $25$, $36$. Reszty z dzielenia przez $5$ są równe kolejno $1$, $4$, $4$, $1$, $0$, $1$. Zbiorem wartości jest $\\{0,1,4\\}$, który ma $3$ elementy."
+}

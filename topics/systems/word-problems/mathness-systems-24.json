@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-24",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Suma dwóch liczb jest równa $40$, a $25\\%$ pierwszej z nich jest równe $15\\%$ drugiej. Większa z tych liczb jest równa",
+  "options": [
+    "$15$",
+    "$24$",
+    "$30$",
+    "$25$"
+  ],
+  "answer": 3,
+  "solution": "Niech $x$ oznacza pierwszą liczbę, a $y$ – drugą. Wtedy $0{,}25x=0{,}15y$, więc $x=0{,}6y$. Podstawiamy: $1{,}6y=40$, czyli $y=25$ i $x=15$."
+}

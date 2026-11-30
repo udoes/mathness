@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-07",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W trójkącie $ABC$ punkt $D$ leży na boku $AC$, a punkt $E$ na boku $BC$. Odcinek $DE$ jest równoległy do boku $AB$. Ponadto $|CD|=4$, $|DA|=6$ oraz $|AB|=15$.",
+  "blanks": [
+    {
+      "text": "Długość odcinka $DE$ jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "Trójkąty $DEC$ i $ABC$ są podobne, więc $\\frac{|DE|}{|AB|}=\\frac{|CD|}{|CA|}=\\frac{4}{10}$. Stąd $|DE|=15\\cdot\\frac{4}{10}=6$."
+}

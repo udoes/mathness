@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Proste o równaniach $y=(2m-1)x$ oraz $y=-\\frac{1}{5}x+3$ są prostopadłe. Liczba $m$ jest równa",
+  "options": [
+    "$-2$",
+    "$\\frac{2}{5}$",
+    "$5$",
+    "$3$"
+  ],
+  "answer": 3,
+  "solution": "Z warunku prostopadłości $(2m-1)\\cdot\\left(-\\frac{1}{5}\\right)=-1$, więc $2m-1=5$ i $m=3$."
+}

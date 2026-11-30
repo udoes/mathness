@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wartość wyrażenia $\\frac{a^2-b^2}{a+b}$ dla $a=\\sqrt{3}+2$ i $b=\\sqrt{3}-1$ jest równa",
+  "options": [
+    "$3$",
+    "$1$",
+    "$2\\sqrt{3}$",
+    "$2\\sqrt{3}+1$"
+  ],
+  "answer": 0,
+  "solution": "Dla $a+b\\neq 0$ mamy $\\frac{a^2-b^2}{a+b}=a-b$. Stąd $(\\sqrt{3}+2)-(\\sqrt{3}-1)=3$."
+}

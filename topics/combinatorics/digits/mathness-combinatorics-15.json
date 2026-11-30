@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba czterocyfrowa jest palindromem, gdy czytana od lewej do prawej i od prawej do lewej jest taka sama, np. $3773$. Wszystkich takich liczb jest",
+  "options": [
+    "$90$",
+    "$81$",
+    "$100$",
+    "$900$"
+  ],
+  "answer": 0,
+  "solution": "Palindrom jest wyznaczony przez dwie pierwsze cyfry. Pierwszą można wybrać na $9$ sposobów, a drugą na $10$. Razem jest $90$ takich liczb."
+}

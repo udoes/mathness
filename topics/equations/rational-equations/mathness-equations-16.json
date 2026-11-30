@@ -1,0 +1,21 @@
+{
+  "id": "mathness-equations-16",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozwiąż równanie $\\frac{x+6}{x}=x$.",
+  "blanks": [
+    {
+      "text": "Mniejsze rozwiązanie",
+      "answers": [
+        "-2"
+      ]
+    },
+    {
+      "text": "Większe rozwiązanie",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "Dla $x\\neq 0$ mamy $x+6=x^2$, czyli $x^2-x-6=0$. $\\Delta=25$, więc $x_1=-2$ oraz $x_2=3$. Obie liczby spełniają założenie."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-08",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W grupie jest $6$ chłopców i $8$ dziewcząt. Wybieramy z niej jednego chłopca i jedną dziewczynę. Można to zrobić na",
+  "options": [
+    "$48$ sposobów",
+    "$14$ sposobów",
+    "$91$ sposobów",
+    "$96$ sposobów"
+  ],
+  "answer": 0,
+  "solution": "Z reguły mnożenia otrzymujemy $6\\cdot 8=48$ sposobów."
+}

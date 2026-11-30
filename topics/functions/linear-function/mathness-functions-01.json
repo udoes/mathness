@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-01",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcja liniowa $f(x)=(2m-6)x+1$ jest rosnąca wtedy i tylko wtedy, gdy",
+  "options": [
+    "$m<3$",
+    "$m>3$",
+    "$m>-3$",
+    "$m>6$"
+  ],
+  "answer": 1,
+  "solution": "Funkcja liniowa jest rosnąca, gdy jej współczynnik kierunkowy jest dodatni: $2m-6>0$, czyli $m>3$."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-systems-09",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Para liczb $(x,y)$ jest rozwiązaniem układu równań\n\n$$\\begin{cases}x+2y=4\\\\ 3x-y=5\\end{cases}$$\n\nOceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Liczba $x$ jest dwa razy większa od liczby $y$.",
+      "answer": true
+    },
+    {
+      "text": "Suma $x+y$ jest liczbą parzystą.",
+      "answer": false
+    }
+  ],
+  "solution": "Z drugiego równania $y=3x-5$, więc $x+6x-10=4$. Stąd $x=2$ i $y=1$. Liczba $2$ jest dwa razy większa od $1$, a suma jest równa $3$, czyli jest nieparzysta."
+}

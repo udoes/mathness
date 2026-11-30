@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Rzucamy trzy razy symetryczną monetą. Prawdopodobieństwo, że wypadną dokładnie dwa orły, jest równe",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 1,
+  "solution": "Wszystkich wyników jest $2^3=8$. Dokładnie dwa orły są w trzech z nich: $OOR$, $ORO$ i $ROO$. Prawdopodobieństwo jest równe $\\frac{3}{8}$."
+}

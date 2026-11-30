@@ -1,0 +1,17 @@
+{
+  "id": "mathness-systems-14",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Dany jest układ równań\n\n$$\\begin{cases}x+y=3\\\\ 2x+2y=6\\end{cases}$$\n\nOceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Ten układ ma dokładnie jedno rozwiązanie.",
+      "answer": false
+    },
+    {
+      "text": "Para liczb $x=1$ i $y=2$ jest rozwiązaniem tego układu.",
+      "answer": true
+    }
+  ],
+  "solution": "$1+2=3$ oraz $2\\cdot 1+2\\cdot 2=6$, więc podana para jest rozwiązaniem. Drugie równanie powstaje z pierwszego po pomnożeniu przez $2$, dlatego układ ma nieskończenie wiele rozwiązań."
+}

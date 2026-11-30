@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-01",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przekątna sześcianu ma długość $6\\sqrt{3}$. Objętość tego sześcianu jest równa",
+  "options": [
+    "$216$",
+    "$36$",
+    "$72$",
+    "$216\\sqrt{3}$"
+  ],
+  "answer": 0,
+  "solution": "Przekątna sześcianu o krawędzi $a$ ma długość $a\\sqrt{3}$, więc $a=6$. Objętość jest równa $6^3=216$."
+}

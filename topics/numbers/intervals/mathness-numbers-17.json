@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-17",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich rozwiązań nierówności $|x-2|<5$ jest",
+  "options": [
+    "$(-3,7)$",
+    "$(-7,3)$",
+    "$(3,7)$",
+    "$(-\\infty,-3)\\cup(7,\\infty)$"
+  ],
+  "answer": 0,
+  "solution": "Szukamy liczb, których odległość od $2$ jest mniejsza niż $5$. Stąd $2-5<x<2+5$, czyli $x\\in(-3,7)$."
+}

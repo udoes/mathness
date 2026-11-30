@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Para liczb $x=2$ i $y=-1$ jest rozwiązaniem układu równań\n\n$$\\begin{cases}ax+y=5\\\\ x+by=5\\end{cases}$$\n\nWynika z tego, że",
+  "options": [
+    "$a=3$ i $b=3$",
+    "$a=2$ i $b=-3$",
+    "$a=3$ i $b=-3$",
+    "$a=-3$ i $b=3$"
+  ],
+  "answer": 2,
+  "solution": "Podstawiamy podane liczby: $2a-1=5$, więc $a=3$, oraz $2-b=5$, więc $b=-3$."
+}

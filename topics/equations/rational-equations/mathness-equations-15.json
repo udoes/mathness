@@ -1,0 +1,15 @@
+{
+  "id": "mathness-equations-15",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dane jest równanie $\\frac{x(x-1)(x+5)}{x^2-1}=0$.",
+  "blanks": [
+    {
+      "text": "Liczba rozwiązań rzeczywistych tego równania jest równa",
+      "answers": [
+        "2"
+      ]
+    }
+  ],
+  "solution": "Z założenia $x^2-1\\neq 0$, czyli $x\\neq 1$ i $x\\neq -1$. Licznik jest równy $0$ dla $x=0$, $x=1$ lub $x=-5$. Odrzucamy $x=1$, więc zostają $2$ rozwiązania."
+}

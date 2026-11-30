@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-10",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Krawędź podstawy ostrosłupa prawidłowego czworokątnego ma długość $10$, a wysokość tego ostrosłupa jest równa $12$.",
+  "blanks": [
+    {
+      "text": "Pole powierzchni bocznej tego ostrosłupa jest równe",
+      "answers": [
+        "260"
+      ]
+    }
+  ],
+  "solution": "Wysokość ściany bocznej jest równa $\\sqrt{12^2+5^2}=13$. Pole powierzchni bocznej jest równe $4\\cdot\\frac{1}{2}\\cdot 10\\cdot 13=260$."
+}

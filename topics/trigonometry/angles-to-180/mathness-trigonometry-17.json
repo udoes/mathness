@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-17",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Kąt $\\alpha$ jest rozwarty oraz $\\sin\\alpha=\\frac{8}{17}$. Cosinus kąta $\\alpha$ jest równy",
+  "options": [
+    "$-\\frac{9}{17}$",
+    "$-\\frac{15}{17}$",
+    "$-\\frac{8}{15}$",
+    "$\\frac{15}{17}$"
+  ],
+  "answer": 1,
+  "solution": "$\\cos^2\\alpha=1-\\frac{64}{289}=\\frac{225}{289}$. Cosinus kąta rozwartego jest ujemny, więc $\\cos\\alpha=-\\frac{15}{17}$."
+}

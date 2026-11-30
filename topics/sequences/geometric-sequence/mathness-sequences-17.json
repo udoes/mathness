@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-17",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W ciągu geometrycznym $(a_n)$, określonym dla $n\\geq 1$, pierwszy wyraz jest równy $5$, a iloraz jest równy $2$.",
+  "blanks": [
+    {
+      "text": "Suma sześciu początkowych wyrazów tego ciągu jest równa",
+      "answers": [
+        "315"
+      ]
+    }
+  ],
+  "solution": "$S_6=5\\cdot\\frac{1-2^6}{1-2}=5\\cdot 63=315$."
+}

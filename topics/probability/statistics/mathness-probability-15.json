@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Mediana zestawu liczb $2$, $8$, $5$, $10$, $7$, $16$ jest równa",
+  "options": [
+    "$7{,}5$",
+    "$7$",
+    "$8$",
+    "$10$"
+  ],
+  "answer": 0,
+  "solution": "Po uporządkowaniu otrzymujemy $2$, $5$, $7$, $8$, $10$, $16$. Mediana jest średnią dwóch środkowych liczb: $\\frac{7+8}{2}=7{,}5$."
+}

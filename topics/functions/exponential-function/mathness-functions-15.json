@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Punkt $\\left(3,\\frac{27}{8}\\right)$ należy do wykresu funkcji wykładniczej $f(x)=a^x$. Liczba $a$ jest równa",
+  "options": [
+    "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{9}{8}$",
+    "$3$"
+  ],
+  "answer": 0,
+  "solution": "$a^3=\\frac{27}{8}=\\left(\\frac{3}{2}\\right)^3$, więc $a=\\frac{3}{2}$."
+}

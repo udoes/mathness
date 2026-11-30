@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-05",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Rzucamy trzy razy symetryczną sześcienną kostką do gry i zapisujemy kolejne wyniki.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych wyników tego doświadczenia jest równa",
+      "answers": [
+        "216"
+      ]
+    }
+  ],
+  "solution": "W każdym rzucie może wypaść $6$ wyników, więc wszystkich możliwości jest $6^3=216$."
+}

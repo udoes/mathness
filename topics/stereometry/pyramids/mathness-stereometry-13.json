@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Podstawą ostrosłupa jest prostokąt o bokach długości $4$ i $9$, a wysokość tego ostrosłupa jest równa $5$. Objętość ostrosłupa jest równa",
+  "options": [
+    "$60$",
+    "$36$",
+    "$90$",
+    "$180$"
+  ],
+  "answer": 0,
+  "solution": "$V=\\frac{1}{3}\\cdot 4\\cdot 9\\cdot 5=60$."
+}

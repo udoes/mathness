@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla $x\\neq 5$ wyrażenie $\\frac{x^2-25}{2x-10}$ jest równe",
+  "options": [
+    "$\\frac{x-5}{2}$",
+    "$\\frac{x}{2}$",
+    "$\\frac{x+5}{2}$",
+    "$x+5$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac{(x-5)(x+5)}{2(x-5)}=\\frac{x+5}{2}$."
+}

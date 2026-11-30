@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-03",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=3n-20$ dla każdej liczby naturalnej $n\\geq 1$.",
+  "blanks": [
+    {
+      "text": "Liczba ujemnych wyrazów tego ciągu jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "$3n-20<0$, więc $n<6\\frac{2}{3}$. Warunek spełniają liczby $n=1,2,\\ldots,6$, czyli jest $6$ takich wyrazów."
+}

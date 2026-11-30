@@ -1,0 +1,15 @@
+{
+  "id": "mathness-analytic-21",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest trójkąt o wierzchołkach $A=(-3,1)$, $B=(5,1)$ oraz $C=(4,5)$. Punkt $M$ jest środkiem boku $AB$.",
+  "blanks": [
+    {
+      "text": "Długość środkowej $CM$ jest równa",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "$M=\\left(\\frac{-3+5}{2},\\frac{1+1}{2}\\right)=(1,1)$, więc $|CM|=\\sqrt{(4-1)^2+(5-1)^2}=5$."
+}

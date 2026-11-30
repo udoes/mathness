@@ -1,0 +1,8 @@
+{
+  "id": "mathness-sequences-11",
+  "points": 3,
+  "type": "open",
+  "prompt": "Suma trzech liczb, które tworzą rosnący ciąg arytmetyczny, jest równa $21$, a iloczyn pierwszej i trzeciej z tych liczb jest równy $40$. Wyznacz te liczby.",
+  "answer": "$4$, $7$, $10$",
+  "solution": "Oznaczmy te liczby przez $a-r$, $a$, $a+r$, gdzie $r>0$. Ich suma jest równa $3a=21$, więc $a=7$. Z warunku $(7-r)(7+r)=40$ otrzymujemy $r^2=9$, czyli $r=3$. Szukane liczby to $4$, $7$ i $10$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=\\frac{2n+10}{n}$ dla każdej liczby naturalnej $n\\geq 1$.",
+  "blanks": [
+    {
+      "text": "Liczba wyrazów tego ciągu, które są liczbami całkowitymi, jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "$a_n=2+\\frac{10}{n}$, więc wyraz jest liczbą całkowitą, gdy $n$ jest dzielnikiem liczby $10$. Takimi liczbami są $1$, $2$, $5$ i $10$, czyli są $4$ takie wyrazy."
+}

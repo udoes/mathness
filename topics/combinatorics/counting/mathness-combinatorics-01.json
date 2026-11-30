@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-01",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W menu są $3$ zupy, $5$ dań głównych i $4$ desery. Zestaw obiadowy składa się z jednej zupy, jednego dania głównego i jednego deseru.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych zestawów jest równa",
+      "answers": [
+        "60"
+      ]
+    }
+  ],
+  "solution": "Z reguły mnożenia otrzymujemy $3\\cdot 5\\cdot 4=60$."
+}

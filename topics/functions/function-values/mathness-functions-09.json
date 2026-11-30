@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-09",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x+4}{x-2}$ dla każdej liczby rzeczywistej $x\\neq 2$. Wartość $f(3)$ jest równa",
+  "options": [
+    "$-7$",
+    "$7$",
+    "$1$",
+    "$5$"
+  ],
+  "answer": 1,
+  "solution": "$f(3)=\\frac{3+4}{3-2}=7$."
+}

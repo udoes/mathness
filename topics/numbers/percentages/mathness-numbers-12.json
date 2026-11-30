@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $a$ jest o $60\\%$ większa od liczby dodatniej $b$. Liczba $b$ jest mniejsza od liczby $a$ o",
+  "options": [
+    "$37{,}5\\%$",
+    "$40\\%$",
+    "$60\\%$",
+    "$62{,}5\\%$"
+  ],
+  "answer": 0,
+  "solution": "$a=1{,}6b$, więc $\\frac{a-b}{a}=\\frac{0{,}6b}{1{,}6b}=0{,}375=37{,}5\\%$."
+}

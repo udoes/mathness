@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-08",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Trzywyrazowy ciąg $(x,8,2x+1)$ jest arytmetyczny. Liczba $x$ jest równa",
+  "options": [
+    "$3$",
+    "$7$",
+    "$8$",
+    "$5$"
+  ],
+  "answer": 3,
+  "solution": "Środkowy wyraz jest średnią arytmetyczną wyrazów skrajnych: $2\\cdot 8=x+2x+1$. Stąd $3x=15$ i $x=5$."
+}

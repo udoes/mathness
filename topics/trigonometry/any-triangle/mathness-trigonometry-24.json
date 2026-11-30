@@ -1,0 +1,16 @@
+{
+  "id": "mathness-trigonometry-24",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Boki trójkąta mają długości $7$, $8$ i $13$.",
+  "blanks": [
+    {
+      "text": "Miara największego kąta tego trójkąta, w stopniach, jest równa",
+      "answers": [
+        "120",
+        "120°"
+      ]
+    }
+  ],
+  "solution": "Największy kąt $\\gamma$ leży naprzeciw boku o długości $13$. Z twierdzenia cosinusów $\\cos\\gamma=\\frac{49+64-169}{2\\cdot 7\\cdot 8}=\\frac{-56}{112}=-\\frac{1}{2}$, więc $\\gamma=120^\\circ$."
+}

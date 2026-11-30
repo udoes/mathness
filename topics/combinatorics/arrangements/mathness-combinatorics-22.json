@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-22",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ala, Bartek i dwie inne osoby siadają w jednym rzędzie na czterech krzesłach. Ala i Bartek chcą siedzieć obok siebie. Liczba możliwych ustawień jest równa",
+  "options": [
+    "$6$",
+    "$18$",
+    "$24$",
+    "$12$"
+  ],
+  "answer": 3,
+  "solution": "Alę i Bartka traktujemy jak jeden blok. Blok i dwie osoby można ustawić na $6$ sposobów, a Ala i Bartek mogą usiąść w bloku na $2$ sposoby. Razem jest $6\\cdot 2=12$ ustawień."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-planimetry-13",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Dwa kąty trójkąta $T_1$ mają miary $40^\\circ$ i $75^\\circ$, a dwa kąty trójkąta $T_2$ mają miary $75^\\circ$ i $65^\\circ$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Trójkąt $T_1$ jest rozwartokątny.",
+      "answer": false
+    },
+    {
+      "text": "Trójkąty $T_1$ i $T_2$ są podobne.",
+      "answer": true
+    }
+  ],
+  "solution": "Trzeci kąt trójkąta $T_1$ ma miarę $65^\\circ$, a trzeci kąt trójkąta $T_2$ – $40^\\circ$. Oba trójkąty mają więc kąty o miarach $40^\\circ$, $65^\\circ$ i $75^\\circ$. Są podobne i ostrokątne."
+}

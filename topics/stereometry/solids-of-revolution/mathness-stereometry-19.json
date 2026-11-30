@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przyprostokątne trójkąta prostokątnego mają długości $3$ i $4$. Trójkąt obrócono wokół krótszej przyprostokątnej. Objętość otrzymanego stożka jest równa",
+  "options": [
+    "$16\\pi$",
+    "$12\\pi$",
+    "$36\\pi$",
+    "$48\\pi$"
+  ],
+  "answer": 0,
+  "solution": "Wysokość stożka jest równa $3$, a promień podstawy $4$. Objętość jest równa $\\frac{1}{3}\\pi\\cdot 4^2\\cdot 3=16\\pi$."
+}

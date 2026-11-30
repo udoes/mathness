@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Prosta $k$ jest styczna w punkcie $A$ do okręgu o środku w punkcie $O$. Cięciwa $AB$ tworzy z prostą $k$ kąt ostry o mierze $40^\\circ$. Kąt wypukły $AOB$ ma miarę",
+  "options": [
+    "$40^\\circ$",
+    "$50^\\circ$",
+    "$80^\\circ$",
+    "$100^\\circ$"
+  ],
+  "answer": 2,
+  "solution": "Promień $OA$ jest prostopadły do stycznej, więc kąt $OAB$ ma miarę $90^\\circ-40^\\circ=50^\\circ$. Trójkąt $AOB$ jest równoramienny, więc kąt $AOB$ ma miarę $180^\\circ-2\\cdot 50^\\circ=80^\\circ$."
+}

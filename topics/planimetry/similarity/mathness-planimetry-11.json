@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dwa trójkąty są podobne w skali $3$, a pole mniejszego z nich jest równe $8$. Pole większego trójkąta jest równe",
+  "options": [
+    "$72$",
+    "$11$",
+    "$24$",
+    "$216$"
+  ],
+  "answer": 0,
+  "solution": "Stosunek pól figur podobnych jest równy kwadratowi skali podobieństwa, więc szukane pole jest równe $8\\cdot 3^2=72$."
+}

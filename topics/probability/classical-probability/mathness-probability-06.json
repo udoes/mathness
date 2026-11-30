@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W urnie jest $5$ kul białych i $7$ kul czarnych. Losujemy jedną kulę. Prawdopodobieństwo wylosowania kuli białej jest równe",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{7}{12}$",
+    "$\\frac{5}{7}$"
+  ],
+  "answer": 1,
+  "solution": "W urnie jest $12$ kul, w tym $5$ białych. Prawdopodobieństwo jest równe $\\frac{5}{12}$."
+}

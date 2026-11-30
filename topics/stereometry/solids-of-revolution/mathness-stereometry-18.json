@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-18",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Promień kuli jest równy $5$. Pole powierzchni tej kuli jest równe",
+  "options": [
+    "$100\\pi$",
+    "$25\\pi$",
+    "$50\\pi$",
+    "$\\frac{500}{3}\\pi$"
+  ],
+  "answer": 0,
+  "solution": "$P=4\\pi r^2=4\\pi\\cdot 25=100\\pi$."
+}

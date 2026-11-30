@@ -1,0 +1,16 @@
+{
+  "id": "mathness-systems-20",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Zmieszano roztwór soli o stężeniu $10\\%$ z roztworem o stężeniu $30\\%$. Otrzymano $8$ kg roztworu o stężeniu $25\\%$.",
+  "blanks": [
+    {
+      "text": "Masa użytego roztworu o stężeniu $30\\%$, w kilogramach, jest równa",
+      "answers": [
+        "6",
+        "6 kg"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza masę roztworu o stężeniu $10\\%$, a $y$ – masę roztworu o stężeniu $30\\%$. Wtedy $x+y=8$ oraz $0{,}1x+0{,}3y=0{,}25\\cdot 8=2$. Podstawiamy $x=8-y$: $0{,}8+0{,}2y=2$, więc $y=6$."
+}

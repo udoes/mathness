@@ -1,0 +1,15 @@
+{
+  "id": "mathness-analytic-09",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Proste o równaniach $y=(m+1)x-2$ oraz $y=3x+4$ są równoległe.",
+  "blanks": [
+    {
+      "text": "Liczba $m$ jest równa",
+      "answers": [
+        "2"
+      ]
+    }
+  ],
+  "solution": "Współczynniki kierunkowe prostych równoległych są równe: $m+1=3$, więc $m=2$."
+}

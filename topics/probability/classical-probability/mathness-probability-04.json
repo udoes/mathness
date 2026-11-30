@@ -1,0 +1,18 @@
+{
+  "id": "mathness-probability-04",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rzucamy dwa razy symetryczną sześcienną kostką do gry.",
+  "blanks": [
+    {
+      "text": "Prawdopodobieństwo, że iloczyn wyrzuconych oczek będzie nieparzysty, jest równe",
+      "answers": [
+        "1/4",
+        "0,25",
+        "9/36",
+        "3/12"
+      ]
+    }
+  ],
+  "solution": "Iloczyn jest nieparzysty, gdy w obu rzutach wypadnie nieparzysta liczba oczek. Takich par jest $3\\cdot 3=9$, więc prawdopodobieństwo jest równe $\\frac{9}{36}=\\frac{1}{4}$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-10",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozważamy wszystkie liczby naturalne dwucyfrowe podzielne przez $4$.",
+  "blanks": [
+    {
+      "text": "Suma tych liczb jest równa",
+      "answers": [
+        "1188"
+      ]
+    }
+  ],
+  "solution": "Są to liczby $12,16,\\ldots,96$, które tworzą ciąg arytmetyczny o różnicy $4$. Jest ich $\\frac{96-12}{4}+1=22$, a ich suma jest równa $\\frac{12+96}{2}\\cdot 22=1188$."
+}

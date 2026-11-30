@@ -1,0 +1,15 @@
+{
+  "id": "mathness-algebra-03",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Liczby rzeczywiste $a$ i $b$ spełniają warunki $a+b=7$ oraz $ab=10$.",
+  "blanks": [
+    {
+      "text": "Wartość wyrażenia $a^2+b^2$ jest równa",
+      "answers": [
+        "29"
+      ]
+    }
+  ],
+  "solution": "$a^2+b^2=(a+b)^2-2ab=49-20=29$."
+}

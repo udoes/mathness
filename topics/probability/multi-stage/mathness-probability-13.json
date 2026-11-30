@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ze zbioru $\\{1,2,3,4\\}$ losujemy kolejno dwie liczby ze zwracaniem. Prawdopodobieństwo, że ich suma będzie równa $5$, jest równe",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{8}$",
+    "$\\frac{5}{16}$",
+    "$\\frac{1}{3}$"
+  ],
+  "answer": 0,
+  "solution": "Wszystkich par jest $16$. Sumę $5$ dają pary $(1,4)$, $(2,3)$, $(3,2)$ i $(4,1)$. Prawdopodobieństwo jest równe $\\frac{4}{16}=\\frac{1}{4}$."
+}

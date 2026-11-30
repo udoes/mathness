@@ -1,0 +1,17 @@
+{
+  "id": "mathness-sequences-04",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=(-1)^n\\cdot(n+2)$ dla każdej liczby naturalnej $n\\geq 1$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Ciąg $(a_n)$ jest rosnący.",
+      "answer": false
+    },
+    {
+      "text": "Czwarty wyraz tego ciągu jest równy $6$.",
+      "answer": true
+    }
+  ],
+  "solution": "$a_4=1\\cdot 6=6$. Ciąg nie jest rosnący, ponieważ np. $a_2=4$, a $a_3=-5$."
+}

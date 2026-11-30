@@ -1,0 +1,16 @@
+{
+  "id": "mathness-probability-19",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Średnia wieku czterech osób jest równa $25$ lat. Do grupy dołączyła piąta osoba i średnia wieku wzrosła do $27$ lat.",
+  "blanks": [
+    {
+      "text": "Piąta osoba ma tyle lat:",
+      "answers": [
+        "35",
+        "35 lat"
+      ]
+    }
+  ],
+  "solution": "Suma lat czterech osób jest równa $4\\cdot 25=100$, a pięciu osób $5\\cdot 27=135$. Piąta osoba ma więc $35$ lat."
+}

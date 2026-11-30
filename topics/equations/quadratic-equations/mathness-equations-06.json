@@ -1,0 +1,15 @@
+{
+  "id": "mathness-equations-06",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dane jest równanie $(x-4)(3x+6)=0$.",
+  "blanks": [
+    {
+      "text": "Iloczyn wszystkich rozwiązań tego równania jest równy",
+      "answers": [
+        "-8"
+      ]
+    }
+  ],
+  "solution": "Rozwiązaniami są $x=4$ oraz $x=-2$. Ich iloczyn jest równy $-8$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-16",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozważamy wszystkie liczby naturalne trzycyfrowe, w których zapisie cyfra $7$ występuje dokładnie raz.",
+  "blanks": [
+    {
+      "text": "Liczba takich liczb jest równa",
+      "answers": [
+        "225"
+      ]
+    }
+  ],
+  "solution": "Jeśli $7$ jest cyfrą setek, pozostałe cyfry można wybrać na $9\\cdot 9=81$ sposobów. Jeśli $7$ jest cyfrą dziesiątek, cyfrę setek można wybrać na $8$ sposobów, a cyfrę jedności na $9$, co daje $72$ liczby. Jeśli $7$ jest cyfrą jedności, też otrzymujemy $72$ liczby. Razem jest $81+72+72=225$ liczb."
+}

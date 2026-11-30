@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_{\\frac{1}{2}}8+\\log_{\\frac{1}{2}}4$ jest równa",
+  "options": [
+    "$-6$",
+    "$5$",
+    "$6$",
+    "$-5$"
+  ],
+  "answer": 3,
+  "solution": "Suma jest równa $\\log_{\\frac{1}{2}}32$. Ponieważ $\\left(\\frac{1}{2}\\right)^{-5}=32$, wynik jest równy $-5$."
+}

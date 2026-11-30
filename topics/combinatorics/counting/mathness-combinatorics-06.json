@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Rzucamy pięć razy symetryczną monetą i zapisujemy kolejne wyniki. Liczba wszystkich możliwych wyników tego doświadczenia jest równa",
+  "options": [
+    "$10$",
+    "$32$",
+    "$25$",
+    "$64$"
+  ],
+  "answer": 1,
+  "solution": "W każdym rzucie może wypaść orzeł lub reszka, więc wszystkich możliwości jest $2^5=32$."
+}

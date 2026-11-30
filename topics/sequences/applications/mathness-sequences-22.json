@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-22",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Piłka spadła z wysokości $250$ cm. Po każdym odbiciu wznosi się na wysokość równą $\\frac{3}{5}$ poprzedniej. Po trzecim odbiciu piłka wzniesie się na wysokość równą, w centymetrach,",
+  "options": [
+    "$54$",
+    "$32{,}4$",
+    "$90$",
+    "$150$"
+  ],
+  "answer": 0,
+  "solution": "$250\\cdot\\left(\\frac{3}{5}\\right)^3=250\\cdot\\frac{27}{125}=54$."
+}

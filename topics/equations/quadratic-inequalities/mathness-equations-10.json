@@ -1,0 +1,8 @@
+{
+  "id": "mathness-equations-10",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozwiąż nierówność $x^2-5x<14$.",
+  "answer": "$x\\in(-2,7)$",
+  "solution": "Zapisujemy nierówność w postaci $x^2-5x-14<0$. $\\Delta=25+56=81$, więc $x_1=-2$ oraz $x_2=7$. Ramiona paraboli są skierowane w górę, więc nierówność jest spełniona dla $x\\in(-2,7)$."
+}

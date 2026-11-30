@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-18",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Na półce ustawiamy w jednym rzędzie $4$ różne książki polskie i $3$ różne książki angielskie. Wszystkie książki angielskie mają stać obok siebie. Można to zrobić na",
+  "options": [
+    "$144$ sposoby",
+    "$360$ sposobów",
+    "$5040$ sposobów",
+    "$720$ sposobów"
+  ],
+  "answer": 3,
+  "solution": "Trzy książki angielskie traktujemy jak jeden blok. Blok i $4$ książki polskie można ustawić na $5\\cdot 4\\cdot 3\\cdot 2\\cdot 1=120$ sposobów, a książki w bloku na $3\\cdot 2\\cdot 1=6$ sposobów. Razem jest $120\\cdot 6=720$ sposobów."
+}

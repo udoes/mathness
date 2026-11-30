@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-04",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Krawędź podstawy graniastosłupa prawidłowego czworokątnego ma długość $5$, a pole powierzchni bocznej tego graniastosłupa jest równe $160$.",
+  "blanks": [
+    {
+      "text": "Objętość tego graniastosłupa jest równa",
+      "answers": [
+        "200"
+      ]
+    }
+  ],
+  "solution": "Pole powierzchni bocznej jest równe $4\\cdot 5\\cdot H=160$, więc $H=8$. Objętość jest równa $5^2\\cdot 8=200$."
+}

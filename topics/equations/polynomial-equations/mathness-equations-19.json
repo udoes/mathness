@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Największym rozwiązaniem równania $(x+7)(2x-5)(x^2-4)=0$ jest liczba",
+  "options": [
+    "$2$",
+    "$5$",
+    "$\\frac{5}{2}$",
+    "$7$"
+  ],
+  "answer": 2,
+  "solution": "Rozwiązaniami są $-7$, $-2$, $2$ oraz $\\frac{5}{2}$. Największa z tych liczb to $\\frac{5}{2}$."
+}

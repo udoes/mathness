@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-16",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Trzywyrazowy ciąg $(2,x,18)$ o wyrazach dodatnich jest geometryczny. Liczba $x$ jest równa",
+  "options": [
+    "$8$",
+    "$6$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 1,
+  "solution": "$x^2=2\\cdot 18=36$. Ponieważ $x>0$, mamy $x=6$."
+}

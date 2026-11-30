@@ -1,0 +1,21 @@
+{
+  "id": "mathness-sequences-23",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Suma $n$ początkowych wyrazów ciągu $(a_n)$ jest określona wzorem $S_n=n^2+4n$ dla każdej liczby naturalnej $n\\geq 1$.",
+  "blanks": [
+    {
+      "text": "Pierwszy wyraz ciągu $(a_n)$ jest równy",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "text": "Szósty wyraz ciągu $(a_n)$ jest równy",
+      "answers": [
+        "15"
+      ]
+    }
+  ],
+  "solution": "$a_1=S_1=1+4=5$. Szósty wyraz to różnica sum: $a_6=S_6-S_5=(36+24)-(25+20)=60-45=15$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $2\\log_6 2+\\log_6 9$ jest równa",
+  "options": [
+    "$2$",
+    "$1$",
+    "$6$",
+    "$36$"
+  ],
+  "answer": 0,
+  "solution": "$2\\log_6 2=\\log_6 4$, więc suma jest równa $\\log_6(4\\cdot 9)=\\log_6 36=2$."
+}

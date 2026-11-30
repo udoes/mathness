@@ -1,0 +1,8 @@
+{
+  "id": "mathness-equations-12",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozwiąż nierówność $2x^2\\geq 9x-4$.",
+  "answer": "$x\\in\\left(-\\infty,\\frac{1}{2}\\right]\\cup[4,\\infty)$",
+  "solution": "Zapisujemy nierówność w postaci $2x^2-9x+4\\geq 0$. $\\Delta=81-32=49$, więc $x_1=\\frac{9-7}{4}=\\frac{1}{2}$ oraz $x_2=\\frac{9+7}{4}=4$. Ramiona paraboli są skierowane w górę, więc $x\\in\\left(-\\infty,\\frac{1}{2}\\right]\\cup[4,\\infty)$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-03",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Najmniejszą liczbą całkowitą spełniającą nierówność $5(x-1)>3x+4$ jest",
+  "options": [
+    "$5$",
+    "$3$",
+    "$4$",
+    "$9$"
+  ],
+  "answer": 0,
+  "solution": "$5x-5>3x+4$, czyli $2x>9$ i $x>4{,}5$. Najmniejszą taką liczbą całkowitą jest $5$."
+}

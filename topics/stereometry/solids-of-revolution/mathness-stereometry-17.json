@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-17",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Objętość kuli jest równa $36\\pi$.",
+  "blanks": [
+    {
+      "text": "Promień tej kuli jest równy",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "$\\frac{4}{3}\\pi r^3=36\\pi$, więc $r^3=27$ i $r=3$."
+}

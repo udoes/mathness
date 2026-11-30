@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-09",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Ciąg arytmetyczny $(a_n)$ jest określony wzorem $a_n=4n-1$ dla każdej liczby naturalnej $n\\geq 1$.",
+  "blanks": [
+    {
+      "text": "Suma dwudziestu początkowych wyrazów tego ciągu jest równa",
+      "answers": [
+        "820"
+      ]
+    }
+  ],
+  "solution": "$a_1=3$ i $a_{20}=79$, więc $S_{20}=\\frac{3+79}{2}\\cdot 20=820$."
+}

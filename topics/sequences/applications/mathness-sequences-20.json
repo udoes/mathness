@@ -1,0 +1,15 @@
+{
+  "id": "mathness-sequences-20",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W pierwszym rzędzie sali kinowej jest $18$ miejsc, a w każdym następnym o $2$ miejsca więcej niż w poprzednim. W sali jest $15$ rzędów.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich miejsc w tej sali jest równa",
+      "answers": [
+        "480"
+      ]
+    }
+  ],
+  "solution": "Liczby miejsc tworzą ciąg arytmetyczny, w którym $a_1=18$ i $r=2$. Wtedy $a_{15}=18+14\\cdot 2=46$, a suma jest równa $\\frac{18+46}{2}\\cdot 15=480$."
+}

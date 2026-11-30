@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W ciągu arytmetycznym $(a_n)$, określonym dla $n\\geq 1$, pierwszy wyraz jest równy $7$, a różnica jest równa $-3$. Dziesiąty wyraz tego ciągu jest równy",
+  "options": [
+    "$-20$",
+    "$-23$",
+    "$-17$",
+    "$34$"
+  ],
+  "answer": 0,
+  "solution": "$a_{10}=a_1+9r=7+9\\cdot(-3)=-20$."
+}

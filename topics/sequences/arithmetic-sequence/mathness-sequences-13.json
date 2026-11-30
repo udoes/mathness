@@ -1,0 +1,7 @@
+{
+  "id": "mathness-sequences-13",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=5-2n$ dla każdej liczby naturalnej $n\\geq 1$. Wykaż, że ten ciąg jest arytmetyczny.",
+  "solution": "Obliczamy różnicę dwóch kolejnych wyrazów: $a_{n+1}-a_n=(5-2(n+1))-(5-2n)=5-2n-2-5+2n=-2$.\n\nTa różnica jest stała i nie zależy od $n$, więc ciąg $(a_n)$ jest arytmetyczny, co należało wykazać."
+}

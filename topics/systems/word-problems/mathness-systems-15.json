@@ -1,0 +1,23 @@
+{
+  "id": "mathness-systems-15",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Za $3$ zeszyty i $2$ długopisy zapłacono $23$ zł, a za $2$ takie same zeszyty i $4$ takie same długopisy – $26$ zł.",
+  "blanks": [
+    {
+      "text": "Cena jednego zeszytu, w złotych",
+      "answers": [
+        "5",
+        "5 zł"
+      ]
+    },
+    {
+      "text": "Cena jednego długopisu, w złotych",
+      "answers": [
+        "4",
+        "4 zł"
+      ]
+    }
+  ],
+  "solution": "Niech $z$ oznacza cenę zeszytu, a $d$ – cenę długopisu. Wtedy $3z+2d=23$ oraz $2z+4d=26$, czyli $z+2d=13$. Odejmujemy to równanie od pierwszego: $2z=10$, więc $z=5$ i $d=4$."
+}

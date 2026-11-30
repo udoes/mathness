@@ -1,0 +1,21 @@
+{
+  "id": "mathness-sequences-07",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W ciągu arytmetycznym $(a_n)$, określonym dla $n\\geq 1$, dane są wyrazy $a_3=8$ oraz $a_8=23$.",
+  "blanks": [
+    {
+      "text": "Różnica tego ciągu jest równa",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "text": "Pierwszy wyraz tego ciągu jest równy",
+      "answers": [
+        "2"
+      ]
+    }
+  ],
+  "solution": "$a_8-a_3=5r=15$, więc $r=3$. Wtedy $a_1=a_3-2r=8-6=2$."
+}

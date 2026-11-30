@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-03",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Kod składa się z czterech cyfr, które mogą się powtarzać. Pierwsza cyfra kodu nie może być zerem.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich takich kodów jest równa",
+      "answers": [
+        "9000"
+      ]
+    }
+  ],
+  "solution": "Pierwszą cyfrę można wybrać na $9$ sposobów, a każdą z trzech następnych na $10$ sposobów. Razem jest $9\\cdot 10^3=9000$ kodów."
+}

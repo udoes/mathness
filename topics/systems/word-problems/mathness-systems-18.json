@@ -1,0 +1,16 @@
+{
+  "id": "mathness-systems-18",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Ojciec jest o $26$ lat starszy od córki. Za $4$ lata będzie od niej trzy razy starszy.",
+  "blanks": [
+    {
+      "text": "Córka ma teraz tyle lat:",
+      "answers": [
+        "9",
+        "9 lat"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza wiek córki, a $y$ – wiek ojca. Wtedy $y=x+26$ oraz $y+4=3(x+4)$. Podstawiamy: $x+30=3x+12$, więc $x=9$."
+}

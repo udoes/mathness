@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wartości funkcji kwadratowej $f(x)=-2(x-1)^2+5$ jest przedział",
+  "options": [
+    "$(-\\infty,1]$",
+    "$(-\\infty,-5]$",
+    "$[5,\\infty)$",
+    "$(-\\infty,5]$"
+  ],
+  "answer": 3,
+  "solution": "Wierzchołkiem paraboli jest punkt $(1,5)$, a jej ramiona są skierowane w dół. Największą wartością funkcji jest więc $5$."
+}

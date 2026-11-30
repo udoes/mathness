@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Drabina o długości $6$ m jest oparta o pionową ścianę i tworzy z poziomym podłożem kąt $60^\\circ$. Górny koniec drabiny znajduje się na wysokości równej, w metrach,",
+  "options": [
+    "$3$",
+    "$2\\sqrt{3}$",
+    "$3\\sqrt{3}$",
+    "$6\\sqrt{3}$"
+  ],
+  "answer": 2,
+  "solution": "Wysokość jest równa $6\\cdot\\sin 60^\\circ=6\\cdot\\frac{\\sqrt{3}}{2}=3\\sqrt{3}$ m."
+}

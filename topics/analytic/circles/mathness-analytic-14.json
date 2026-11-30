@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-14",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Okrąg o równaniu $(x+2)^2+(y-5)^2=9$ ma środek $S$ i promień $r$. Wynika z tego, że",
+  "options": [
+    "$S=(2,-5)$ i $r=3$",
+    "$S=(-2,5)$ i $r=9$",
+    "$S=(-2,5)$ i $r=3$",
+    "$S=(2,-5)$ i $r=9$"
+  ],
+  "answer": 2,
+  "solution": "Okrąg o środku $(a,b)$ i promieniu $r$ ma równanie $(x-a)^2+(y-b)^2=r^2$. Stąd $a=-2$, $b=5$ oraz $r=3$."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-probability-08",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Prawdopodobieństwo zdarzenia $A$ jest równe $0{,}35$. Zdarzenie $A'$ jest przeciwne do zdarzenia $A$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Zdarzenie $A'$ jest mniej prawdopodobne niż zdarzenie $A$.",
+      "answer": false
+    },
+    {
+      "text": "Prawdopodobieństwo zdarzenia $A'$ jest równe $0{,}65$.",
+      "answer": true
+    }
+  ],
+  "solution": "$P(A')=1-0{,}35=0{,}65$, a $0{,}65>0{,}35$, więc zdarzenie $A'$ jest bardziej prawdopodobne."
+}

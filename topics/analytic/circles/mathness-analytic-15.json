@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ okrąg o środku w punkcie $(3,-1)$ przechodzi przez punkt $(0,3)$. Równanie tego okręgu to",
+  "options": [
+    "$(x+3)^2+(y-1)^2=25$",
+    "$(x-3)^2+(y+1)^2=5$",
+    "$(x-3)^2+(y-1)^2=25$",
+    "$(x-3)^2+(y+1)^2=25$"
+  ],
+  "answer": 3,
+  "solution": "$r^2=(0-3)^2+(3+1)^2=9+16=25$, więc równanie ma postać $(x-3)^2+(y+1)^2=25$."
+}

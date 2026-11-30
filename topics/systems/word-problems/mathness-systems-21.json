@@ -1,0 +1,23 @@
+{
+  "id": "mathness-systems-21",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Kajakarz przepłynął $24$ km z prądem rzeki w $2$ godziny, a tę samą trasę pod prąd w $3$ godziny. Prędkość własna kajaka i prędkość prądu były stałe.",
+  "blanks": [
+    {
+      "text": "Prędkość własna kajaka, w km/h",
+      "answers": [
+        "10",
+        "10 km/h"
+      ]
+    },
+    {
+      "text": "Prędkość prądu rzeki, w km/h",
+      "answers": [
+        "2",
+        "2 km/h"
+      ]
+    }
+  ],
+  "solution": "Niech $v$ oznacza prędkość własną kajaka, a $p$ – prędkość prądu. Z prądem kajak płynie z prędkością $v+p=\\frac{24}{2}=12$, a pod prąd z prędkością $v-p=\\frac{24}{3}=8$. Stąd $v=10$ i $p=2$."
+}

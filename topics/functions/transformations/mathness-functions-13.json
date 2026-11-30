@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wartości funkcji $f$ jest przedział $[-2,6]$. Zbiorem wartości funkcji $g(x)=f(x)-3$ jest przedział",
+  "options": [
+    "$[-5,9]$",
+    "$[-5,3]$",
+    "$[-2,6]$",
+    "$[1,9]$"
+  ],
+  "answer": 1,
+  "solution": "Każda wartość funkcji zmniejsza się o $3$, więc otrzymujemy przedział $[-2-3,6-3]=[-5,3]$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Długości krawędzi prostopadłościanu wychodzących z jednego wierzchołka są w stosunku $1:2:3$, a jego objętość jest równa $162$. Najdłuższa krawędź ma długość",
+  "options": [
+    "$9$",
+    "$3$",
+    "$6$",
+    "$27$"
+  ],
+  "answer": 0,
+  "solution": "Oznaczmy długości krawędzi przez $x$, $2x$ i $3x$. Wtedy $6x^3=162$, więc $x^3=27$ i $x=3$. Najdłuższa krawędź ma długość $9$."
+}

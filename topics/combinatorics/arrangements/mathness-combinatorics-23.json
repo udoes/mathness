@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-23",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Z grupy złożonej z $5$ kobiet i $4$ mężczyzn wybieramy dwie osoby tej samej płci. Kolejność wyboru nie ma znaczenia.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych wyborów jest równa",
+      "answers": [
+        "16"
+      ]
+    }
+  ],
+  "solution": "Dwie kobiety można wybrać na $\\frac{5\\cdot 4}{2}=10$ sposobów, a dwóch mężczyzn na $\\frac{4\\cdot 3}{2}=6$ sposobów. Razem jest $10+6=16$ możliwości."
+}

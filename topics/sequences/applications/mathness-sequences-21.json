@@ -1,0 +1,16 @@
+{
+  "id": "mathness-sequences-21",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Dług w wysokości $5400$ zł spłacono w $12$ ratach. Każda następna rata była o $20$ zł niższa od poprzedniej.",
+  "blanks": [
+    {
+      "text": "Wysokość pierwszej raty, w złotych, była równa",
+      "answers": [
+        "560",
+        "560 zł"
+      ]
+    }
+  ],
+  "solution": "Raty tworzą ciąg arytmetyczny o różnicy $-20$, więc $a_{12}=a_1-220$. Z warunku $\\frac{a_1+a_1-220}{2}\\cdot 12=5400$ otrzymujemy $2a_1-220=900$, czyli $a_1=560$."
+}

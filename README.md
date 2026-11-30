@@ -25,7 +25,7 @@ The script validates every task and rebuilds `tree` in `entry.json`. It leaves t
 
 Math is written in LaTeX: `$...$` inline, `$$...$$` as a separate block.
 
-Common fields: `id`, `type`, `points`, `prompt`, `solution`, and optionally `exam` (a key from `exams` in `entry.json`), `number` (the task number in the exam paper) and `variant: "adapted"` (wording taken from the CKE adapted paper).
+Common fields: `id`, `type`, `points`, `prompt`, `solution`, and optionally `exam` (a key from `exams` in `entry.json`), `number` (the task number in the exam paper) and `variant: "adapted"` (wording taken from the CKE adapted paper). Tasks whose `id` starts with `mathness-` are original, so they have no `exam` or `number`.
 
 | `type` | fields |
 |---|---|

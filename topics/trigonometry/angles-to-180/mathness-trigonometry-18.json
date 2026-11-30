@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-18",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Kąt $\\alpha$ jest rozwarty oraz $\\tg\\alpha=-1$. Miara kąta $\\alpha$ jest równa",
+  "options": [
+    "$100^\\circ$",
+    "$120^\\circ$",
+    "$150^\\circ$",
+    "$135^\\circ$"
+  ],
+  "answer": 3,
+  "solution": "$\\tg 135^\\circ=-\\tg 45^\\circ=-1$, więc $\\alpha=135^\\circ$."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "mathness-planimetry-19",
+  "points": 2,
+  "type": "proof",
+  "prompt": "W trójkącie prostokątnym $ABC$ kąt przy wierzchołku $C$ jest prosty. Odcinek $CD$ jest wysokością tego trójkąta, a punkt $D$ leży na boku $AB$. Wykaż, że $|CD|^2=|AD|\\cdot|DB|$.",
+  "solution": "Niech kąt $CAD$ ma miarę $\\alpha$. Wtedy kąt $ACD$ ma miarę $90^\\circ-\\alpha$, więc kąt $DCB$ ma miarę $\\alpha$.\n\nTrójkąty prostokątne $ADC$ i $CDB$ mają równe kąty ostre, więc są podobne. Stąd $\\frac{|CD|}{|AD|}=\\frac{|DB|}{|CD|}$, czyli $|CD|^2=|AD|\\cdot|DB|$, co należało wykazać."
+}

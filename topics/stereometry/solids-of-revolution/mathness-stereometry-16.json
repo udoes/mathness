@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-16",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Promień podstawy stożka jest równy $6$, a tworząca ma długość $10$. Objętość tego stożka jest równa $k\\pi$.",
+  "blanks": [
+    {
+      "text": "Liczba $k$ jest równa",
+      "answers": [
+        "96"
+      ]
+    }
+  ],
+  "solution": "Wysokość stożka jest równa $\\sqrt{10^2-6^2}=8$. Objętość jest równa $\\frac{1}{3}\\pi\\cdot 6^2\\cdot 8=96\\pi$, więc $k=96$."
+}

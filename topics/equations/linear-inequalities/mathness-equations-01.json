@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-01",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich rozwiązań nierówności $3-2x>7$ jest przedział",
+  "options": [
+    "$(-2,\\infty)$",
+    "$(-\\infty,2)$",
+    "$(-\\infty,-2)$",
+    "$(-5,\\infty)$"
+  ],
+  "answer": 2,
+  "solution": "$-2x>4$. Dzielimy obie strony przez $-2$ i zmieniamy znak nierówności: $x<-2$."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "mathness-planimetry-18",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Punkt $E$ jest środkiem boku $AB$ równoległoboku $ABCD$. Wykaż, że pole trójkąta $AED$ jest cztery razy mniejsze od pola równoległoboku $ABCD$.",
+  "solution": "Niech $|AB|=a$, a $h$ oznacza wysokość równoległoboku poprowadzoną z wierzchołka $D$ na prostą $AB$. Pole równoległoboku jest równe $ah$.\n\nW trójkącie $AED$ bok $AE$ ma długość $\\frac{a}{2}$, a wysokość opuszczona na prostą $AE$ jest równa $h$. Jego pole jest równe $\\frac{1}{2}\\cdot\\frac{a}{2}\\cdot h=\\frac{ah}{4}$, co należało wykazać."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-systems-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Interpretacją geometryczną układu równań\n\n$$\\begin{cases}y=2x-1\\\\ y=2x+3\\end{cases}$$\n\nsą",
+  "options": [
+    "dwie proste prostopadłe",
+    "dwie różne proste równoległe",
+    "dwie proste pokrywające się",
+    "dwie proste przecinające się w punkcie $(0,1)$"
+  ],
+  "answer": 1,
+  "solution": "Obie proste mają współczynnik kierunkowy $2$, ale różne wyrazy wolne. Są więc równoległe i nie mają punktów wspólnych."
+}

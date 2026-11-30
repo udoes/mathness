@@ -1,0 +1,15 @@
+{
+  "id": "mathness-analytic-19",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest trójkąt o wierzchołkach $A=(0,0)$, $B=(8,0)$ oraz $C=(3,5)$.",
+  "blanks": [
+    {
+      "text": "Pole tego trójkąta jest równe",
+      "answers": [
+        "20"
+      ]
+    }
+  ],
+  "solution": "Bok $AB$ leży na osi $Ox$ i ma długość $8$. Wysokość opuszczona z wierzchołka $C$ na ten bok jest równa $5$, więc pole jest równe $\\frac{1}{2}\\cdot 8\\cdot 5=20$."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-functions-19",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{12}{x}$ dla każdej liczby rzeczywistej $x\\neq 0$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Funkcja $f$ ma dokładnie jedno miejsce zerowe.",
+      "answer": false
+    },
+    {
+      "text": "Punkt $(-4,-3)$ należy do wykresu funkcji $f$.",
+      "answer": true
+    }
+  ],
+  "solution": "$f(-4)=\\frac{12}{-4}=-3$, więc punkt $(-4,-3)$ należy do wykresu. Wartość $\\frac{12}{x}$ nigdy nie jest równa $0$, więc funkcja nie ma miejsc zerowych."
+}

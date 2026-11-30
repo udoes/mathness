@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-22",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przekątna przekroju osiowego walca ma długość $12$ i tworzy z płaszczyzną podstawy kąt $30^\\circ$. Promień podstawy tego walca jest równy",
+  "options": [
+    "$3$",
+    "$3\\sqrt{3}$",
+    "$6$",
+    "$6\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "solution": "Średnica podstawy jest równa $12\\cos 30^\\circ=6\\sqrt{3}$, więc promień jest równy $3\\sqrt{3}$."
+}

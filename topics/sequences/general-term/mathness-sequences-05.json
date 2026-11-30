@@ -1,0 +1,14 @@
+{
+  "id": "mathness-sequences-05",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ciąg $(a_n)$ jest określony następująco: $a_1=2$ oraz $a_{n+1}=3a_n-1$ dla każdej liczby naturalnej $n\\geq 1$. Trzeci wyraz tego ciągu jest równy",
+  "options": [
+    "$5$",
+    "$13$",
+    "$14$",
+    "$15$"
+  ],
+  "answer": 2,
+  "solution": "$a_2=3\\cdot 2-1=5$, a $a_3=3\\cdot 5-1=14$."
+}

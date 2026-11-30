@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-16",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Przyprostokątne trójkąta prostokątnego mają długości $10$ i $24$.",
+  "blanks": [
+    {
+      "text": "Promień okręgu opisanego na tym trójkącie jest równy",
+      "answers": [
+        "13"
+      ]
+    }
+  ],
+  "solution": "Przeciwprostokątna ma długość $\\sqrt{100+576}=26$ i jest średnicą okręgu opisanego. Promień jest więc równy $13$."
+}

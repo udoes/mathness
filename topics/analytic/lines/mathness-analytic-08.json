@@ -1,0 +1,22 @@
+{
+  "id": "mathness-analytic-08",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ prosta $l$ jest prostopadła do prostej o równaniu $y=-2x+1$ i przechodzi przez punkt $(4,5)$. Równanie prostej $l$ ma postać $y=ax+b$.",
+  "blanks": [
+    {
+      "text": "Współczynnik $a$ jest równy",
+      "answers": [
+        "1/2",
+        "0,5"
+      ]
+    },
+    {
+      "text": "Współczynnik $b$ jest równy",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "Z warunku prostopadłości $-2a=-1$, więc $a=\\frac{1}{2}$. Punkt $(4,5)$ leży na prostej $l$, więc $5=\\frac{1}{2}\\cdot 4+b$ i $b=3$."
+}

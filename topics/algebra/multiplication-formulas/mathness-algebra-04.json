@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $(\\sqrt{5}+\\sqrt{2})^2-(\\sqrt{5}-\\sqrt{2})^2$ jest równa",
+  "options": [
+    "$0$",
+    "$2\\sqrt{10}$",
+    "$4\\sqrt{10}$",
+    "$14$"
+  ],
+  "answer": 2,
+  "solution": "Ponieważ $(a+b)^2-(a-b)^2=4ab$, wynik jest równy $4\\cdot\\sqrt{5}\\cdot\\sqrt{2}=4\\sqrt{10}$."
+}

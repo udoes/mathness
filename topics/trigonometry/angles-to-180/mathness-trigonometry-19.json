@@ -1,0 +1,17 @@
+{
+  "id": "mathness-trigonometry-19",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Kąt $\\alpha$ jest rozwarty. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Sinus kąta $\\alpha$ jest liczbą dodatnią.",
+      "answer": true
+    },
+    {
+      "text": "Tangens kąta $\\alpha$ jest liczbą ujemną.",
+      "answer": true
+    }
+  ],
+  "solution": "Dla kąta rozwartego sinus jest dodatni, a cosinus ujemny. Tangens, czyli ich iloraz, jest więc ujemny."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "mathness-systems-23",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Za $5$ biletów ulgowych i $2$ bilety normalne do muzeum zapłacono $110$ zł, a za $3$ bilety ulgowe i $4$ normalne – $122$ zł.",
+  "blanks": [
+    {
+      "text": "Cena biletu ulgowego, w złotych",
+      "answers": [
+        "14",
+        "14 zł"
+      ]
+    },
+    {
+      "text": "Cena biletu normalnego, w złotych",
+      "answers": [
+        "20",
+        "20 zł"
+      ]
+    }
+  ],
+  "solution": "Niech $u$ oznacza cenę biletu ulgowego, a $n$ – normalnego. Wtedy $5u+2n=110$ oraz $3u+4n=122$. Od pierwszego równania pomnożonego przez $2$ odejmujemy drugie: $7u=98$, więc $u=14$ i $n=20$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-21",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Z klasy liczącej $20$ osób wybieramy przewodniczącego i jego zastępcę. Jedna osoba nie może pełnić obu funkcji.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych wyborów jest równa",
+      "answers": [
+        "380"
+      ]
+    }
+  ],
+  "solution": "Przewodniczącego można wybrać na $20$ sposobów, a zastępcę na $19$. Razem jest $20\\cdot 19=380$ możliwości."
+}

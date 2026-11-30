@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-20",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Przekątne rombu mają długości $10$ i $24$.",
+  "blanks": [
+    {
+      "text": "Obwód tego rombu jest równy",
+      "answers": [
+        "52"
+      ]
+    }
+  ],
+  "solution": "Przekątne rombu przecinają się pod kątem prostym i dzielą na połowy, więc bok ma długość $\\sqrt{5^2+12^2}=13$. Obwód jest równy $4\\cdot 13=52$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-14",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Środkowe trójkąta $ABC$ przecinają się w punkcie $S$. Punkt $M$ jest środkiem boku $BC$, a środkowa $AM$ ma długość $18$.",
+  "blanks": [
+    {
+      "text": "Długość odcinka $AS$ jest równa",
+      "answers": [
+        "12"
+      ]
+    }
+  ],
+  "solution": "Środkowe dzielą się w stosunku $2:1$, licząc od wierzchołka, więc $|AS|=\\frac{2}{3}\\cdot 18=12$."
+}

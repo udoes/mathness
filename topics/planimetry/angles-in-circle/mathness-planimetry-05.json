@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-05",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Kąt środkowy w okręgu o promieniu $9$ ma miarę $80^\\circ$. Długość łuku, na którym jest oparty, jest równa $k\\pi$.",
+  "blanks": [
+    {
+      "text": "Liczba $k$ jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Długość łuku jest równa $\\frac{80^\\circ}{360^\\circ}\\cdot 2\\pi\\cdot 9=\\frac{2}{9}\\cdot 18\\pi=4\\pi$, więc $k=4$."
+}

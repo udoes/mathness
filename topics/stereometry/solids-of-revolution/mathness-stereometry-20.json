@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-20",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Przekrój osiowy stożka jest trójkątem równobocznym o boku długości $12$. Pole powierzchni bocznej tego stożka jest równe $k\\pi$.",
+  "blanks": [
+    {
+      "text": "Liczba $k$ jest równa",
+      "answers": [
+        "72"
+      ]
+    }
+  ],
+  "solution": "Promień podstawy jest równy $6$, a tworząca ma długość $12$. Pole powierzchni bocznej jest równe $\\pi rl=72\\pi$, więc $k=72$."
+}

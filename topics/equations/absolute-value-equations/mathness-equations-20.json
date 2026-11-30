@@ -1,0 +1,21 @@
+{
+  "id": "mathness-equations-20",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Rozwiąż równanie $|x+3|=8$.",
+  "blanks": [
+    {
+      "text": "Mniejsze rozwiązanie",
+      "answers": [
+        "-11"
+      ]
+    },
+    {
+      "text": "Większe rozwiązanie",
+      "answers": [
+        "5"
+      ]
+    }
+  ],
+  "solution": "$x+3=-8$ lub $x+3=8$. Stąd $x=-11$ lub $x=5$."
+}

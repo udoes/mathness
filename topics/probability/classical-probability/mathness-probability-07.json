@@ -1,0 +1,18 @@
+{
+  "id": "mathness-probability-07",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy jedną liczbę. Każda liczba ma jednakową szansę wylosowania.",
+  "blanks": [
+    {
+      "text": "Prawdopodobieństwo wylosowania liczby podzielnej przez $15$ jest równe (zapisz ułamek zwykły)",
+      "answers": [
+        "1/15",
+        "6/90",
+        "3/45",
+        "2/30"
+      ]
+    }
+  ],
+  "solution": "Liczb dwucyfrowych jest $90$. Przez $15$ dzielą się $15$, $30$, $45$, $60$, $75$ i $90$, czyli $6$ liczb. Prawdopodobieństwo jest równe $\\frac{6}{90}=\\frac{1}{15}$."
+}

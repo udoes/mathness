@@ -1,0 +1,15 @@
+{
+  "id": "mathness-functions-06",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Osią symetrii paraboli o równaniu $y=x^2-8x+3$ jest prosta o równaniu $x=p$.",
+  "blanks": [
+    {
+      "text": "Liczba $p$ jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "$p=-\\frac{b}{2a}=\\frac{8}{2}=4$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\sin 30^\\circ+\\tg 45^\\circ\\cdot\\cos 60^\\circ$ jest równa",
+  "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{2}$",
+    "$\\sqrt{3}$",
+    "$1$"
+  ],
+  "answer": 3,
+  "solution": "$\\frac{1}{2}+1\\cdot\\frac{1}{2}=1$."
+}

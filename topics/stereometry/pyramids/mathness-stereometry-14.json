@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-14",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Objętość ostrosłupa prawidłowego czworokątnego jest równa $48$, a jego wysokość jest równa $4$.",
+  "blanks": [
+    {
+      "text": "Krawędź podstawy tego ostrosłupa ma długość",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "$\\frac{1}{3}a^2\\cdot 4=48$, więc $a^2=36$ i $a=6$."
+}

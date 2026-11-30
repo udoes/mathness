@@ -1,0 +1,7 @@
+{
+  "id": "mathness-analytic-20",
+  "points": 2,
+  "type": "proof",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są punkty $A=(1,1)$, $B=(5,3)$ oraz $C=(3,7)$. Wykaż, że trójkąt $ABC$ jest prostokątny.",
+  "solution": "Obliczamy kwadraty długości boków: $|AB|^2=4^2+2^2=20$, $|BC|^2=(-2)^2+4^2=20$ oraz $|AC|^2=2^2+6^2=40$.\n\nZachodzi równość $|AB|^2+|BC|^2=|AC|^2$. Z twierdzenia odwrotnego do twierdzenia Pitagorasa wynika, że trójkąt $ABC$ jest prostokątny, a kąt prosty leży przy wierzchołku $B$, co należało wykazać."
+}

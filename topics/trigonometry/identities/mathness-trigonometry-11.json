@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdego kąta ostrego $\\alpha$ wyrażenie $(\\sin\\alpha+\\cos\\alpha)^2-2\\sin\\alpha\\cos\\alpha$ jest równe",
+  "options": [
+    "$-1$",
+    "$1$",
+    "$0$",
+    "$2$"
+  ],
+  "answer": 1,
+  "solution": "Po podniesieniu do kwadratu i redukcji zostaje $\\sin^2\\alpha+\\cos^2\\alpha=1$."
+}

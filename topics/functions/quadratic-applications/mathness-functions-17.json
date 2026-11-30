@@ -1,0 +1,22 @@
+{
+  "id": "mathness-functions-17",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Prostokątny wybieg dla psa przylega jednym bokiem do ściany domu. Pozostałe trzy boki trzeba ogrodzić siatką o łącznej długości $40$ m. Pole wybiegu ma być jak największe.",
+  "blanks": [
+    {
+      "text": "Długość boku prostopadłego do ściany, w metrach",
+      "answers": [
+        "10",
+        "10 m"
+      ]
+    },
+    {
+      "text": "Największe możliwe pole wybiegu, w m$^2$",
+      "answers": [
+        "200"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza długość boku prostopadłego do ściany, gdzie $0<x<20$. Wtedy pole jest równe $P(x)=x(40-2x)$. Miejscami zerowymi są $0$ i $20$, a ramiona paraboli są skierowane w dół, więc największe pole otrzymamy dla $x=10$: $P(10)=10\\cdot 20=200$."
+}

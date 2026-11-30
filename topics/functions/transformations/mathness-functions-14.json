@@ -1,0 +1,15 @@
+{
+  "id": "mathness-functions-14",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Jedynym miejscem zerowym funkcji $f$ określonej dla każdej liczby rzeczywistej jest $7$. Funkcja $g$ jest określona wzorem $g(x)=f(x+4)$.",
+  "blanks": [
+    {
+      "text": "Miejscem zerowym funkcji $g$ jest liczba",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "$g(x)=0$, gdy $x+4=7$, czyli $x=3$."
+}

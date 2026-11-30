@@ -1,0 +1,8 @@
+{
+  "id": "mathness-probability-14",
+  "points": 3,
+  "type": "open",
+  "prompt": "Ze zbioru $\\{1,2,3,4,5,6,7\\}$ losujemy kolejno dwie liczby bez zwracania. Oblicz prawdopodobieństwo, że suma wylosowanych liczb będzie nieparzysta.",
+  "answer": "$\\frac{4}{7}$",
+  "solution": "Wszystkich par jest $7\\cdot 6=42$. Suma jest nieparzysta, gdy jedna liczba jest parzysta, a druga nieparzysta. W zbiorze są $3$ liczby parzyste i $4$ nieparzyste, więc takich par jest $3\\cdot 4+4\\cdot 3=24$. Prawdopodobieństwo jest równe $\\frac{24}{42}=\\frac{4}{7}$."
+}

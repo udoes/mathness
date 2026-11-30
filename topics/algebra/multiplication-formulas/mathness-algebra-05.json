@@ -1,0 +1,21 @@
+{
+  "id": "mathness-algebra-05",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Dla każdej liczby rzeczywistej $x$ prawdziwa jest równość $x^2-14x+60=(x-p)^2+q$.",
+  "blanks": [
+    {
+      "text": "Liczba $p$ jest równa",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "text": "Liczba $q$ jest równa",
+      "answers": [
+        "11"
+      ]
+    }
+  ],
+  "solution": "$x^2-14x+49=(x-7)^2$, więc $x^2-14x+60=(x-7)^2+11$. Stąd $p=7$ oraz $q=11$."
+}

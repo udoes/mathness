@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Pewien ostrosłup ma $18$ krawędzi. Liczba wszystkich ścian tego ostrosłupa jest równa",
+  "options": [
+    "$9$",
+    "$12$",
+    "$18$",
+    "$10$"
+  ],
+  "answer": 3,
+  "solution": "Ostrosłup o podstawie $n$-kąta ma $2n$ krawędzi, więc $n=9$. Ma $9$ ścian bocznych i podstawę, czyli $10$ ścian."
+}

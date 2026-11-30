@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przeciwprostokątna trójkąta prostokątnego ma długość $15$, a sinus jednego z jego kątów ostrych jest równy $0{,}6$. Obwód tego trójkąta jest równy",
+  "options": [
+    "$24$",
+    "$30$",
+    "$36$",
+    "$45$"
+  ],
+  "answer": 2,
+  "solution": "Jedna przyprostokątna ma długość $15\\cdot 0{,}6=9$, a druga $\\sqrt{15^2-9^2}=12$. Obwód jest równy $9+12+15=36$."
+}

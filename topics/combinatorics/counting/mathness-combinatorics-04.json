@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Hasło składa się z dwóch różnych liter ze zbioru $\\{A,B,C,D,E\\}$ i jednej cyfry. Najpierw są litery, a na końcu cyfra. Kolejność liter ma znaczenie. Liczba wszystkich takich haseł jest równa",
+  "options": [
+    "$90$",
+    "$200$",
+    "$100$",
+    "$250$"
+  ],
+  "answer": 1,
+  "solution": "Litery można wybrać na $5\\cdot 4=20$ sposobów, a cyfrę na $10$ sposobów. Razem jest $20\\cdot 10=200$ haseł."
+}

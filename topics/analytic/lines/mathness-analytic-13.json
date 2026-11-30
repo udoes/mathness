@@ -1,0 +1,17 @@
+{
+  "id": "mathness-analytic-13",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dana jest prosta $k$ o równaniu $y=4x-1$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Punkt $(2,7)$ leży na prostej $k$.",
+      "answer": true
+    },
+    {
+      "text": "Prosta $k$ jest prostopadła do prostej o równaniu $y=4x+1$.",
+      "answer": false
+    }
+  ],
+  "solution": "$4\\cdot 2-1=7$, więc punkt $(2,7)$ leży na prostej $k$. Obie proste mają współczynnik kierunkowy $4$, więc są równoległe, a nie prostopadłe."
+}

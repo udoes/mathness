@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dominanta zestawu liczb $1$, $3$, $3$, $4$, $4$, $4$, $6$ jest równa",
+  "options": [
+    "$3$",
+    "$\\frac{25}{7}$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 2,
+  "solution": "Najczęściej występuje liczba $4$ (trzy razy), więc to ona jest dominantą."
+}

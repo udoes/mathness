@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przyprostokątne trójkąta prostokątnego mają długości $6$ i $8$. Promień okręgu wpisanego w ten trójkąt jest równy",
+  "options": [
+    "$1$",
+    "$4$",
+    "$2$",
+    "$5$"
+  ],
+  "answer": 2,
+  "solution": "Przeciwprostokątna ma długość $10$, więc promień jest równy $\\frac{6+8-10}{2}=2$."
+}

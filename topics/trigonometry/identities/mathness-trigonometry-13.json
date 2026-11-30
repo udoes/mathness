@@ -1,0 +1,16 @@
+{
+  "id": "mathness-trigonometry-13",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Kąt $\\alpha$ jest ostry oraz $\\tg\\alpha=3$.",
+  "blanks": [
+    {
+      "text": "Wartość wyrażenia $\\frac{2\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}$ jest równa",
+      "answers": [
+        "7/2",
+        "3,5"
+      ]
+    }
+  ],
+  "solution": "Dzielimy licznik i mianownik przez $\\cos\\alpha$: $\\frac{2\\tg\\alpha+1}{\\tg\\alpha-1}=\\frac{7}{2}$."
+}

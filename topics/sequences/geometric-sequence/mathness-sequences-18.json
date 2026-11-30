@@ -1,0 +1,21 @@
+{
+  "id": "mathness-sequences-18",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W ciągu geometrycznym $(a_n)$, określonym dla $n\\geq 1$, dane są wyrazy $a_2=12$ oraz $a_5=96$.",
+  "blanks": [
+    {
+      "text": "Iloraz tego ciągu jest równy",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "text": "Pierwszy wyraz tego ciągu jest równy",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "$\\frac{a_5}{a_2}=q^3=8$, więc $q=2$. Wtedy $a_1=\\frac{12}{2}=6$."
+}

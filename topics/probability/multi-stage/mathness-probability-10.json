@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W urnie są $4$ kule białe i $2$ czarne. Losujemy kolejno dwie kule bez zwracania. Prawdopodobieństwo, że obie będą białe, jest równe",
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{8}{15}$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac{4}{6}\\cdot\\frac{3}{5}=\\frac{12}{30}=\\frac{2}{5}$."
+}

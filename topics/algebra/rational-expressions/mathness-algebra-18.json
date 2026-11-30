@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-18",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla $x\\neq 0$ i $x\\neq 2$ wyrażenie $\\frac{1}{x}-\\frac{1}{x-2}$ jest równe",
+  "options": [
+    "$\\frac{2}{x(x-2)}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{-2}{x(x-2)}$",
+    "$0$"
+  ],
+  "answer": 2,
+  "solution": "Sprowadzamy ułamki do wspólnego mianownika: $\\frac{(x-2)-x}{x(x-2)}=\\frac{-2}{x(x-2)}$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-19",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W turnieju bierze udział $8$ drużyn. Każda drużyna gra z każdą inną dokładnie jeden mecz.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich meczów jest równa",
+      "answers": [
+        "28"
+      ]
+    }
+  ],
+  "solution": "Każda z $8$ drużyn gra $7$ meczów, a każdy mecz liczymy wtedy dwa razy. Wszystkich meczów jest $\\frac{8\\cdot 7}{2}=28$."
+}

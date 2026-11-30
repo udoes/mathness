@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dwa boki trójkąta mają długości $6$ i $10$, a kąt między nimi ma miarę $30^\\circ$. Pole tego trójkąta jest równe",
+  "options": [
+    "$15$",
+    "$15\\sqrt{3}$",
+    "$30$",
+    "$60$"
+  ],
+  "answer": 0,
+  "solution": "$P=\\frac{1}{2}\\cdot 6\\cdot 10\\cdot\\sin 30^\\circ=30\\cdot\\frac{1}{2}=15$."
+}

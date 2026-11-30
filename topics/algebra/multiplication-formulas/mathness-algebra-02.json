@@ -1,0 +1,14 @@
+{
+  "id": "mathness-algebra-02",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdej liczby rzeczywistej $x$ wyrażenie $(x+4)(x-4)-(x-2)^2$ jest równe",
+  "options": [
+    "$4x-12$",
+    "$4x-20$",
+    "$-4x-20$",
+    "$-20$"
+  ],
+  "answer": 1,
+  "solution": "$(x^2-16)-(x^2-4x+4)=x^2-16-x^2+4x-4=4x-20$."
+}

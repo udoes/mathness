@@ -1,0 +1,15 @@
+{
+  "id": "mathness-probability-22",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Liczby $2$, $3$, $x$, $9$, $11$, $14$ są uporządkowane rosnąco, a ich mediana jest równa $8$.",
+  "blanks": [
+    {
+      "text": "Liczba $x$ jest równa",
+      "answers": [
+        "7"
+      ]
+    }
+  ],
+  "solution": "Mediana jest średnią dwóch środkowych liczb: $\\frac{x+9}{2}=8$, więc $x=7$."
+}

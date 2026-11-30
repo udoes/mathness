@@ -1,0 +1,21 @@
+{
+  "id": "mathness-systems-05",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozwiąż układ równań\n\n$$\\begin{cases}\\frac{x}{2}+\\frac{y}{3}=4\\\\ x-y=-2\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Liczba $x$ jest równa",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "text": "Liczba $y$ jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "Mnożymy pierwsze równanie przez $6$: $3x+2y=24$. Z drugiego równania $x=y-2$, więc $3(y-2)+2y=24$. Stąd $5y=30$, czyli $y=6$ i $x=4$."
+}

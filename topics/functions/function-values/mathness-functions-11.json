@@ -1,0 +1,17 @@
+{
+  "id": "mathness-functions-11",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Funkcja $f$ jest określona wzorem $f(x)=x^3-4x$ dla każdej liczby rzeczywistej $x$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Liczba $2$ jest miejscem zerowym funkcji $f$.",
+      "answer": true
+    },
+    {
+      "text": "Wartość $f(-1)$ jest ujemna.",
+      "answer": false
+    }
+  ],
+  "solution": "$f(2)=8-8=0$, więc $2$ jest miejscem zerowym. $f(-1)=-1+4=3$, czyli jest to liczba dodatnia."
+}

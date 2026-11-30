@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-03",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Krawędzie prostopadłościanu wychodzące z jednego wierzchołka mają długości $3$, $4$ i $12$. Przekątna tego prostopadłościanu ma długość",
+  "options": [
+    "$5$",
+    "$\\sqrt{153}$",
+    "$13$",
+    "$19$"
+  ],
+  "answer": 2,
+  "solution": "$d=\\sqrt{3^2+4^2+12^2}=\\sqrt{169}=13$."
+}

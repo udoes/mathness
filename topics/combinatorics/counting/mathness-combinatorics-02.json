@@ -1,0 +1,14 @@
+{
+  "id": "mathness-combinatorics-02",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Z miasta $A$ do miasta $B$ prowadzą $4$ drogi, a z miasta $B$ do miasta $C$ – $3$ drogi. Turysta chce pojechać z $A$ do $C$ i wrócić do $A$, w obie strony przez $B$. Żadną drogą nie chce jechać dwa razy. Liczba możliwych tras jest równa",
+  "options": [
+    "$12$",
+    "$36$",
+    "$72$",
+    "$144$"
+  ],
+  "answer": 2,
+  "solution": "W drodze do $C$ turysta ma $4\\cdot 3$ możliwości. W drodze powrotnej zostają mu $2$ drogi z $C$ do $B$ i $3$ drogi z $B$ do $A$. Razem jest $4\\cdot 3\\cdot 2\\cdot 3=72$ tras."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-probability-20",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Średnia arytmetyczna pięciu liczb jest równa $12$. Każdą z tych liczb zwiększono o $3$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Średnia arytmetyczna nowych liczb jest równa $15$.",
+      "answer": true
+    },
+    {
+      "text": "Suma nowych liczb jest o $3$ większa od sumy początkowych liczb.",
+      "answer": false
+    }
+  ],
+  "solution": "Suma zwiększyła się o $5\\cdot 3=15$, z $60$ do $75$. Nowa średnia jest równa $\\frac{75}{5}=15$."
+}

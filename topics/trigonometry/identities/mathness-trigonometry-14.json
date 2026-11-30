@@ -1,0 +1,7 @@
+{
+  "id": "mathness-trigonometry-14",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdego kąta ostrego $\\alpha$ prawdziwa jest równość $\\tg\\alpha+\\frac{1}{\\tg\\alpha}=\\frac{1}{\\sin\\alpha\\cdot\\cos\\alpha}$.",
+  "solution": "Korzystamy ze wzoru $\\tg\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$. Lewa strona jest równa $\\frac{\\sin\\alpha}{\\cos\\alpha}+\\frac{\\cos\\alpha}{\\sin\\alpha}=\\frac{\\sin^2\\alpha+\\cos^2\\alpha}{\\sin\\alpha\\cdot\\cos\\alpha}$.\n\nPonieważ $\\sin^2\\alpha+\\cos^2\\alpha=1$, otrzymujemy $\\frac{1}{\\sin\\alpha\\cdot\\cos\\alpha}$, czyli prawą stronę, co należało wykazać."
+}

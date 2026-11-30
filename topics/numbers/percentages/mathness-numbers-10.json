@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Cenę roweru najpierw podniesiono o $20\\%$, a potem nową cenę obniżono o $25\\%$. Cena końcowa stanowi ceny początkowej",
+  "options": [
+    "$85\\%$",
+    "$95\\%$",
+    "$105\\%$",
+    "$90\\%$"
+  ],
+  "answer": 3,
+  "solution": "Cena końcowa to $1{,}2\\cdot 0{,}75=0{,}9$ ceny początkowej, czyli $90\\%$."
+}

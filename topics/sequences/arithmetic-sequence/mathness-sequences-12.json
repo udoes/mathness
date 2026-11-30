@@ -1,0 +1,21 @@
+{
+  "id": "mathness-sequences-12",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W ciągu arytmetycznym $(a_n)$, określonym dla $n\\geq 1$, dane są $a_1=50$ oraz różnica $r=-4$.",
+  "blanks": [
+    {
+      "text": "Liczba dodatnich wyrazów tego ciągu jest równa",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "text": "Suma wszystkich dodatnich wyrazów tego ciągu jest równa",
+      "answers": [
+        "338"
+      ]
+    }
+  ],
+  "solution": "$50-4(n-1)>0$, więc $n<13{,}5$. Dodatnich wyrazów jest $13$, a ostatni z nich to $a_{13}=50-48=2$. Suma jest równa $\\frac{50+2}{2}\\cdot 13=338$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-trigonometry-22",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Dwa boki trójkąta mają długości $5$ i $8$, a kąt między nimi ma miarę $60^\\circ$.",
+  "blanks": [
+    {
+      "text": "Trzeci bok tego trójkąta ma długość",
+      "answers": [
+        "7"
+      ]
+    }
+  ],
+  "solution": "Z twierdzenia cosinusów $c^2=5^2+8^2-2\\cdot 5\\cdot 8\\cdot\\frac{1}{2}=25+64-40=49$, więc $c=7$."
+}

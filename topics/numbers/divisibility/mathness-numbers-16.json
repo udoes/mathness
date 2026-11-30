@@ -1,0 +1,17 @@
+{
+  "id": "mathness-numbers-16",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Liczba naturalna $n$ przy dzieleniu przez $6$ daje resztę $4$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Liczba $n$ jest parzysta.",
+      "answer": true
+    },
+    {
+      "text": "Liczba $n^2$ przy dzieleniu przez $6$ daje resztę $4$.",
+      "answer": true
+    }
+  ],
+  "solution": "$n=6k+4=2(3k+2)$, więc $n$ jest parzysta. Ponadto $n^2=36k^2+48k+16=6(6k^2+8k+2)+4$, więc reszta z dzielenia $n^2$ przez $6$ jest równa $4$."
+}

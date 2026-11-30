@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-06",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_2 48-\\log_2 3$ jest równa",
+  "options": [
+    "$2$",
+    "$3$",
+    "$16$",
+    "$4$"
+  ],
+  "answer": 3,
+  "solution": "$\\log_2 48-\\log_2 3=\\log_2\\frac{48}{3}=\\log_2 16=4$."
+}

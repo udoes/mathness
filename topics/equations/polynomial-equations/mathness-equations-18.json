@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-18",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba wszystkich różnych rozwiązań rzeczywistych równania $x(x^2+4)(x^2-4)=0$ jest równa",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 1,
+  "solution": "$x=0$ lub $x^2=4$, czyli $x=2$ lub $x=-2$. Równanie $x^2+4=0$ nie ma rozwiązań rzeczywistych. Razem są $3$ rozwiązania."
+}

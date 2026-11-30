@@ -1,0 +1,18 @@
+{
+  "id": "mathness-probability-12",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Ze zbioru $\\{1,2,3,4,5\\}$ losujemy kolejno dwie liczby bez zwracania.",
+  "blanks": [
+    {
+      "text": "Prawdopodobieństwo, że pierwsza liczba będzie większa od drugiej, jest równe",
+      "answers": [
+        "1/2",
+        "0,5",
+        "10/20",
+        "5/10"
+      ]
+    }
+  ],
+  "solution": "Wszystkich par jest $5\\cdot 4=20$. Dla każdych dwóch różnych liczb większa z nich jest pierwsza w dokładnie jednej z dwóch możliwych par. Takich par jest więc $10$, a prawdopodobieństwo jest równe $\\frac{10}{20}=\\frac{1}{2}$."
+}

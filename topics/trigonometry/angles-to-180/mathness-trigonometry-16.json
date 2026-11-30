@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-16",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\cos 120^\\circ+\\sin 150^\\circ$ jest równa",
+  "options": [
+    "$-1$",
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$0$"
+  ],
+  "answer": 3,
+  "solution": "$\\cos 120^\\circ=-\\cos 60^\\circ=-\\frac{1}{2}$ oraz $\\sin 150^\\circ=\\sin 30^\\circ=\\frac{1}{2}$. Suma jest równa $0$."
+}

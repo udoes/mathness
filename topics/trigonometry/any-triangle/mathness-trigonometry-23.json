@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Boki trójkąta mają długości $3$, $5$ i $7$. Cosinus największego kąta tego trójkąta jest równy",
+  "options": [
+    "$-\\frac{\\sqrt{3}}{2}$",
+    "$-\\frac{1}{4}$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{2}$"
+  ],
+  "answer": 2,
+  "solution": "Największy kąt leży naprzeciw boku o długości $7$. Z twierdzenia cosinusów $\\cos\\gamma=\\frac{3^2+5^2-7^2}{2\\cdot 3\\cdot 5}=\\frac{-15}{30}=-\\frac{1}{2}$."
+}

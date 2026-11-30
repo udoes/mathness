@@ -1,0 +1,16 @@
+{
+  "id": "mathness-numbers-09",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Liczba dodatnia $x$ spełnia równanie $\\log_5 x=-2$.",
+  "blanks": [
+    {
+      "text": "Liczba $x$ jest równa",
+      "answers": [
+        "1/25",
+        "0,04"
+      ]
+    }
+  ],
+  "solution": "Z definicji logarytmu $x=5^{-2}=\\frac{1}{25}$."
+}

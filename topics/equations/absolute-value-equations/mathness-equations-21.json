@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Suma wszystkich rozwiązań równania $|x-6|=2$ jest równa",
+  "options": [
+    "$12$",
+    "$0$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 0,
+  "solution": "$x-6=2$ lub $x-6=-2$, więc $x=8$ lub $x=4$. Suma jest równa $12$."
+}

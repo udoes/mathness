@@ -1,0 +1,15 @@
+{
+  "id": "mathness-algebra-13",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dane jest wyrażenie $2x^2-3x+1$.",
+  "blanks": [
+    {
+      "text": "Wartość tego wyrażenia dla $x=-2$ jest równa",
+      "answers": [
+        "15"
+      ]
+    }
+  ],
+  "solution": "$2\\cdot(-2)^2-3\\cdot(-2)+1=8+6+1=15$."
+}

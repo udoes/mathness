@@ -1,0 +1,7 @@
+{
+  "id": "mathness-numbers-15",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że suma kwadratów trzech kolejnych liczb całkowitych pomniejszona o $2$ jest podzielna przez $3$.",
+  "solution": "Oznaczmy te liczby przez $n-1$, $n$, $n+1$, gdzie $n$ jest liczbą całkowitą. Wtedy $(n-1)^2+n^2+(n+1)^2-2=3n^2+2-2=3n^2$.\n\nLiczba $n^2$ jest całkowita, więc $3n^2$ dzieli się przez $3$, co należało wykazać."
+}

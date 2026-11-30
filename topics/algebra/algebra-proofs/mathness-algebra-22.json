@@ -1,0 +1,7 @@
+{
+  "id": "mathness-algebra-22",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla wszystkich liczb dodatnich $a$ i $b$ prawdziwa jest nierówność $\\frac{a}{b}+\\frac{b}{a}\\geq 2$.",
+  "solution": "Ponieważ $ab>0$, możemy pomnożyć obie strony przez $ab$ bez zmiany znaku nierówności: $a^2+b^2\\geq 2ab$, czyli $(a-b)^2\\geq 0$.\n\nKwadrat liczby rzeczywistej jest nieujemny, a przekształcenia były równoważne, więc wyjściowa nierówność jest prawdziwa, co należało wykazać."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-stereometry-24",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Krawędź podstawy ostrosłupa prawidłowego czworokątnego ma długość $8$. Ściana boczna jest nachylona do płaszczyzny podstawy pod kątem $45^\\circ$.",
+  "blanks": [
+    {
+      "text": "Wysokość tego ostrosłupa jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Odległość środka podstawy od jej krawędzi jest równa $4$. Wysokość ostrosłupa jest więc równa $4\\cdot\\tg 45^\\circ=4$."
+}

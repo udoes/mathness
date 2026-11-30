@@ -1,0 +1,14 @@
+{
+  "id": "mathness-analytic-01",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są punkty $A=(-2,3)$ oraz $B=(4,-5)$. Długość odcinka $AB$ jest równa",
+  "options": [
+    "$2\\sqrt{2}$",
+    "$2\\sqrt{10}$",
+    "$10$",
+    "$14$"
+  ],
+  "answer": 2,
+  "solution": "$|AB|=\\sqrt{(4+2)^2+(-5-3)^2}=\\sqrt{36+64}=10$."
+}

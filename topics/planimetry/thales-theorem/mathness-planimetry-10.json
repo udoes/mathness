@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Podstawy trapezu $ABCD$ mają długości $|AB|=12$ i $|CD|=8$. Przedłużenia ramion $AD$ i $BC$ przecinają się w punkcie $S$, przy czym $|DS|=10$. Ramię $AD$ ma długość",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$15$"
+  ],
+  "answer": 1,
+  "solution": "Trójkąty $DCS$ i $ABS$ są podobne, więc $\\frac{|DS|}{|AS|}=\\frac{8}{12}$. Stąd $|AS|=15$ oraz $|AD|=15-10=5$."
+}

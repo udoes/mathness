@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-12",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Boki trójkąta mają długości $6$, $8$ i $10$. Trójkąt do niego podobny ma obwód równy $60$.",
+  "blanks": [
+    {
+      "text": "Najdłuższy bok drugiego trójkąta ma długość",
+      "answers": [
+        "25"
+      ]
+    }
+  ],
+  "solution": "Obwód pierwszego trójkąta jest równy $24$, więc skala podobieństwa to $\\frac{60}{24}=\\frac{5}{2}$. Najdłuższy bok ma długość $10\\cdot\\frac{5}{2}=25$."
+}

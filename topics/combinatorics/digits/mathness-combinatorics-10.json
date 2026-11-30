@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-10",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Rozważamy wszystkie liczby naturalne trzycyfrowe, których cyfry są parami różne.",
+  "blanks": [
+    {
+      "text": "Liczba takich liczb jest równa",
+      "answers": [
+        "648"
+      ]
+    }
+  ],
+  "solution": "Cyfrę setek można wybrać na $9$ sposobów (bez zera), cyfrę dziesiątek na $9$, a cyfrę jedności na $8$ sposobów. Razem jest $9\\cdot 9\\cdot 8=648$ liczb."
+}

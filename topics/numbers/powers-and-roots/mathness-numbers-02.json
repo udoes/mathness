@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-02",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\sqrt{75}-\\sqrt{27}$ jest równa",
+  "options": [
+    "$\\sqrt{48}$",
+    "$2\\sqrt{3}$",
+    "$8\\sqrt{3}$",
+    "$2$"
+  ],
+  "answer": 1,
+  "solution": "$\\sqrt{75}=5\\sqrt{3}$ oraz $\\sqrt{27}=3\\sqrt{3}$. Różnica jest równa $2\\sqrt{3}$."
+}

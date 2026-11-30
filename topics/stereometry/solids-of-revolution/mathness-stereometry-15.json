@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-15",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Przekrój osiowy walca jest kwadratem o boku długości $8$. Objętość tego walca jest równa",
+  "options": [
+    "$64\\pi$",
+    "$256\\pi$",
+    "$128\\pi$",
+    "$512\\pi$"
+  ],
+  "answer": 2,
+  "solution": "Promień podstawy jest równy $4$, a wysokość $8$. Objętość jest równa $\\pi\\cdot 4^2\\cdot 8=128\\pi$."
+}

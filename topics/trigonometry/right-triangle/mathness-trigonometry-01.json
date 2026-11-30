@@ -1,0 +1,14 @@
+{
+  "id": "mathness-trigonometry-01",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W trójkącie prostokątnym $ABC$ kąt przy wierzchołku $C$ jest prosty, $|AC|=5$ oraz $|BC|=12$. Sinus kąta $ABC$ jest równy",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{12}{5}$"
+  ],
+  "answer": 0,
+  "solution": "$|AB|=\\sqrt{5^2+12^2}=13$. Naprzeciw kąta $ABC$ leży bok $AC$, więc sinus tego kąta jest równy $\\frac{5}{13}$."
+}

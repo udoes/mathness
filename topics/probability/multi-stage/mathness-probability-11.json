@@ -1,0 +1,16 @@
+{
+  "id": "mathness-probability-11",
+  "points": 2,
+  "type": "fill",
+  "prompt": "W urnie są $3$ kule czerwone i $2$ niebieskie. Losujemy jedną kulę, zwracamy ją do urny i losujemy drugi raz.",
+  "blanks": [
+    {
+      "text": "Prawdopodobieństwo wylosowania kul różnych kolorów jest równe",
+      "answers": [
+        "12/25",
+        "0,48"
+      ]
+    }
+  ],
+  "solution": "Kule mogą być kolejno czerwona i niebieska albo niebieska i czerwona. Prawdopodobieństwo jest równe $\\frac{3}{5}\\cdot\\frac{2}{5}+\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{12}{25}$."
+}

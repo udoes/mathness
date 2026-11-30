@@ -1,0 +1,15 @@
+{
+  "id": "mathness-equations-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Dana jest nierówność $\\frac{x}{2}-\\frac{x-1}{3}\\leq 1$.",
+  "blanks": [
+    {
+      "text": "Największa liczba całkowita spełniająca tę nierówność to",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Mnożymy obie strony przez $6$: $3x-2(x-1)\\leq 6$, czyli $x+2\\leq 6$ i $x\\leq 4$. Największą taką liczbą całkowitą jest $4$."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Boki równoległoboku mają długości $8$ i $5$, a jego kąt ostry ma miarę $30^\\circ$. Pole tego równoległoboku jest równe",
+  "options": [
+    "$10$",
+    "$20\\sqrt{3}$",
+    "$20$",
+    "$40$"
+  ],
+  "answer": 2,
+  "solution": "$P=8\\cdot 5\\cdot\\sin 30^\\circ=40\\cdot\\frac{1}{2}=20$."
+}

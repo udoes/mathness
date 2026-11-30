@@ -1,0 +1,15 @@
+{
+  "id": "mathness-planimetry-22",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Podstawy trapezu równoramiennego mają długości $16$ i $6$, a jego ramię ma długość $13$.",
+  "blanks": [
+    {
+      "text": "Pole tego trapezu jest równe",
+      "answers": [
+        "132"
+      ]
+    }
+  ],
+  "solution": "Wysokość opuszczona z końca krótszej podstawy odcina na dłuższej podstawie odcinek o długości $\\frac{16-6}{2}=5$. Wysokość jest równa $\\sqrt{13^2-5^2}=12$, a pole $\\frac{16+6}{2}\\cdot 12=132$."
+}

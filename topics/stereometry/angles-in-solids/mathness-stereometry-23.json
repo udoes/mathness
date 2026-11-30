@@ -1,0 +1,14 @@
+{
+  "id": "mathness-stereometry-23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Tangens kąta, który przekątna sześcianu tworzy z płaszczyzną jego podstawy, jest równy",
+  "options": [
+    "$\\frac{\\sqrt{3}}{3}$",
+    "$1$",
+    "$\\frac{\\sqrt{2}}{2}$",
+    "$\\sqrt{2}$"
+  ],
+  "answer": 2,
+  "solution": "Niech $a$ oznacza długość krawędzi. Przekątna podstawy ma długość $a\\sqrt{2}$, więc tangens jest równy $\\frac{a}{a\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$."
+}

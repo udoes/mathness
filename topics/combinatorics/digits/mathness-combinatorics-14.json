@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-14",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozważamy wszystkie parzyste liczby naturalne trzycyfrowe, których cyfry są parami różne.",
+  "blanks": [
+    {
+      "text": "Liczba takich liczb jest równa",
+      "answers": [
+        "328"
+      ]
+    }
+  ],
+  "solution": "Jeśli cyfrą jedności jest $0$, mamy $9\\cdot 8=72$ liczby. Jeśli cyfrą jedności jest $2$, $4$, $6$ lub $8$, cyfrę setek można wybrać na $8$ sposobów (bez zera i cyfry jedności), a cyfrę dziesiątek też na $8$. Daje to $4\\cdot 8\\cdot 8=256$ liczb. Razem jest $72+256=328$ liczb."
+}

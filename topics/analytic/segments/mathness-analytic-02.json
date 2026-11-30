@@ -1,0 +1,21 @@
+{
+  "id": "mathness-analytic-02",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są punkty $A=(-3,8)$ oraz $B=(7,-2)$. Punkt $S$ jest środkiem odcinka $AB$.",
+  "blanks": [
+    {
+      "text": "Pierwsza współrzędna punktu $S$",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "text": "Druga współrzędna punktu $S$",
+      "answers": [
+        "3"
+      ]
+    }
+  ],
+  "solution": "$S=\\left(\\frac{-3+7}{2},\\frac{8-2}{2}\\right)=(2,3)$."
+}

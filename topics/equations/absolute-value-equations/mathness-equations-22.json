@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-22",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich rozwiązań nierówności $|x+1|\\geq 4$ jest",
+  "options": [
+    "$[-5,3]$",
+    "$(-\\infty,-3]\\cup[5,\\infty)$",
+    "$[3,\\infty)$",
+    "$(-\\infty,-5]\\cup[3,\\infty)$"
+  ],
+  "answer": 3,
+  "solution": "$x+1\\leq -4$ lub $x+1\\geq 4$. Stąd $x\\leq -5$ lub $x\\geq 3$."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mathness-systems-03",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Para liczb $(x,y)$ jest rozwiązaniem układu równań\n\n$$\\begin{cases}x+y=9\\\\ x-y=5\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Iloczyn $x\\cdot y$ jest równy",
+      "answers": [
+        "14"
+      ]
+    }
+  ],
+  "solution": "Dodajemy równania stronami: $2x=14$, więc $x=7$ i $y=2$. Iloczyn jest równy $14$."
+}

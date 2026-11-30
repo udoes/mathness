@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-08",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ramiona kąta o wierzchołku w punkcie $O$ przecięto równoległymi prostymi $AB$ i $CD$. Na jednym ramieniu leżą kolejno punkty $O$, $A$, $C$, a na drugim – $O$, $B$, $D$. Ponadto $|OA|=6$, $|AC|=4$ oraz $|OB|=9$. Odcinek $BD$ ma długość",
+  "options": [
+    "$\\frac{8}{3}$",
+    "$13{,}5$",
+    "$15$",
+    "$6$"
+  ],
+  "answer": 3,
+  "solution": "Z twierdzenia Talesa $\\frac{|OA|}{|AC|}=\\frac{|OB|}{|BD|}$, czyli $\\frac{6}{4}=\\frac{9}{|BD|}$. Stąd $|BD|=6$."
+}

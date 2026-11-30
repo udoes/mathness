@@ -1,0 +1,7 @@
+{
+  "id": "mathness-algebra-21",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla wszystkich liczb rzeczywistych $x$ i $y$ prawdziwa jest nierówność $x^2+5y^2\\geq 4xy$.",
+  "solution": "Przekształcamy nierówność równoważnie: $x^2-4xy+4y^2+y^2\\geq 0$, czyli $(x-2y)^2+y^2\\geq 0$.\n\nSuma kwadratów liczb rzeczywistych jest nieujemna, więc otrzymana nierówność jest zawsze prawdziwa. Wyjściowa nierówność też jest więc prawdziwa, co należało wykazać."
+}

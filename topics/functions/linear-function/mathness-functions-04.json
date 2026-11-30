@@ -1,0 +1,14 @@
+{
+  "id": "mathness-functions-04",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Miejscem zerowym funkcji liniowej $f(x)=ax+b$ jest liczba $4$, a punkt $(0,2)$ należy do jej wykresu. Współczynnik $a$ jest równy",
+  "options": [
+    "$-\\frac{1}{2}$",
+    "$-2$",
+    "$\\frac{1}{2}$",
+    "$2$"
+  ],
+  "answer": 0,
+  "solution": "Z warunku $f(0)=2$ mamy $b=2$. Z warunku $f(4)=0$ mamy $4a+2=0$, więc $a=-\\frac{1}{2}$."
+}

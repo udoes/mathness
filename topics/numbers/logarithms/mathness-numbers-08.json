@@ -1,0 +1,14 @@
+{
+  "id": "mathness-numbers-08",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_3\\sqrt{27}$ jest równa",
+  "options": [
+    "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$",
+    "$3$",
+    "$\\frac{9}{2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\sqrt{27}=(3^3)^{\\frac{1}{2}}=3^{\\frac{3}{2}}$, więc logarytm jest równy $\\frac{3}{2}$."
+}

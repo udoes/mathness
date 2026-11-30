@@ -1,0 +1,14 @@
+{
+  "id": "mathness-planimetry-17",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W okrąg o promieniu $6$ wpisano kwadrat. Pole tego kwadratu jest równe",
+  "options": [
+    "$36$",
+    "$72$",
+    "$36\\sqrt{2}$",
+    "$144$"
+  ],
+  "answer": 1,
+  "solution": "Przekątna kwadratu jest średnicą okręgu, więc ma długość $12$. Pole kwadratu jest równe $\\frac{12^2}{2}=72$."
+}

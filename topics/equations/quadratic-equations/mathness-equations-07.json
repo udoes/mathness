@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-07",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Równanie $x^2-6x+c=0$ ma dokładnie jedno rozwiązanie rzeczywiste. Liczba $c$ jest równa",
+  "options": [
+    "$-9$",
+    "$9$",
+    "$6$",
+    "$36$"
+  ],
+  "answer": 1,
+  "solution": "Równanie ma jedno rozwiązanie, gdy $\\Delta=36-4c=0$. Stąd $c=9$."
+}

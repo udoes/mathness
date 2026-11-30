@@ -1,0 +1,15 @@
+{
+  "id": "mathness-functions-16",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Liczba bakterii w pewnej hodowli podwaja się co $20$ minut. Na początku obserwacji było $500$ bakterii.",
+  "blanks": [
+    {
+      "text": "Liczba bakterii po $2$ godzinach jest równa",
+      "answers": [
+        "32000"
+      ]
+    }
+  ],
+  "solution": "$2$ godziny to $6$ okresów po $20$ minut. Liczba bakterii jest więc równa $500\\cdot 2^6=500\\cdot 64=32\\,000$."
+}

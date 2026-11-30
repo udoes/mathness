@@ -1,0 +1,17 @@
+{
+  "id": "mathness-equations-09",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Dane jest równanie $x^2+4x+5=0$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Wyróżnik $\\Delta$ trójmianu $x^2+4x+5$ jest ujemny.",
+      "answer": true
+    },
+    {
+      "text": "Równanie nie ma rozwiązań rzeczywistych.",
+      "answer": true
+    }
+  ],
+  "solution": "$\\Delta=16-20=-4<0$, więc równanie nie ma rozwiązań rzeczywistych."
+}

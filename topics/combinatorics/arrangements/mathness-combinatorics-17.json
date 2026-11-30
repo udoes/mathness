@@ -1,0 +1,15 @@
+{
+  "id": "mathness-combinatorics-17",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Pięć osób ustawia się w kolejce.",
+  "blanks": [
+    {
+      "text": "Liczba wszystkich możliwych ustawień jest równa",
+      "answers": [
+        "120"
+      ]
+    }
+  ],
+  "solution": "Kolejne miejsca można obsadzić na $5$, $4$, $3$, $2$ i $1$ sposobów. Razem jest $5\\cdot 4\\cdot 3\\cdot 2\\cdot 1=120$ ustawień."
+}

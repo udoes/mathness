@@ -1,0 +1,21 @@
+{
+  "id": "mathness-systems-02",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Rozwiąż układ równań\n\n$$\\begin{cases}3x-2y=4\\\\ x+2y=12\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Liczba $x$ jest równa",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "text": "Liczba $y$ jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Dodajemy równania stronami: $4x=16$, więc $x=4$. Z drugiego równania $2y=12-4=8$, czyli $y=4$."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mathness-systems-22",
+  "points": 3,
+  "type": "open",
+  "prompt": "W dwóch klasach jest łącznie $58$ uczniów. Gdyby $3$ uczniów przeszło z pierwszej klasy do drugiej, w obu klasach byłoby tyle samo uczniów. Oblicz, ilu uczniów jest w każdej z tych klas.",
+  "answer": "W pierwszej klasie jest $32$ uczniów, a w drugiej $26$.",
+  "solution": "Niech $x$ oznacza liczbę uczniów pierwszej klasy, a $y$ – drugiej. Wtedy $x+y=58$ oraz $x-3=y+3$, czyli $x-y=6$. Dodajemy równania stronami: $2x=64$, więc $x=32$ i $y=26$."
+}

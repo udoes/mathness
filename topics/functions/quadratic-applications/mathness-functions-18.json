@@ -1,0 +1,23 @@
+{
+  "id": "mathness-functions-18",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Sklep sprzedaje dziennie $60$ kubków po $20$ zł. Każda obniżka ceny o $1$ zł zwiększa dzienną sprzedaż o $5$ kubków. Cenę można obniżać tylko o pełne złote.",
+  "blanks": [
+    {
+      "text": "Obniżka, przy której dzienny przychód jest największy, w złotych",
+      "answers": [
+        "4",
+        "4 zł"
+      ]
+    },
+    {
+      "text": "Największy dzienny przychód, w złotych",
+      "answers": [
+        "1280",
+        "1280 zł"
+      ]
+    }
+  ],
+  "solution": "Niech $x$ oznacza obniżkę w złotych. Wtedy przychód jest równy $P(x)=(20-x)(60+5x)$. Miejscami zerowymi są $20$ i $-12$, a ramiona paraboli są skierowane w dół, więc największa wartość jest przyjmowana dla $x=\\frac{20-12}{2}=4$. Przychód jest wtedy równy $16\\cdot 80=1280$ zł."
+}

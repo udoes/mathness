@@ -1,0 +1,7 @@
+{
+  "id": "mathness-algebra-24",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej liczby rzeczywistej $x$ prawdziwa jest nierówność $x(x-6)+10>0$.",
+  "solution": "$x(x-6)+10=x^2-6x+9+1=(x-3)^2+1$.\n\nPonieważ $(x-3)^2\\geq 0$, mamy $(x-3)^2+1\\geq 1>0$, co należało wykazać."
+}

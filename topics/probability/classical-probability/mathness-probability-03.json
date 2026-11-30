@@ -1,0 +1,14 @@
+{
+  "id": "mathness-probability-03",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Rzucamy dwa razy symetryczną sześcienną kostką do gry. Prawdopodobieństwo, że suma wyrzuconych oczek będzie równa $8$, jest równe",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{5}{36}$",
+    "$\\frac{1}{9}$",
+    "$\\frac{1}{6}$"
+  ],
+  "answer": 1,
+  "solution": "Sumę $8$ dają pary $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$ i $(6,2)$. Wszystkich par jest $36$, więc prawdopodobieństwo jest równe $\\frac{5}{36}$."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mathness-sequences-19",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Ciąg geometryczny $(a_n)$ jest określony wzorem $a_n=4\\cdot 3^{n-1}$ dla każdej liczby naturalnej $n\\geq 1$. Oceń prawdziwość poniższych stwierdzeń.",
+  "statements": [
+    {
+      "text": "Trzeci wyraz tego ciągu jest równy $12$.",
+      "answer": false
+    },
+    {
+      "text": "Iloraz tego ciągu jest równy $4$.",
+      "answer": false
+    }
+  ],
+  "solution": "$a_3=4\\cdot 3^2=36$. Iloraz jest równy $\\frac{a_{n+1}}{a_n}=3$."
+}

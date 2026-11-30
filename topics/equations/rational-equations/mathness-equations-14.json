@@ -1,0 +1,14 @@
+{
+  "id": "mathness-equations-14",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Równanie $\\frac{x^2-16}{x+4}=0$ w zbiorze liczb rzeczywistych",
+  "options": [
+    "ma dokładnie jedno rozwiązanie: $x=4$",
+    "ma dokładnie jedno rozwiązanie: $x=-4$",
+    "ma dokładnie dwa rozwiązania: $x=-4$ oraz $x=4$",
+    "nie ma rozwiązań"
+  ],
+  "answer": 0,
+  "solution": "Z założenia $x\\neq -4$. Licznik jest równy $0$ dla $x=4$ lub $x=-4$, ale drugą liczbę trzeba odrzucić. Zostaje $x=4$."
+}
