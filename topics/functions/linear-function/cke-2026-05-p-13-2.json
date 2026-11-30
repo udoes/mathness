@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-13-2",
+  "exam": "cke-2026-05-p",
+  "variant": "adapted",
+  "number": "13.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są pewnymi liczbami rzeczywistymi. Wykres funkcji $f$ przecina oś $Ox$ w punkcie $(2,0)$, a oś $Oy$ w punkcie $(0,2)$. Wykres funkcji $f$ jest nachylony do osi $Ox$ układu współrzędnych pod kątem o mierze $\\alpha$.\n\nTangens kąta o mierze $\\alpha$ jest równy",
+  "options": [
+    "$-1$",
+    "$1$",
+    "$-2$",
+    "$2$"
+  ],
+  "answer": 0,
+  "solution": "Tangens kąta nachylenia prostej do osi $Ox$ jest równy współczynnikowi kierunkowemu: $\\operatorname{tg}\\alpha=a=\\frac{0-2}{2-0}=-1$."
+}

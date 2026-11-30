@@ -1,0 +1,20 @@
+{
+  "id": "cke-2026-05-p-13-1",
+  "exam": "cke-2026-05-p",
+  "variant": "adapted",
+  "number": "13.1",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są pewnymi liczbami rzeczywistymi. Wykres funkcji $f$ przecina oś $Ox$ w punkcie $(2,0)$, a oś $Oy$ w punkcie $(0,2)$. Wykres funkcji $f$ jest nachylony do osi $Ox$ układu współrzędnych pod kątem o mierze $\\alpha$.",
+  "statements": [
+    {
+      "text": "Współczynnik $a$ we wzorze funkcji $f$ jest liczbą dodatnią.",
+      "answer": false
+    },
+    {
+      "text": "Współczynnik $b$ we wzorze funkcji $f$ jest liczbą ujemną.",
+      "answer": false
+    }
+  ],
+  "solution": "Prosta przechodzi przez $(2,0)$ i $(0,2)$, więc $b=2>0$ i $a=\\frac{0-2}{2-0}=-1<0$. Oba zdania są fałszywe."
+}

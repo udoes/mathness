@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-33-1",
+  "exam": "cke-2026-05-p",
+  "number": "33.1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W chwili $t=0$ z poziomu ziemi wyrzucono piłeczkę pionowo do góry. Przyjmijmy, że wysokość $h$, na której znajduje się piłeczka w danej chwili $t$, jest określona wzorem\n\n$$h(t)=-4{,}9t^2+14{,}7t$$\n\ngdzie czas $t$ jest wyrażony w sekundach (s) i zmienia się od $0$ do chwili pierwszego uderzenia piłeczki o ziemię, a wysokość $h$ jest wyrażona w metrach i liczona względem poziomu ziemi.\n\nWyrzucona piłeczka po raz pierwszy uderzy w ziemię w chwili",
+  "options": [
+    "$t=1{,}5$ s",
+    "$t=2$ s",
+    "$t=2{,}5$ s",
+    "$t=3$ s"
+  ],
+  "answer": 3,
+  "solution": "$h(t)=0$: $t(-4{,}9t+14{,}7)=0$, więc $t=0$ (wyrzut) lub $t=\\frac{14{,}7}{4{,}9}=3$ s."
+}

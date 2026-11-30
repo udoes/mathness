@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-17",
+  "exam": "cke-2026-05-p",
+  "number": "17",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Ciąg geometryczny $(a_n)$ jest określony dla każdej liczby naturalnej $n\\geq 1$. Wyrazy trzeci i szósty tego ciągu spełniają warunek $a_3\\cdot a_6=18$.",
+  "blanks": [
+    {
+      "text": "Iloczyn $a_2\\cdot a_7$ jest równy",
+      "answers": [
+        "18"
+      ]
+    }
+  ],
+  "solution": "$a_2\\cdot a_7=a_1q\\cdot a_1q^6=a_1^2q^7$ oraz $a_3\\cdot a_6=a_1q^2\\cdot a_1q^5=a_1^2q^7$. Iloczyny są równe, więc $a_2\\cdot a_7=18$."
+}

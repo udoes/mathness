@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-11",
+  "exam": "cke-2026-05-p",
+  "number": "11",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Na przedstawienie w pewnym teatrze sprzedawano bilety normalne po $35$ zł i ulgowe po $25$ zł. Na to przedstawienie sprzedano łącznie $200$ biletów. Po opłaceniu kosztów związanych z organizacją przedstawienia w wysokości $25\\%$ wpływów ze sprzedaży biletów organizatorom pozostało $4665$ zł.\n\nOblicz liczbę biletów ulgowych sprzedanych na to przedstawienie.",
+  "blanks": [
+    {
+      "text": "Liczba biletów ulgowych:",
+      "answers": [
+        "78"
+      ]
+    }
+  ],
+  "solution": "Niech $n$ – liczba biletów normalnych, $u$ – ulgowych. Pozostało $75\\%$ wpływów, więc wpływy wyniosły $4665:0{,}75=6220$ zł.\n\n$$\\begin{cases}n+u=200\\\\ 35n+25u=6220\\end{cases}$$\n\nPodstawiamy $n=200-u$: $7000-35u+25u=6220$, czyli $10u=780$, $u=78$. Sprzedano $78$ biletów ulgowych."
+}

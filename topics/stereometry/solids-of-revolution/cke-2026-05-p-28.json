@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-28",
+  "exam": "cke-2026-05-p",
+  "number": "28",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Stożek i walec mają równe wysokości. Promień podstawy stożka jest dwa razy większy od promienia podstawy walca.\n\nStosunek objętości stożka do objętości walca jest równy",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{4}{3}$"
+  ],
+  "answer": 3,
+  "solution": "$\\frac{V_s}{V_w}=\\frac{\\frac{1}{3}\\pi(2r)^2h}{\\pi r^2h}=\\frac{4}{3}$."
+}

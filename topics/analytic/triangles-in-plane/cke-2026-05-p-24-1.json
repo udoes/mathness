@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-24-1",
+  "exam": "cke-2026-05-p",
+  "number": "24.1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkty $A=(0,-3)$, $B=(2,1)$ oraz $C=(0,2)$ są wierzchołkami trójkąta prostokątnego.\n\nPole trójkąta $ABC$ jest równe",
+  "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$10$"
+  ],
+  "answer": 1,
+  "solution": "Bok $AC$ leży na osi $Oy$ i ma długość $|AC|=2-(-3)=5$. Odległość punktu $B$ od osi $Oy$ to $2$, więc $P=\\frac{1}{2}\\cdot 5\\cdot 2=5$."
+}

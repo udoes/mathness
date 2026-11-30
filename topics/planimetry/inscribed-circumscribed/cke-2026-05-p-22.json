@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-22",
+  "exam": "cke-2026-05-p",
+  "number": "22",
+  "points": 1,
+  "type": "fill",
+  "prompt": "W okrąg $\\mathcal{O}$ o promieniu $9\\sqrt{3}$ wpisano trójkąt równoboczny $T$.",
+  "blanks": [
+    {
+      "text": "Bok trójkąta $T$ ma długość",
+      "answers": [
+        "27"
+      ]
+    }
+  ],
+  "solution": "Promień okręgu opisanego na trójkącie równobocznym o boku $x$ to $R=\\frac{x\\sqrt{3}}{3}$. Stąd $x=R\\sqrt{3}=9\\sqrt{3}\\cdot\\sqrt{3}=27$."
+}

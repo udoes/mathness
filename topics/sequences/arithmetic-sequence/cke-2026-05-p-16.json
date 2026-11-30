@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-16",
+  "exam": "cke-2026-05-p",
+  "number": "16",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ciąg arytmetyczny $(a_n)$ jest określony dla każdej liczby naturalnej $n\\geq 1$. W tym ciągu $a_1=1$ oraz $a_5=17$.\n\nDziewiąty wyraz ciągu $(a_n)$ jest równy",
+  "options": [
+    "$29$",
+    "$33$",
+    "$34$",
+    "$37$"
+  ],
+  "answer": 1,
+  "solution": "$a_5=a_1+4r$, więc $17=1+4r$ i $r=4$. Zatem $a_9=a_1+8r=1+32=33$."
+}

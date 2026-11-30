@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-24-2",
+  "exam": "cke-2026-05-p",
+  "number": "24.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkty $A=(0,-3)$, $B=(2,1)$ oraz $C=(0,2)$ są wierzchołkami trójkąta prostokątnego.\n\nŚrodek okręgu opisanego na trójkącie $ABC$ ma współrzędne",
+  "options": [
+    "$\\left(\\frac{2}{3},0\\right)$",
+    "$\\left(-\\frac{1}{2},0\\right)$",
+    "$\\left(0,-\\frac{2}{3}\\right)$",
+    "$\\left(0,-\\frac{1}{2}\\right)$"
+  ],
+  "answer": 3,
+  "solution": "$\\overrightarrow{BA}=[-2,-4]$, $\\overrightarrow{BC}=[-2,1]$, a $(-2)(-2)+(-4)\\cdot 1=0$, więc kąt prosty jest przy $B$. Środek okręgu opisanego to środek przeciwprostokątnej $AC$: $\\left(\\frac{0+0}{2},\\frac{-3+2}{2}\\right)=\\left(0,-\\frac{1}{2}\\right)$."
+}

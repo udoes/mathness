@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-01",
+  "exam": "cke-2026-05-p",
+  "number": "1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\sqrt{\\frac{25}{8}}\\cdot\\sqrt{2}+2^{-1}$ jest równa",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 2,
+  "solution": "$\\sqrt{\\frac{25}{8}}\\cdot\\sqrt{2}=\\sqrt{\\frac{25}{8}\\cdot 2}=\\sqrt{\\frac{25}{4}}=\\frac{5}{2}$, a $2^{-1}=\\frac{1}{2}$. Zatem $\\frac{5}{2}+\\frac{1}{2}=3$."
+}

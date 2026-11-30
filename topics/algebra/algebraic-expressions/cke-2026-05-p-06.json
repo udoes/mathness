@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-06",
+  "exam": "cke-2026-05-p",
+  "number": "6",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wartość wyrażenia $x^2+10x+25$ dla $x=\\sqrt{2}-5$ jest równa",
+  "options": [
+    "$2$",
+    "$\\sqrt{2}$",
+    "$2-20\\sqrt{2}$",
+    "$62-10\\sqrt{2}$"
+  ],
+  "answer": 0,
+  "solution": "$x^2+10x+25=(x+5)^2$. Dla $x=\\sqrt{2}-5$ mamy $(\\sqrt{2}-5+5)^2=(\\sqrt{2})^2=2$."
+}

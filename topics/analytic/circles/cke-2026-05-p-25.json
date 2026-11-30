@@ -1,0 +1,19 @@
+{
+  "id": "cke-2026-05-p-25",
+  "exam": "cke-2026-05-p",
+  "number": "25",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $\\mathcal{O}$ o środku w punkcie $S=(1,-3)$ i o promieniu $5$.",
+  "statements": [
+    {
+      "text": "Punkt $A=(4,-7)$ leży na okręgu $\\mathcal{O}$.",
+      "answer": true
+    },
+    {
+      "text": "Okrąg $\\mathcal{O}$ jest określony równaniem $(x-1)^2+(y+3)^2=5$.",
+      "answer": false
+    }
+  ],
+  "solution": "$|SA|=\\sqrt{3^2+(-4)^2}=5$, więc $A$ leży na okręgu. Równanie okręgu to $(x-1)^2+(y+3)^2=25$, a nie $=5$."
+}

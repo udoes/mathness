@@ -1,0 +1,23 @@
+{
+  "id": "cke-2026-05-p-12-1",
+  "exam": "cke-2026-05-p",
+  "number": "12.1",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Funkcja $f$ jest określona następująco:\n\n$$f(x)=\\begin{cases}x+2 & \\text{dla } x\\in[-4,2]\\\\ -x+5 & \\text{dla } x\\in(2,5)\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Rozwiązaniem równania $f(x)=3$ jest liczba",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "text": "Największa wartość funkcji $f$ w przedziale $[2,3]$ jest równa",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Na $[-4,2]$: $x+2=3\\Rightarrow x=1$. Na $(2,5)$: $-x+5=3\\Rightarrow x=2\\notin(2,5)$. Jedynym rozwiązaniem jest $x=1$.\n\nNa $[2,3]$: $f(2)=4$, a dla $x\\in(2,3]$ wartości $-x+5$ są mniejsze od $3$. Największa wartość to $4$."
+}

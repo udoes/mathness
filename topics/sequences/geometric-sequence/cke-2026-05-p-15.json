@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-15",
+  "exam": "cke-2026-05-p",
+  "number": "15",
+  "points": 3,
+  "type": "fill",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=3n+5$ dla każdej liczby naturalnej $n\\geq 1$. Trzywyrazowy ciąg $(a_1,a_9,a_k)$ jest geometryczny.\n\nOblicz $k$.",
+  "blanks": [
+    {
+      "text": "$k=$",
+      "answers": [
+        "41"
+      ]
+    }
+  ],
+  "solution": "$a_1=8$, $a_9=32$, $a_k=3k+5$. Ciąg jest geometryczny, więc $a_9^2=a_1\\cdot a_k$:\n\n$32^2=8(3k+5)$, czyli $1024=24k+40$, skąd $24k=984$ i $k=41$."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-19",
+  "exam": "cke-2026-05-p",
+  "number": "19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Punkty $A$, $B$, $C$ oraz $D$ leżą na okręgu o środku w punkcie $O$. Punkt $B$ leży na krótszym łuku $AC$. Kąt $ADC$ ma miarę $50^\\circ$, a kąt $BOC$ ma miarę $30^\\circ$.\n\nMiara kąta ostrego $AOB$ jest równa",
+  "options": [
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$100^\\circ$"
+  ],
+  "answer": 2,
+  "solution": "Kąt środkowy $AOC$ jest oparty na tym samym łuku co kąt wpisany $ADC$, więc $|\\angle AOC|=2\\cdot 50^\\circ=100^\\circ$. Punkt $B$ leży na łuku $AC$, więc $|\\angle AOB|=100^\\circ-30^\\circ=70^\\circ$."
+}

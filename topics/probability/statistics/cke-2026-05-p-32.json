@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-32",
+  "exam": "cke-2026-05-p",
+  "number": "32",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Średnia arytmetyczna trzech liczb: $a$, $b$, $c$, jest równa $2$. Średnia arytmetyczna czterech liczb: $d$, $e$, $f$, $g$, jest równa $5{,}5$.\n\nŚrednia arytmetyczna siedmiu liczb: $a$, $b$, $c$, $d$, $e$, $f$, $g$, jest równa",
+  "options": [
+    "$3{,}5$",
+    "$3{,}75$",
+    "$4$",
+    "$4{,}25$"
+  ],
+  "answer": 2,
+  "solution": "$a+b+c=3\\cdot 2=6$, $d+e+f+g=4\\cdot 5{,}5=22$. Średnia siedmiu liczb: $\\frac{6+22}{7}=4$."
+}

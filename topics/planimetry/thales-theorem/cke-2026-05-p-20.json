@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-20",
+  "exam": "cke-2026-05-p",
+  "variant": "adapted",
+  "number": "20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ramiona kąta o wierzchołku w punkcie $O$ przecięto dwiema prostymi równoległymi $k$ oraz $l$. Prosta $k$ przecina ramiona tego kąta w punktach $A$ oraz $B$, natomiast prosta $l$ przecina ramiona tego kąta w punktach $C$ oraz $D$. Punkty $A$ i $C$ leżą na jednym ramieniu, a $B$ i $D$ na drugim. Ponadto $|OA|=12$, $|AC|=8$ oraz $|BD|=6$.\n\nOdcinek $OB$ ma długość",
+  "options": [
+    "$4$",
+    "$9$",
+    "$10$",
+    "$16$"
+  ],
+  "answer": 1,
+  "solution": "Z twierdzenia Talesa $\\frac{|OA|}{|AC|}=\\frac{|OB|}{|BD|}$, czyli $\\frac{12}{8}=\\frac{|OB|}{6}$, skąd $|OB|=9$."
+}

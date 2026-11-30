@@ -1,0 +1,9 @@
+{
+  "id": "cke-2026-05-p-21",
+  "exam": "cke-2026-05-p",
+  "number": "21",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Dany jest trójkąt $KLM$, w którym $|KM|=a$ oraz $|LM|=b$. Dwusieczna kąta $KML$ przecina bok $KL$ w punkcie $N$.\n\nWykaż, że stosunek pola trójkąta $KNM$ do pola trójkąta $NLM$ jest równy $\\frac{a}{b}$.",
+  "solution": "Oznaczmy $|\\angle KML|=2\\alpha$. Dwusieczna dzieli ten kąt na dwa kąty o mierze $\\alpha$. Ze wzoru na pole z sinusem:\n\n$P_{KNM}=\\frac{1}{2}\\cdot a\\cdot|MN|\\cdot\\sin\\alpha$, $P_{NLM}=\\frac{1}{2}\\cdot b\\cdot|MN|\\cdot\\sin\\alpha$.\n\nZatem $\\frac{P_{KNM}}{P_{NLM}}=\\frac{a}{b}$."
+}

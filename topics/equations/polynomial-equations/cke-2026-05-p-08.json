@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-08",
+  "exam": "cke-2026-05-p",
+  "number": "8",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dane jest równanie\n\n$$3(x+3)(x-m)(2x+4)=0$$\n\ngdzie $x$ jest niewiadomą, natomiast $m$ jest pewną liczbą rzeczywistą. Suma wszystkich rozwiązań tego równania jest równa $0$.\n\nLiczba $m$ jest równa",
+  "options": [
+    "$-7$",
+    "$2$",
+    "$5$",
+    "$7$"
+  ],
+  "answer": 2,
+  "solution": "Rozwiązania równania to $x=-3$, $x=m$ i $x=-2$. Z warunku $-3+m+(-2)=0$ otrzymujemy $m=5$."
+}

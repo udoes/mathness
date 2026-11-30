@@ -1,0 +1,9 @@
+{
+  "id": "cke-2026-05-p-07",
+  "exam": "cke-2026-05-p",
+  "number": "7",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej liczby całkowitej $n$ liczba $7n^2+21n$ jest podzielna przez $14$.",
+  "solution": "$7n^2+21n=7n(n+3)$. Liczby $n$ i $n+3$ różnią się o liczbę nieparzystą, więc jedna z nich jest parzysta. Zatem $n(n+3)=2k$ dla pewnej liczby całkowitej $k$, a $7n(n+3)=14k$ jest podzielne przez $14$."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-04",
+  "exam": "cke-2026-05-p",
+  "number": "4",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_8 4-\\log_8 32$ jest równa",
+  "options": [
+    "$-2$",
+    "$-1$",
+    "$1$",
+    "$2$"
+  ],
+  "answer": 1,
+  "solution": "$\\log_8 4-\\log_8 32=\\log_8\\frac{4}{32}=\\log_8\\frac{1}{8}=-1$."
+}

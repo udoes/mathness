@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-03",
+  "exam": "cke-2026-05-p",
+  "number": "3",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\sqrt{5\\sqrt{5}}$ jest równa",
+  "options": [
+    "$5^{\\frac{1}{4}}$",
+    "$5^{\\frac{1}{2}}$",
+    "$5^{\\frac{3}{4}}$",
+    "$5$"
+  ],
+  "answer": 2,
+  "solution": "$5\\sqrt{5}=5^1\\cdot 5^{\\frac{1}{2}}=5^{\\frac{3}{2}}$, więc $\\sqrt{5\\sqrt{5}}=\\left(5^{\\frac{3}{2}}\\right)^{\\frac{1}{2}}=5^{\\frac{3}{4}}$."
+}

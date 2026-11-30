@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-23",
+  "exam": "cke-2026-05-p",
+  "number": "23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Kąt $\\alpha$ jest ostry i spełnia warunek $\\frac{3\\sin\\alpha+4\\cos\\alpha}{4\\cos\\alpha}=6$.\n\nTangens kąta $\\alpha$ jest równy",
+  "options": [
+    "$\\frac{5}{8}$",
+    "$\\frac{8}{3}$",
+    "$\\frac{32}{5}$",
+    "$\\frac{20}{3}$"
+  ],
+  "answer": 3,
+  "solution": "$\\frac{3\\sin\\alpha}{4\\cos\\alpha}+1=6$, więc $\\frac{3}{4}\\operatorname{tg}\\alpha=5$ i $\\operatorname{tg}\\alpha=\\frac{20}{3}$."
+}

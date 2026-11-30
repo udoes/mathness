@@ -1,0 +1,16 @@
+{
+  "id": "cke-2026-05-p-33-2",
+  "exam": "cke-2026-05-p",
+  "number": "33.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W chwili $t=0$ z poziomu ziemi wyrzucono piłeczkę pionowo do góry. Przyjmijmy, że wysokość $h$, na której znajduje się piłeczka w danej chwili $t$, jest określona wzorem\n\n$$h(t)=-4{,}9t^2+14{,}7t$$\n\ngdzie czas $t$ jest wyrażony w sekundach (s) i zmienia się od $0$ do chwili pierwszego uderzenia piłeczki o ziemię, a wysokość $h$ jest wyrażona w metrach i liczona względem poziomu ziemi.\n\nWyrzucona piłeczka osiągnęła największą wysokość w chwili",
+  "options": [
+    "$t=1{,}5$ s",
+    "$t=2$ s",
+    "$t=2{,}5$ s",
+    "$t=3$ s"
+  ],
+  "answer": 0,
+  "solution": "Największa wartość jest w wierzchołku paraboli: $t_w=\\frac{-14{,}7}{2\\cdot(-4{,}9)}=1{,}5$ s."
+}

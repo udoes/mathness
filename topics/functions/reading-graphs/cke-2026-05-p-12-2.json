@@ -1,0 +1,23 @@
+{
+  "id": "cke-2026-05-p-12-2",
+  "exam": "cke-2026-05-p",
+  "number": "12.2",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Funkcja $f$ jest określona następująco:\n\n$$f(x)=\\begin{cases}x+2 & \\text{dla } x\\in[-4,2]\\\\ -x+5 & \\text{dla } x\\in(2,5)\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Zbiorem wartości funkcji $f$ jest przedział",
+      "answers": [
+        "[-2,4]"
+      ]
+    },
+    {
+      "text": "Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości większe od $1$, jest przedział",
+      "answers": [
+        "(-1,4)"
+      ]
+    }
+  ],
+  "solution": "Na $[-4,2]$ funkcja $x+2$ przyjmuje wartości $[-2,4]$, a na $(2,5)$ funkcja $-x+5$ przyjmuje wartości $(0,3)$. Zbiór wartości to $[-2,4]$.\n\n$x+2>1\\Rightarrow x>-1$, czyli $x\\in(-1,2]$. $-x+5>1\\Rightarrow x<4$, czyli $x\\in(2,4)$. Razem $x\\in(-1,4)$."
+}

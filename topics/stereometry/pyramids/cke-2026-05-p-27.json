@@ -1,0 +1,17 @@
+{
+  "id": "cke-2026-05-p-27",
+  "exam": "cke-2026-05-p",
+  "number": "27",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Dany jest ostrosłup prawidłowy czworokątny, w którym przekątna podstawy ma długość $8\\sqrt{3}$. Krawędź boczna tego ostrosłupa jest nachylona do płaszczyzny podstawy pod kątem $30^\\circ$.\n\nOblicz objętość tego ostrosłupa.",
+  "blanks": [
+    {
+      "text": "$V=$",
+      "answers": [
+        "128"
+      ]
+    }
+  ],
+  "solution": "Pole podstawy (kwadratu) z przekątnej: $P_p=\\frac{d^2}{2}=\\frac{192}{2}=96$.\n\nSpodek wysokości to środek kwadratu, więc $\\operatorname{tg}30^\\circ=\\frac{H}{\\frac{d}{2}}$, czyli $H=4\\sqrt{3}\\cdot\\frac{\\sqrt{3}}{3}=4$.\n\n$V=\\frac{1}{3}\\cdot 96\\cdot 4=128$."
+}
