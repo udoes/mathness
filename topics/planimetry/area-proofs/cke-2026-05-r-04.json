@@ -1,0 +1,9 @@
+{
+  "id": "cke-2026-05-r-04",
+  "exam": "cke-2026-05-r",
+  "number": "4",
+  "points": 3,
+  "type": "proof",
+  "prompt": "Punkty $K$ i $L$ są środkami – odpowiednio – boków $AB$ i $BC$ kwadratu $ABCD$ o boku długości $a$. Punkt $M$ jest takim punktem na boku $BC$, że odcinki $DK$ i $KM$ są prostopadłe.\n\nOdcinek $AL$ przecina odcinki $DK$ oraz $DM$ w punktach – odpowiednio – $P$ oraz $Q$.\n\nWykaż, że $|PQ|=\\frac{\\sqrt{5}}{5}a$.",
+  "solution": "Przyjmijmy $A=(0,0)$, $B=(a,0)$, $C=(a,a)$, $D=(0,a)$. Wtedy $K=\\left(\\frac{a}{2},0\\right)$, $L=\\left(a,\\frac{a}{2}\\right)$ i $M=(a,m)$.\n\n$\\overrightarrow{KD}=\\left(-\\frac{a}{2},a\\right)$, $\\overrightarrow{KM}=\\left(\\frac{a}{2},m\\right)$. Z prostopadłości: $-\\frac{a^2}{4}+am=0$, więc $m=\\frac{a}{4}$.\n\nProsta $AL$: $y=\\frac{1}{2}x$. Prosta $DK$: $y=a-2x$. Prosta $DM$: $y=a-\\frac{3}{4}x$.\n\n$P$: $\\frac{1}{2}x=a-2x\\Rightarrow P=\\left(\\frac{2a}{5},\\frac{a}{5}\\right)$. $Q$: $\\frac{1}{2}x=a-\\frac{3}{4}x\\Rightarrow Q=\\left(\\frac{4a}{5},\\frac{2a}{5}\\right)$.\n\n$|PQ|=\\sqrt{\\left(\\frac{2a}{5}\\right)^2+\\left(\\frac{a}{5}\\right)^2}=\\frac{\\sqrt{5}}{5}a$."
+}

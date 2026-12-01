@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-09",
+  "exam": "cke-2026-05-r",
+  "number": "9",
+  "points": 5,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkty $A=(1,-1)$ oraz $B=(4,0)$ są wierzchołkami trójkąta $ABC$, w którym $|CA|=|CB|$. Jedno z ramion trójkąta $ABC$ zawiera się w prostej o równaniu $x+2y-4=0$. Na boku $AC$ tego trójkąta obrano taki punkt $M$, że $|AM|:|MC|=1:4$.\n\nWyznacz równanie okręgu, który ma środek w punkcie $M$ i przechodzi przez punkt $C$.",
+  "answer": "$\\left(x-\\frac{6}{5}\\right)^2+\\left(y+\\frac{3}{5}\\right)^2=\\frac{16}{5}$",
+  "solution": "Punkt $B$ leży na prostej $x+2y-4=0$, a $A$ nie, więc ramię $BC$ zawiera się w tej prostej.\n\n$C$ leży na symetralnej odcinka $AB$: środek $\\left(\\frac{5}{2},-\\frac{1}{2}\\right)$, wektor $\\overrightarrow{AB}=(3,1)$, więc symetralna to $3x+y-7=0$.\n\nZ układu $3x+y=7$, $x+2y=4$ dostajemy $C=(2,1)$.\n\n$M=A+\\frac{1}{5}\\overrightarrow{AC}=\\left(\\frac{6}{5},-\\frac{3}{5}\\right)$, $|MC|^2=\\left(\\frac{4}{5}\\right)^2+\\left(\\frac{8}{5}\\right)^2=\\frac{16}{5}$.\n\nOkrąg: $\\left(x-\\frac{6}{5}\\right)^2+\\left(y+\\frac{3}{5}\\right)^2=\\frac{16}{5}$."
+}

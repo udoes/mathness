@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-08",
+  "exam": "cke-2026-05-r",
+  "number": "8",
+  "points": 4,
+  "type": "open",
+  "prompt": "W ostrosłupie prawidłowym trójkątnym $ABCS$ podstawa $ABC$ jest trójkątem równobocznym. Długość okręgu opisanego na podstawie $ABC$ jest równa $6\\sqrt{2}\\pi$, a cosinus kąta między krawędziami bocznymi $SB$ i $SC$ jest równy $\\frac{5}{9}$.\n\nOblicz długość krawędzi podstawy $ABC$ oraz cosinus kąta między ścianami bocznymi $SAC$ i $SBC$ tego ostrosłupa.",
+  "answer": "$|AB|=3\\sqrt{6}$, $\\cos\\alpha=\\frac{5}{14}$",
+  "solution": "$2\\pi R=6\\sqrt{2}\\pi\\Rightarrow R=3\\sqrt{2}$, więc $a=R\\sqrt{3}=3\\sqrt{6}$.\n\nNiech $b=|SB|=|SC|$. Z twierdzenia cosinusów w trójkącie $SBC$: $a^2=2b^2-2b^2\\cdot\\frac{5}{9}=\\frac{8}{9}b^2$, więc $b^2=\\frac{9\\cdot 54}{8}$, $b=\\frac{9\\sqrt{3}}{2}$.\n\nWysokości trójkątów $SBC$ i $SAC$ opuszczone z $B$ i $A$ na $SC$ mają wspólny spodek $E$, a kąt $AEB$ to szukany kąt $\\alpha$. $\\sin\\angle BSC=\\frac{2\\sqrt{14}}{9}$, więc $h=|BE|=b\\sin\\angle BSC=\\sqrt{42}$.\n\nW trójkącie $AEB$: $\\cos\\alpha=\\frac{h^2+h^2-a^2}{2h^2}=\\frac{84-54}{84}=\\frac{5}{14}$."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-10",
+  "exam": "cke-2026-05-r",
+  "number": "10",
+  "points": 5,
+  "type": "open",
+  "prompt": "Wyznacz wszystkie rzeczywiste wartości parametru $m$, gdzie $m\\ne 0$, dla których funkcja kwadratowa $f$ określona wzorem\n\n$$f(x)=m^2\\cdot x^2-2mx-m+1$$\n\nma dwa różne miejsca zerowe $x_1$ oraz $x_2$ należące do przedziału $(-2,2)$.",
+  "answer": "$m\\in(1,+\\infty)$",
+  "solution": "$\\Delta=4m^2-4m^2(1-m)=4m^3>0\\Rightarrow m>0$.\n\nMiejsca zerowe: $x=\\frac{1\\pm\\sqrt{m}}{m}$. Niech $t=\\sqrt{m}>0$.\n\nWiększe: $\\frac{1+t}{t^2}<2\\Leftrightarrow 2t^2-t-1>0\\Leftrightarrow(2t+1)(t-1)>0\\Leftrightarrow t>1$.\n\nMniejsze: $\\frac{1-t}{t^2}>-2\\Leftrightarrow 2t^2-t+1>0$, co zachodzi zawsze. Pozostałe dwie nierówności są wtedy spełnione automatycznie.\n\nZatem $t>1$, czyli $m>1$."
+}

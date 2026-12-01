@@ -1,0 +1,9 @@
+{
+  "id": "cke-2026-05-r-03",
+  "exam": "cke-2026-05-r",
+  "number": "3",
+  "points": 3,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej dodatniej liczby rzeczywistej $x$ i dla każdej dodatniej liczby rzeczywistej $y$ prawdziwa jest nierówność\n\n$$\\frac{1}{x}+\\frac{1}{y}\\le\\frac{x}{y^2}+\\frac{y}{x^2}$$",
+  "solution": "Mnożymy obie strony przez $x^2y^2>0$:\n\n$$xy^2+x^2y\\le x^3+y^3$$\n\n$$x^3+y^3-xy(x+y)\\ge 0$$\n\n$$(x+y)(x^2-xy+y^2)-xy(x+y)=(x+y)(x-y)^2\\ge 0$$\n\nOstatnia nierówność jest prawdziwa, bo $x+y>0$ oraz $(x-y)^2\\ge 0$."
+}

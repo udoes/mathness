@@ -55,6 +55,7 @@ const entry = readJson(entryPath)
 const exams = entry?.exams ?? {}
 const ids = new Map()
 const tree = {}
+const daily = {}
 
 let count = 0
 
@@ -85,6 +86,8 @@ for (const topic of folders(topicsDir)) {
       if (ids.has(task.id)) errors.push(`${path}: duplicate id "${task.id}" (also in ${ids.get(task.id)})`)
 
       ids.set(task.id, path)
+
+      if (task.type === 'choice') (daily[topic] ??= []).push(`${topic}/${subtopic}/${file}`)
     }
 
     if (tasks.length > 0) subtopics[subtopic] = { name: meta?.name, tasks }
@@ -100,6 +103,6 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-writeFileSync(entryPath, `${JSON.stringify({ ...entry, tree }, null, 2)}\n`)
+writeFileSync(entryPath, `${JSON.stringify({ ...entry, tree, daily }, null, 2)}\n`)
 
-console.log(`entry.json: ${Object.keys(tree).length} topics, ${count} tasks`)
+console.log(`JSON Entry: ${Object.keys(tree).length} topics, ${count} tasks, ${Object.values(daily).flat().length} daily tasks`)

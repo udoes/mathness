@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-06",
+  "exam": "cke-2026-05-r",
+  "number": "6",
+  "points": 4,
+  "type": "open",
+  "prompt": "Dany jest ciąg arytmetyczny $(a_n)$ o skończonej liczbie wyrazów. Liczba wyrazów tego ciągu jest większa od $6$. Pierwszy wyraz tego ciągu jest równy $1$, a ostatni wyraz tego ciągu jest równy $(-2025)$. Drugi, trzeci i szósty wyraz tego ciągu tworzą – w podanej kolejności – ciąg geometryczny.\n\nOblicz sumę wszystkich wyrazów ciągu $(a_n)$.",
+  "answer": "$-1\\,026\\,168$",
+  "solution": "$a_2=1+r$, $a_3=1+2r$, $a_6=1+5r$. Z warunku ciągu geometrycznego:\n\n$$(1+2r)^2=(1+r)(1+5r)\\Rightarrow r^2+2r=0\\Rightarrow r=0\\ \\text{lub}\\ r=-2$$\n\nDla $r=0$ ciąg jest stały, a ostatni wyraz nie może być równy $-2025$. Zatem $r=-2$.\n\n$a_n=1-2(n-1)=-2025\\Rightarrow n=1014$.\n\n$S_{1014}=\\frac{1+(-2025)}{2}\\cdot 1014=-1012\\cdot 1014=-1\\,026\\,168$."
+}

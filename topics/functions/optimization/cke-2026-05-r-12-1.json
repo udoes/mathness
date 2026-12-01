@@ -1,0 +1,9 @@
+{
+  "id": "cke-2026-05-r-12-1",
+  "exam": "cke-2026-05-r",
+  "number": "12.1",
+  "points": 3,
+  "type": "proof",
+  "prompt": "W projekcie ogrodu zaplanowano kwietnik w kształcie trójkąta równoramiennego o podstawie długości $x$ metrów nieprzekraczającej $10$ metrów. Na tym kwietniku ma znajdować się fontanna w kształcie koła o średnicy $4$ metrów, które ma być styczne do każdego z boków trójkątnego kwietnika.\n\nWykaż, że pole $P$ (wyrażone w metrach kwadratowych) trójkątnego kwietnika o podstawie długości $x$ metrów jest określone wzorem\n\n$$P(x)=\\frac{2x^3}{x^2-16}$$",
+  "solution": "Koło jest wpisane w trójkąt, więc $r=2$. Niech $h$ to wysokość opuszczona na podstawę, a $b$ – ramię: $b=\\sqrt{h^2+\\frac{x^2}{4}}$.\n\nPole liczymy na dwa sposoby: $\\frac{1}{2}xh=r\\cdot\\frac{x+2b}{2}=x+2b$, więc $2b=\\frac{1}{2}xh-x$.\n\nPodnosimy do kwadratu: $4h^2+x^2=\\frac{x^2h^2}{4}-x^2h+x^2$, czyli $4h=\\frac{x^2h}{4}-x^2$.\n\nStąd $h\\left(\\frac{x^2}{4}-4\\right)=x^2$, czyli $h=\\frac{4x^2}{x^2-16}$ (trójkąt istnieje dla $x>4$).\n\n$P=\\frac{1}{2}xh=\\frac{2x^3}{x^2-16}$."
+}

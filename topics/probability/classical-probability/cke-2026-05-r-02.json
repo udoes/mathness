@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-02",
+  "exam": "cke-2026-05-r",
+  "number": "2",
+  "points": 3,
+  "type": "open",
+  "prompt": "Ze zbioru ośmiu liczb $\\{1,2,3,4,5,6,7,8\\}$ losujemy bez zwracania osiem razy po jednej liczbie. Wylosowane liczby ustawiamy w ciąg zgodnie z kolejnością losowania.\n\nOblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że wylosowane liczby utworzą ciąg, w którym iloczyn każdych trzech kolejnych wyrazów będzie liczbą podzielną przez $3$. Wynik podaj w postaci nieskracalnego ułamka zwykłego.",
+  "answer": "$P(A)=\\frac{1}{28}$",
+  "solution": "Zdarzenia elementarne to permutacje zbioru, więc $|\\Omega|=8!$.\n\nIloczyn trzech liczb dzieli się przez $3$, gdy któraś z nich dzieli się przez $3$. W zbiorze są tylko dwie takie liczby: $3$ i $6$. Jedna z nich musi być wśród wyrazów $a_1,a_2,a_3$, a druga wśród $a_6,a_7,a_8$. Wtedy $a_4,a_5$ nie dzielą się przez $3$, a iloczyny $a_3a_4a_5$ i $a_4a_5a_6$ wymuszają, że $a_3$ i $a_6$ to liczby $3$ i $6$.\n\nTakich ciągów jest $|A|=2\\cdot 6!$, więc $P(A)=\\frac{2\\cdot 6!}{8!}=\\frac{2}{56}=\\frac{1}{28}$."
+}

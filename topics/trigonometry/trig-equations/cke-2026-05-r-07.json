@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-07",
+  "exam": "cke-2026-05-r",
+  "number": "7",
+  "points": 4,
+  "type": "open",
+  "prompt": "Rozwiąż równanie\n\n$$\\sin(6x)-2\\sin(2x)=0$$",
+  "answer": "$x=\\frac{k\\pi}{2}$ lub $x=\\frac{\\pi}{12}+\\frac{k\\pi}{2}$ lub $x=-\\frac{\\pi}{12}+\\frac{k\\pi}{2}$, gdzie $k\\in\\mathbb{Z}$",
+  "solution": "Niech $t=2x$. Ze wzoru $\\sin(3t)=3\\sin t-4\\sin^3t$:\n\n$$3\\sin t-4\\sin^3t-2\\sin t=\\sin t\\left(1-4\\sin^2t\\right)=0$$\n\nZatem $\\sin t=0$ lub $\\sin t=\\frac{1}{2}$ lub $\\sin t=-\\frac{1}{2}$.\n\n$\\sin 2x=0\\Rightarrow x=\\frac{k\\pi}{2}$.\n\n$\\sin 2x=\\pm\\frac{1}{2}\\Rightarrow 2x=\\pm\\frac{\\pi}{6}+k\\pi\\Rightarrow x=\\pm\\frac{\\pi}{12}+\\frac{k\\pi}{2}$, gdzie $k\\in\\mathbb{Z}$."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-12-2",
+  "exam": "cke-2026-05-r",
+  "number": "12.2",
+  "points": 4,
+  "type": "open",
+  "prompt": "Pole $P$ trójkątnego kwietnika o podstawie długości $x$ metrów jest określone wzorem\n\n$$P(x)=\\frac{2x^3}{x^2-16}$$\n\ndla każdego $x\\in(4,10]$.\n\nWyznacz długość $x$ podstawy trójkątnego kwietnika, dla której pole tego kwietnika jest najmniejsze. Oblicz to najmniejsze pole.",
+  "answer": "$x=4\\sqrt{3}$ m, $P=12\\sqrt{3}$ m²",
+  "solution": "$$P'(x)=\\frac{6x^2(x^2-16)-2x^3\\cdot 2x}{(x^2-16)^2}=\\frac{2x^2(x^2-48)}{(x^2-16)^2}$$\n\n$P'(x)=0$ dla $x=4\\sqrt{3}\\in(4,10]$. Dla $x\\in(4,4\\sqrt{3})$ pochodna jest ujemna, a dla $x\\in(4\\sqrt{3},10]$ dodatnia, więc w $x=4\\sqrt{3}$ funkcja osiąga minimum.\n\n$P(4\\sqrt{3})=\\frac{2\\cdot 192\\sqrt{3}}{48-16}=12\\sqrt{3}$."
+}

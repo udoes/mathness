@@ -1,0 +1,10 @@
+{
+  "id": "cke-2026-05-r-11",
+  "exam": "cke-2026-05-r",
+  "number": "11",
+  "points": 6,
+  "type": "open",
+  "prompt": "W czworokącie $ABCD$ są dane: $|AB|=9$, $|AD|=10$ oraz $|\\angle BAD|=60^\\circ$. W ten czworokąt wpisano okrąg oraz na tym czworokącie opisano okrąg.\n\nOblicz długości boków $BC$ i $CD$ oraz pole czworokąta $ABCD$.",
+  "answer": "$|BC|=5$, $|CD|=6$, $P=30\\sqrt{3}$",
+  "solution": "Na czworokącie opisano okrąg, więc $|\\angle BCD|=180^\\circ-60^\\circ=120^\\circ$.\n\n$|BD|^2=81+100-2\\cdot 9\\cdot 10\\cdot\\frac{1}{2}=91$.\n\nW czworokąt wpisano okrąg, więc $|AB|+|CD|=|BC|+|AD|$, czyli $|CD|=|BC|+1$. Niech $|BC|=x$:\n\n$$x^2+(x+1)^2+x(x+1)=91\\Rightarrow x^2+x-30=0\\Rightarrow x=5$$\n\n$|BC|=5$, $|CD|=6$.\n\n$P=\\frac{1}{2}\\cdot 9\\cdot 10\\cdot\\frac{\\sqrt{3}}{2}+\\frac{1}{2}\\cdot 5\\cdot 6\\cdot\\frac{\\sqrt{3}}{2}=30\\sqrt{3}$."
+}
