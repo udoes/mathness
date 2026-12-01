@@ -5,6 +5,56 @@
   ],
   "rawUserData": "https://raw.githubusercontent.com/udoes/mathness/main",
   "exams": {
+    "cke-2023-05-r": {
+      "name": {
+        "pl": "Matura 2023, maj – poziom rozszerzony",
+        "en": "Matura 2023, May – extended level"
+      },
+      "publisher": "CKE",
+      "date": "2023-05-12",
+      "level": "extended",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
+    },
+    "cke-2024-05-p": {
+      "name": {
+        "pl": "Matura 2024, maj – poziom podstawowy",
+        "en": "Matura 2024, May – basic level"
+      },
+      "publisher": "CKE",
+      "date": "2024-05-08",
+      "level": "basic",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
+    },
+    "cke-2024-05-r": {
+      "name": {
+        "pl": "Matura 2024, maj – poziom rozszerzony",
+        "en": "Matura 2024, May – extended level"
+      },
+      "publisher": "CKE",
+      "date": "2024-05-15",
+      "level": "extended",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
+    },
+    "cke-2025-05-p": {
+      "name": {
+        "pl": "Matura 2025, maj – poziom podstawowy",
+        "en": "Matura 2025, May – basic level"
+      },
+      "publisher": "CKE",
+      "date": "2025-05-06",
+      "level": "basic",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
+    },
+    "cke-2025-05-r": {
+      "name": {
+        "pl": "Matura 2025, maj – poziom rozszerzony",
+        "en": "Matura 2025, May – extended level"
+      },
+      "publisher": "CKE",
+      "date": "2025-05-12",
+      "level": "extended",
+      "source": "https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/"
+    },
     "cke-2026-05-p": {
       "name": {
         "pl": "Matura 2026, maj – poziom podstawowy",
@@ -39,6 +89,8 @@
             "en": "Algebra proofs"
           },
           "tasks": [
+            "cke-2023-05-r-04.json",
+            "cke-2025-05-r-02.json",
             "cke-2026-05-r-03.json",
             "mathness-algebra-21.json",
             "mathness-algebra-22.json",
@@ -78,6 +130,8 @@
             "en": "Special products"
           },
           "tasks": [
+            "cke-2024-05-p-05.json",
+            "cke-2025-05-p-04.json",
             "mathness-algebra-01.json",
             "mathness-algebra-02.json",
             "mathness-algebra-03.json",
@@ -92,6 +146,7 @@
             "en": "Rational expressions"
           },
           "tasks": [
+            "cke-2025-05-p-08.json",
             "mathness-algebra-16.json",
             "mathness-algebra-17.json",
             "mathness-algebra-18.json",
@@ -113,6 +168,10 @@
             "en": "Circles on the plane"
           },
           "tasks": [
+            "cke-2023-05-r-13.json",
+            "cke-2024-05-r-11.json",
+            "cke-2025-05-p-24.json",
+            "cke-2025-05-r-08.json",
             "cke-2026-05-p-25.json",
             "cke-2026-05-r-09.json",
             "mathness-analytic-14.json",
@@ -128,6 +187,8 @@
             "en": "Lines"
           },
           "tasks": [
+            "cke-2024-05-p-23.json",
+            "cke-2025-05-p-23.json",
             "cke-2026-05-p-26.json",
             "mathness-analytic-06.json",
             "mathness-analytic-07.json",
@@ -145,6 +206,8 @@
             "en": "Segment length and midpoint"
           },
           "tasks": [
+            "cke-2024-05-p-24.json",
+            "cke-2025-05-p-22.json",
             "mathness-analytic-01.json",
             "mathness-analytic-02.json",
             "mathness-analytic-03.json",
@@ -179,6 +242,7 @@
             "en": "Arrangements and selections"
           },
           "tasks": [
+            "cke-2024-05-p-27.json",
             "mathness-combinatorics-17.json",
             "mathness-combinatorics-18.json",
             "mathness-combinatorics-19.json",
@@ -212,6 +276,8 @@
             "en": "Numbers with given digits"
           },
           "tasks": [
+            "cke-2024-05-r-06.json",
+            "cke-2025-05-p-27.json",
             "mathness-combinatorics-09.json",
             "mathness-combinatorics-10.json",
             "mathness-combinatorics-11.json",
@@ -236,6 +302,9 @@
             "en": "Absolute value equations"
           },
           "tasks": [
+            "cke-2023-05-r-09.json",
+            "cke-2024-05-p-01.json",
+            "cke-2025-05-r-05.json",
             "cke-2026-05-r-05.json",
             "mathness-equations-20.json",
             "mathness-equations-21.json",
@@ -248,6 +317,8 @@
             "en": "Linear inequalities"
           },
           "tasks": [
+            "cke-2024-05-p-06.json",
+            "cke-2025-05-p-06.json",
             "mathness-equations-01.json",
             "mathness-equations-02.json",
             "mathness-equations-03.json",
@@ -260,6 +331,9 @@
             "en": "Parameter problems"
           },
           "tasks": [
+            "cke-2023-05-r-11.json",
+            "cke-2024-05-r-12.json",
+            "cke-2025-05-r-11.json",
             "cke-2026-05-r-10.json"
           ]
         },
@@ -269,6 +343,9 @@
             "en": "Polynomial equations"
           },
           "tasks": [
+            "cke-2024-05-p-08.json",
+            "cke-2024-05-p-09.json",
+            "cke-2025-05-p-07.json",
             "cke-2026-05-p-08.json",
             "mathness-equations-17.json",
             "mathness-equations-18.json",
@@ -294,6 +371,7 @@
             "en": "Quadratic inequalities"
           },
           "tasks": [
+            "cke-2025-05-p-10.json",
             "cke-2026-05-p-10.json",
             "mathness-equations-10.json",
             "mathness-equations-11.json",
@@ -306,6 +384,7 @@
             "en": "Rational equations"
           },
           "tasks": [
+            "cke-2024-05-p-07.json",
             "cke-2026-05-p-09.json",
             "mathness-equations-13.json",
             "mathness-equations-14.json",
@@ -327,6 +406,9 @@
             "en": "Exponential function"
           },
           "tasks": [
+            "cke-2023-05-r-01.json",
+            "cke-2024-05-r-01.json",
+            "cke-2025-05-r-01.json",
             "mathness-functions-15.json",
             "mathness-functions-16.json"
           ]
@@ -343,12 +425,24 @@
             "mathness-functions-19.json"
           ]
         },
+        "limits": {
+          "name": {
+            "pl": "Granica funkcji",
+            "en": "Function limits"
+          },
+          "tasks": [
+            "cke-2024-05-r-02.json"
+          ]
+        },
         "linear-function": {
           "name": {
             "pl": "Funkcja liniowa",
             "en": "Linear function"
           },
           "tasks": [
+            "cke-2024-05-p-12.json",
+            "cke-2024-05-p-13.json",
+            "cke-2025-05-p-13.json",
             "cke-2026-05-p-13-1.json",
             "cke-2026-05-p-13-2.json",
             "mathness-functions-01.json",
@@ -363,6 +457,13 @@
             "en": "Derivatives and optimization"
           },
           "tasks": [
+            "cke-2023-05-r-03.json",
+            "cke-2023-05-r-12-2.json",
+            "cke-2024-05-r-04.json",
+            "cke-2024-05-r-13-1.json",
+            "cke-2024-05-r-13-2.json",
+            "cke-2025-05-r-12-1.json",
+            "cke-2025-05-r-12-2.json",
             "cke-2026-05-r-12-1.json",
             "cke-2026-05-r-12-2.json"
           ]
@@ -373,6 +474,8 @@
             "en": "Quadratic models"
           },
           "tasks": [
+            "cke-2024-05-p-31.json",
+            "cke-2025-05-p-31.json",
             "cke-2026-05-p-33-1.json",
             "cke-2026-05-p-33-2.json",
             "mathness-functions-17.json",
@@ -385,6 +488,12 @@
             "en": "Quadratic function"
           },
           "tasks": [
+            "cke-2024-05-p-14-1.json",
+            "cke-2024-05-p-14-2.json",
+            "cke-2024-05-p-14-3.json",
+            "cke-2025-05-p-12-1.json",
+            "cke-2025-05-p-12-2.json",
+            "cke-2025-05-p-12-3.json",
             "cke-2026-05-p-14.json",
             "mathness-functions-05.json",
             "mathness-functions-06.json",
@@ -398,6 +507,7 @@
             "en": "Reading graphs"
           },
           "tasks": [
+            "cke-2025-05-p-11.json",
             "cke-2026-05-p-12-1.json",
             "cke-2026-05-p-12-2.json"
           ]
@@ -427,6 +537,8 @@
             "en": "Divisibility"
           },
           "tasks": [
+            "cke-2024-05-p-03.json",
+            "cke-2025-05-p-05.json",
             "cke-2026-05-p-05.json",
             "cke-2026-05-p-07.json",
             "mathness-numbers-14.json",
@@ -451,6 +563,10 @@
             "en": "Logarithms"
           },
           "tasks": [
+            "cke-2023-05-r-12-1.json",
+            "cke-2024-05-p-04.json",
+            "cke-2024-05-r-05.json",
+            "cke-2025-05-p-03.json",
             "cke-2026-05-p-04.json",
             "mathness-numbers-06.json",
             "mathness-numbers-07.json",
@@ -478,6 +594,9 @@
             "en": "Powers and roots"
           },
           "tasks": [
+            "cke-2024-05-p-02.json",
+            "cke-2025-05-p-01.json",
+            "cke-2025-05-p-02.json",
             "cke-2026-05-p-01.json",
             "cke-2026-05-p-03.json",
             "mathness-numbers-01.json",
@@ -501,6 +620,8 @@
             "en": "Angles in a circle"
           },
           "tasks": [
+            "cke-2024-05-p-22.json",
+            "cke-2025-05-p-19.json",
             "cke-2026-05-p-19.json",
             "mathness-planimetry-01.json",
             "mathness-planimetry-02.json",
@@ -516,6 +637,8 @@
             "en": "Geometry proofs"
           },
           "tasks": [
+            "cke-2023-05-r-05.json",
+            "cke-2025-05-r-07.json",
             "cke-2026-05-p-21.json",
             "cke-2026-05-r-04.json",
             "mathness-planimetry-18.json",
@@ -528,6 +651,7 @@
             "en": "Inscribed and circumscribed circles"
           },
           "tasks": [
+            "cke-2023-05-r-08.json",
             "cke-2026-05-p-22.json",
             "cke-2026-05-r-11.json",
             "mathness-planimetry-15.json",
@@ -541,6 +665,7 @@
             "en": "Quadrilaterals and their areas"
           },
           "tasks": [
+            "cke-2024-05-p-21.json",
             "mathness-planimetry-20.json",
             "mathness-planimetry-21.json",
             "mathness-planimetry-22.json",
@@ -553,6 +678,9 @@
             "en": "Similar figures and medians"
           },
           "tasks": [
+            "cke-2024-05-p-20.json",
+            "cke-2024-05-r-09.json",
+            "cke-2025-05-p-20.json",
             "mathness-planimetry-11.json",
             "mathness-planimetry-12.json",
             "mathness-planimetry-13.json",
@@ -580,12 +708,24 @@
         "en": "Probability and statistics"
       },
       "subtopics": {
+        "bernoulli": {
+          "name": {
+            "pl": "Schemat Bernoulliego",
+            "en": "Bernoulli trials"
+          },
+          "tasks": [
+            "cke-2023-05-r-02.json",
+            "cke-2024-05-r-03.json"
+          ]
+        },
         "classical-probability": {
           "name": {
             "pl": "Prawdopodobieństwo klasyczne",
             "en": "Classical probability"
           },
           "tasks": [
+            "cke-2024-05-p-30.json",
+            "cke-2025-05-p-28.json",
             "cke-2026-05-p-30.json",
             "cke-2026-05-r-02.json",
             "mathness-probability-01.json",
@@ -597,6 +737,15 @@
             "mathness-probability-07.json",
             "mathness-probability-08.json",
             "mathness-probability-09.json"
+          ]
+        },
+        "conditional": {
+          "name": {
+            "pl": "Prawdopodobieństwo warunkowe",
+            "en": "Conditional probability"
+          },
+          "tasks": [
+            "cke-2025-05-r-04.json"
           ]
         },
         "multi-stage": {
@@ -618,6 +767,10 @@
             "en": "Statistics"
           },
           "tasks": [
+            "cke-2024-05-p-28.json",
+            "cke-2024-05-p-29.json",
+            "cke-2025-05-p-29.json",
+            "cke-2025-05-p-30.json",
             "cke-2026-05-p-31.json",
             "cke-2026-05-p-32.json",
             "mathness-probability-15.json",
@@ -655,6 +808,8 @@
             "en": "Arithmetic sequence"
           },
           "tasks": [
+            "cke-2024-05-p-17.json",
+            "cke-2025-05-p-15.json",
             "cke-2026-05-p-16.json",
             "cke-2026-05-r-06.json",
             "mathness-sequences-06.json",
@@ -673,6 +828,9 @@
             "en": "General term"
           },
           "tasks": [
+            "cke-2024-05-p-15.json",
+            "cke-2025-05-p-14-1.json",
+            "cke-2025-05-p-14-2.json",
             "mathness-sequences-01.json",
             "mathness-sequences-02.json",
             "mathness-sequences-03.json",
@@ -687,6 +845,11 @@
             "en": "Geometric sequence"
           },
           "tasks": [
+            "cke-2023-05-r-10.json",
+            "cke-2024-05-p-16.json",
+            "cke-2024-05-r-07.json",
+            "cke-2025-05-p-16.json",
+            "cke-2025-05-r-06.json",
             "cke-2026-05-p-15.json",
             "cke-2026-05-p-17.json",
             "mathness-sequences-14.json",
@@ -720,6 +883,7 @@
             "en": "Angles in solids"
           },
           "tasks": [
+            "cke-2025-05-r-10.json",
             "cke-2026-05-r-08.json",
             "mathness-stereometry-22.json",
             "mathness-stereometry-23.json",
@@ -732,6 +896,9 @@
             "en": "Prisms"
           },
           "tasks": [
+            "cke-2023-05-r-07.json",
+            "cke-2024-05-p-25-1.json",
+            "cke-2025-05-p-26.json",
             "mathness-stereometry-01.json",
             "mathness-stereometry-02.json",
             "mathness-stereometry-03.json",
@@ -748,6 +915,7 @@
             "en": "Pyramids"
           },
           "tasks": [
+            "cke-2024-05-p-26.json",
             "cke-2026-05-p-27.json",
             "mathness-stereometry-09.json",
             "mathness-stereometry-10.json",
@@ -763,6 +931,7 @@
             "en": "Solids of revolution"
           },
           "tasks": [
+            "cke-2025-05-p-25.json",
             "cke-2026-05-p-28.json",
             "mathness-stereometry-15.json",
             "mathness-stereometry-16.json",
@@ -787,6 +956,7 @@
             "en": "Geometric interpretation"
           },
           "tasks": [
+            "cke-2024-05-p-11.json",
             "mathness-systems-10.json",
             "mathness-systems-11.json",
             "mathness-systems-12.json",
@@ -817,6 +987,8 @@
             "en": "Word problems"
           },
           "tasks": [
+            "cke-2024-05-p-10.json",
+            "cke-2025-05-p-09.json",
             "cke-2026-05-p-11.json",
             "mathness-systems-15.json",
             "mathness-systems-16.json",
@@ -844,6 +1016,7 @@
             "en": "Angles from 0° to 180°"
           },
           "tasks": [
+            "cke-2024-05-p-18.json",
             "mathness-trigonometry-16.json",
             "mathness-trigonometry-17.json",
             "mathness-trigonometry-18.json",
@@ -857,6 +1030,9 @@
             "en": "Triangle area and the law of cosines"
           },
           "tasks": [
+            "cke-2024-05-r-08.json",
+            "cke-2025-05-p-21.json",
+            "cke-2025-05-r-03.json",
             "mathness-trigonometry-21.json",
             "mathness-trigonometry-22.json",
             "mathness-trigonometry-23.json",
@@ -869,6 +1045,8 @@
             "en": "Trigonometric identities"
           },
           "tasks": [
+            "cke-2024-05-p-19.json",
+            "cke-2025-05-p-17.json",
             "cke-2026-05-p-23.json",
             "mathness-trigonometry-09.json",
             "mathness-trigonometry-10.json",
@@ -885,6 +1063,8 @@
             "en": "Right triangle"
           },
           "tasks": [
+            "cke-2025-05-p-18-1.json",
+            "cke-2025-05-p-18-2.json",
             "cke-2026-05-p-18.json",
             "mathness-trigonometry-01.json",
             "mathness-trigonometry-02.json",
@@ -902,6 +1082,9 @@
             "en": "Trigonometric equations"
           },
           "tasks": [
+            "cke-2023-05-r-06.json",
+            "cke-2024-05-r-10.json",
+            "cke-2025-05-r-09.json",
             "cke-2026-05-r-07.json"
           ]
         }
@@ -917,21 +1100,28 @@
       "algebra/factoring/mathness-algebra-07.json",
       "algebra/factoring/mathness-algebra-08.json",
       "algebra/factoring/mathness-algebra-09.json",
+      "algebra/multiplication-formulas/cke-2024-05-p-05.json",
+      "algebra/multiplication-formulas/cke-2025-05-p-04.json",
       "algebra/multiplication-formulas/mathness-algebra-01.json",
       "algebra/multiplication-formulas/mathness-algebra-02.json",
       "algebra/multiplication-formulas/mathness-algebra-04.json",
+      "algebra/rational-expressions/cke-2025-05-p-08.json",
       "algebra/rational-expressions/mathness-algebra-16.json",
       "algebra/rational-expressions/mathness-algebra-17.json",
       "algebra/rational-expressions/mathness-algebra-18.json",
       "algebra/rational-expressions/mathness-algebra-20.json"
     ],
     "analytic": [
+      "analytic/circles/cke-2025-05-p-24.json",
       "analytic/circles/mathness-analytic-14.json",
       "analytic/circles/mathness-analytic-15.json",
+      "analytic/lines/cke-2024-05-p-23.json",
+      "analytic/lines/cke-2025-05-p-23.json",
       "analytic/lines/cke-2026-05-p-26.json",
       "analytic/lines/mathness-analytic-06.json",
       "analytic/lines/mathness-analytic-07.json",
       "analytic/lines/mathness-analytic-10.json",
+      "analytic/segments/cke-2025-05-p-22.json",
       "analytic/segments/mathness-analytic-01.json",
       "analytic/segments/mathness-analytic-04.json",
       "analytic/segments/mathness-analytic-05.json",
@@ -939,6 +1129,7 @@
       "analytic/triangles-in-plane/cke-2026-05-p-24-2.json"
     ],
     "combinatorics": [
+      "combinatorics/arrangements/cke-2024-05-p-27.json",
       "combinatorics/arrangements/mathness-combinatorics-18.json",
       "combinatorics/arrangements/mathness-combinatorics-20.json",
       "combinatorics/arrangements/mathness-combinatorics-22.json",
@@ -947,21 +1138,27 @@
       "combinatorics/counting/mathness-combinatorics-04.json",
       "combinatorics/counting/mathness-combinatorics-06.json",
       "combinatorics/counting/mathness-combinatorics-08.json",
+      "combinatorics/digits/cke-2025-05-p-27.json",
       "combinatorics/digits/mathness-combinatorics-09.json",
       "combinatorics/digits/mathness-combinatorics-11.json",
       "combinatorics/digits/mathness-combinatorics-13.json",
       "combinatorics/digits/mathness-combinatorics-15.json"
     ],
     "equations": [
+      "equations/absolute-value-equations/cke-2024-05-p-01.json",
       "equations/absolute-value-equations/mathness-equations-21.json",
       "equations/absolute-value-equations/mathness-equations-22.json",
+      "equations/linear-inequalities/cke-2024-05-p-06.json",
+      "equations/linear-inequalities/cke-2025-05-p-06.json",
       "equations/linear-inequalities/mathness-equations-01.json",
       "equations/linear-inequalities/mathness-equations-03.json",
+      "equations/polynomial-equations/cke-2025-05-p-07.json",
       "equations/polynomial-equations/cke-2026-05-p-08.json",
       "equations/polynomial-equations/mathness-equations-18.json",
       "equations/polynomial-equations/mathness-equations-19.json",
       "equations/quadratic-equations/mathness-equations-05.json",
       "equations/quadratic-equations/mathness-equations-07.json",
+      "equations/rational-equations/cke-2024-05-p-07.json",
       "equations/rational-equations/cke-2026-05-p-09.json",
       "equations/rational-equations/mathness-equations-13.json",
       "equations/rational-equations/mathness-equations-14.json"
@@ -969,17 +1166,25 @@
     "functions": [
       "functions/exponential-function/mathness-functions-15.json",
       "functions/function-values/mathness-functions-09.json",
+      "functions/linear-function/cke-2024-05-p-12.json",
+      "functions/linear-function/cke-2024-05-p-13.json",
+      "functions/linear-function/cke-2025-05-p-13.json",
       "functions/linear-function/cke-2026-05-p-13-2.json",
       "functions/linear-function/mathness-functions-01.json",
       "functions/linear-function/mathness-functions-04.json",
       "functions/quadratic-applications/cke-2026-05-p-33-1.json",
       "functions/quadratic-applications/cke-2026-05-p-33-2.json",
+      "functions/quadratic-function/cke-2024-05-p-14-2.json",
+      "functions/quadratic-function/cke-2024-05-p-14-3.json",
+      "functions/quadratic-function/cke-2025-05-p-12-2.json",
       "functions/quadratic-function/mathness-functions-05.json",
       "functions/transformations/mathness-functions-12.json",
       "functions/transformations/mathness-functions-13.json"
     ],
     "numbers": [
       "numbers/intervals/mathness-numbers-17.json",
+      "numbers/logarithms/cke-2024-05-p-04.json",
+      "numbers/logarithms/cke-2025-05-p-03.json",
       "numbers/logarithms/cke-2026-05-p-04.json",
       "numbers/logarithms/mathness-numbers-06.json",
       "numbers/logarithms/mathness-numbers-07.json",
@@ -988,6 +1193,9 @@
       "numbers/percentages/cke-2026-05-p-02.json",
       "numbers/percentages/mathness-numbers-10.json",
       "numbers/percentages/mathness-numbers-12.json",
+      "numbers/powers-and-roots/cke-2024-05-p-02.json",
+      "numbers/powers-and-roots/cke-2025-05-p-01.json",
+      "numbers/powers-and-roots/cke-2025-05-p-02.json",
       "numbers/powers-and-roots/cke-2026-05-p-01.json",
       "numbers/powers-and-roots/cke-2026-05-p-03.json",
       "numbers/powers-and-roots/mathness-numbers-01.json",
@@ -996,6 +1204,8 @@
       "numbers/powers-and-roots/mathness-numbers-05.json"
     ],
     "planimetry": [
+      "planimetry/angles-in-circle/cke-2024-05-p-22.json",
+      "planimetry/angles-in-circle/cke-2025-05-p-19.json",
       "planimetry/angles-in-circle/cke-2026-05-p-19.json",
       "planimetry/angles-in-circle/mathness-planimetry-02.json",
       "planimetry/angles-in-circle/mathness-planimetry-03.json",
@@ -1003,14 +1213,18 @@
       "planimetry/angles-in-circle/mathness-planimetry-06.json",
       "planimetry/inscribed-circumscribed/mathness-planimetry-15.json",
       "planimetry/inscribed-circumscribed/mathness-planimetry-17.json",
+      "planimetry/quadrilaterals/cke-2024-05-p-21.json",
       "planimetry/quadrilaterals/mathness-planimetry-21.json",
       "planimetry/quadrilaterals/mathness-planimetry-23.json",
+      "planimetry/similarity/cke-2024-05-p-20.json",
+      "planimetry/similarity/cke-2025-05-p-20.json",
       "planimetry/similarity/mathness-planimetry-11.json",
       "planimetry/thales-theorem/cke-2026-05-p-20.json",
       "planimetry/thales-theorem/mathness-planimetry-08.json",
       "planimetry/thales-theorem/mathness-planimetry-10.json"
     ],
     "probability": [
+      "probability/classical-probability/cke-2025-05-p-28.json",
       "probability/classical-probability/mathness-probability-01.json",
       "probability/classical-probability/mathness-probability-03.json",
       "probability/classical-probability/mathness-probability-05.json",
@@ -1018,6 +1232,9 @@
       "probability/classical-probability/mathness-probability-09.json",
       "probability/multi-stage/mathness-probability-10.json",
       "probability/multi-stage/mathness-probability-13.json",
+      "probability/statistics/cke-2024-05-p-28.json",
+      "probability/statistics/cke-2024-05-p-29.json",
+      "probability/statistics/cke-2025-05-p-29.json",
       "probability/statistics/cke-2026-05-p-32.json",
       "probability/statistics/mathness-probability-15.json",
       "probability/statistics/mathness-probability-17.json",
@@ -1028,14 +1245,19 @@
       "sequences/arithmetic-sequence/cke-2026-05-p-16.json",
       "sequences/arithmetic-sequence/mathness-sequences-06.json",
       "sequences/arithmetic-sequence/mathness-sequences-08.json",
+      "sequences/general-term/cke-2025-05-p-14-1.json",
       "sequences/general-term/mathness-sequences-01.json",
       "sequences/general-term/mathness-sequences-05.json",
+      "sequences/geometric-sequence/cke-2024-05-p-16.json",
+      "sequences/geometric-sequence/cke-2025-05-p-16.json",
       "sequences/geometric-sequence/mathness-sequences-14.json",
       "sequences/geometric-sequence/mathness-sequences-16.json"
     ],
     "stereometry": [
       "stereometry/angles-in-solids/mathness-stereometry-22.json",
       "stereometry/angles-in-solids/mathness-stereometry-23.json",
+      "stereometry/prisms/cke-2024-05-p-25-1.json",
+      "stereometry/prisms/cke-2025-05-p-26.json",
       "stereometry/prisms/mathness-stereometry-01.json",
       "stereometry/prisms/mathness-stereometry-03.json",
       "stereometry/prisms/mathness-stereometry-05.json",
@@ -1050,12 +1272,14 @@
       "stereometry/solids-of-revolution/mathness-stereometry-21.json"
     ],
     "systems": [
+      "systems/interpretation/cke-2024-05-p-11.json",
       "systems/interpretation/mathness-systems-10.json",
       "systems/interpretation/mathness-systems-11.json",
       "systems/interpretation/mathness-systems-12.json",
       "systems/solving/mathness-systems-01.json",
       "systems/solving/mathness-systems-04.json",
       "systems/solving/mathness-systems-07.json",
+      "systems/word-problems/cke-2024-05-p-10.json",
       "systems/word-problems/mathness-systems-19.json",
       "systems/word-problems/mathness-systems-24.json"
     ],
@@ -1066,11 +1290,15 @@
       "trigonometry/angles-to-180/mathness-trigonometry-20.json",
       "trigonometry/any-triangle/mathness-trigonometry-21.json",
       "trigonometry/any-triangle/mathness-trigonometry-23.json",
+      "trigonometry/identities/cke-2024-05-p-19.json",
+      "trigonometry/identities/cke-2025-05-p-17.json",
       "trigonometry/identities/cke-2026-05-p-23.json",
       "trigonometry/identities/mathness-trigonometry-09.json",
       "trigonometry/identities/mathness-trigonometry-10.json",
       "trigonometry/identities/mathness-trigonometry-11.json",
       "trigonometry/identities/mathness-trigonometry-12.json",
+      "trigonometry/right-triangle/cke-2025-05-p-18-1.json",
+      "trigonometry/right-triangle/cke-2025-05-p-18-2.json",
       "trigonometry/right-triangle/cke-2026-05-p-18.json",
       "trigonometry/right-triangle/mathness-trigonometry-01.json",
       "trigonometry/right-triangle/mathness-trigonometry-03.json",

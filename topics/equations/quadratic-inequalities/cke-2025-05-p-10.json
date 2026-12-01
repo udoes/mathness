@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-p-10",
+  "exam": "cke-2025-05-p",
+  "number": "10",
+  "points": 2,
+  "type": "open",
+  "prompt": "Rozwiąż nierówność\n\n$$3(2x^2+1)<11x$$",
+  "answer": "$x\\in\\left(\\frac{1}{3},\\frac{3}{2}\\right)$",
+  "solution": "$6x^2-11x+3<0$. $\\Delta=121-72=49$, $x_1=\\frac{11-7}{12}=\\frac{1}{3}$, $x_2=\\frac{11+7}{12}=\\frac{3}{2}$.\n\nRamiona paraboli skierowane w górę, więc $x\\in\\left(\\frac{1}{3},\\frac{3}{2}\\right)$."
+}

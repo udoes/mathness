@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-11",
+  "exam": "cke-2025-05-r",
+  "number": "11",
+  "points": 6,
+  "type": "open",
+  "prompt": "Funkcja $f$ jest określona wzorem\n\n$$f(x)=(2-m)x^2-2(2m+1)x+m+8$$\n\ndla każdej liczby rzeczywistej $x$, gdzie $m$ jest liczbą rzeczywistą różną od $2$.\n\nWyznacz wszystkie wartości parametru $m$, dla których funkcja $f$ ma dokładnie dwa miejsca zerowe $x_1$ oraz $x_2$ tego samego znaku, które spełniają warunek\n\n$$(x_1-x_2)^2\\le 180$$",
+  "answer": "$m\\in(-8,-3)\\cup\\left(1,\\frac{3}{2}\\right]$",
+  "solution": "$\\Delta=4(2m+1)^2-4(2-m)(m+8)=20(m^2+2m-3)>0\\Rightarrow m\\in(-\\infty,-3)\\cup(1,+\\infty)$.\n\nTe same znaki: $x_1x_2=\\frac{m+8}{2-m}>0\\Rightarrow m\\in(-8,2)$.\n\n$(x_1-x_2)^2=\\frac{\\Delta}{(2-m)^2}=\\frac{20(m^2+2m-3)}{(2-m)^2}\\le 180\\Leftrightarrow 8m^2-38m+39\\ge 0\\Leftrightarrow m\\in\\left(-\\infty,\\frac{3}{2}\\right]\\cup\\left[\\frac{13}{4},+\\infty\\right)$.\n\nCzęść wspólna: $m\\in(-8,-3)\\cup\\left(1,\\frac{3}{2}\\right]$."
+}

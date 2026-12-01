@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-13",
+  "exam": "cke-2025-05-p",
+  "number": "13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x)=(3-m)x-4$.\n\nFunkcja $f$ nie ma miejsca zerowego dla $m$ równego",
+  "options": [
+    "$(-3)$",
+    "$0$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 2,
+  "solution": "Dla $m=3$ funkcja jest stała: $f(x)=-4$, więc nie ma miejsca zerowego. Dla innych $m$ ma miejsce zerowe $\\frac{4}{3-m}$."
+}

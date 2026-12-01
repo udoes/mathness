@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-02",
+  "exam": "cke-2024-05-p",
+  "number": "2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\left(\\frac{1}{16}\\right)^8\\cdot 8^{16}$ jest równa",
+  "options": [
+    "$2^{24}$",
+    "$2^{16}$",
+    "$2^{12}$",
+    "$2^8$"
+  ],
+  "answer": 1,
+  "solution": "$\\left(2^{-4}\\right)^8\\cdot\\left(2^3\\right)^{16}=2^{-32}\\cdot 2^{48}=2^{16}$."
+}

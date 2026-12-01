@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-27",
+  "exam": "cke-2025-05-p",
+  "number": "27",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wszystkich liczb naturalnych trzycyfrowych nieparzystych, w których zapisie dziesiętnym występuje dokładnie jeden raz cyfra $0$, jest",
+  "options": [
+    "$45$",
+    "$50$",
+    "$54$",
+    "$81$"
+  ],
+  "answer": 0,
+  "solution": "Zero może stać tylko na miejscu dziesiątek. Cyfra setek: $9$ możliwości, cyfra jedności (nieparzysta): $5$. Razem $9\\cdot 5=45$."
+}

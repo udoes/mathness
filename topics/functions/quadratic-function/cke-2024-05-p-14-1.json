@@ -1,0 +1,17 @@
+{
+  "id": "cke-2024-05-p-14-1",
+  "exam": "cke-2024-05-p",
+  "number": "14.1",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Parabola, która jest wykresem funkcji kwadratowej $f$, ma wierzchołek w punkcie $(1,9)$ i przecina oś $Ox$ w punktach $(-2,0)$ oraz $(4,0)$.",
+  "blanks": [
+    {
+      "text": "Zbiorem wszystkich rozwiązań nierówności $f(x)\\ge 0$ jest przedział",
+      "answers": [
+        "[-2,4]"
+      ]
+    }
+  ],
+  "solution": "Ramiona paraboli są skierowane w dół (wierzchołek jest nad osią $Ox$), więc $f(x)\\ge 0$ między miejscami zerowymi: $x\\in[-2,4]$."
+}

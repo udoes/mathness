@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-10",
+  "exam": "cke-2024-05-r",
+  "number": "10",
+  "points": 5,
+  "type": "open",
+  "prompt": "Rozwiąż równanie\n\n$$\\sin(4x)-\\sin(2x)=4\\cos^2x-3$$\n\nw zbiorze $[0,2\\pi]$.",
+  "answer": "$x\\in\\left\\{\\frac{\\pi}{6},\\frac{\\pi}{4},\\frac{5\\pi}{6},\\frac{7\\pi}{6},\\frac{5\\pi}{4},\\frac{11\\pi}{6}\\right\\}$",
+  "solution": "$\\sin 4x-\\sin 2x=\\sin 2x(2\\cos 2x-1)$ oraz $4\\cos^2x-3=2(1+\\cos 2x)-3=2\\cos 2x-1$.\n\n$$(2\\cos 2x-1)(\\sin 2x-1)=0$$\n\n$\\cos 2x=\\frac{1}{2}\\Rightarrow x=\\pm\\frac{\\pi}{6}+k\\pi$: w $[0,2\\pi]$ to $\\frac{\\pi}{6},\\frac{5\\pi}{6},\\frac{7\\pi}{6},\\frac{11\\pi}{6}$.\n\n$\\sin 2x=1\\Rightarrow x=\\frac{\\pi}{4}+k\\pi$: $\\frac{\\pi}{4},\\frac{5\\pi}{4}$."
+}

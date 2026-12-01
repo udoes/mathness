@@ -1,0 +1,9 @@
+{
+  "id": "cke-2024-05-p-03",
+  "exam": "cke-2024-05-p",
+  "number": "3",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej liczby naturalnej $n\\ge 1$ liczba $n^2+(n+1)^2+(n+2)^2$ przy dzieleniu przez $3$ daje resztę $2$.",
+  "solution": "$$n^2+(n+1)^2+(n+2)^2=3n^2+6n+5=3(n^2+2n+1)+2$$\n\nLiczba $3(n^2+2n+1)$ dzieli się przez $3$, więc reszta z dzielenia przez $3$ jest równa $2$."
+}

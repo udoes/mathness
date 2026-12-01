@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-01",
+  "exam": "cke-2023-05-r",
+  "number": "1",
+  "points": 2,
+  "type": "open",
+  "prompt": "W chwili początkowej ($t=0$) masa substancji jest równa $4$ gramom. Wskutek rozpadu cząsteczek tej substancji jej masa się zmniejsza. Po każdej kolejnej dobie ubywa $19\\%$ masy, jaka była na koniec doby poprzedniej. Dla każdej liczby całkowitej $t\\ge 0$ funkcja $m(t)$ określa masę substancji w gramach po $t$ pełnych dobach.\n\nWyznacz wzór funkcji $m(t)$. Oblicz, po ilu pełnych dobach masa tej substancji będzie po raz pierwszy mniejsza od $1{,}5$ grama.",
+  "answer": "$m(t)=4\\cdot(0{,}81)^t$, po $5$ dobach",
+  "solution": "Każdego dnia zostaje $81\\%$ masy, więc $m(t)=4\\cdot(0{,}81)^t$.\n\n$m(4)=4\\cdot 0{,}43046721\\approx 1{,}72\\ge 1{,}5$, a $m(5)=4\\cdot 0{,}3486784401\\approx 1{,}39<1{,}5$.\n\nFunkcja jest malejąca, więc masa po raz pierwszy spadnie poniżej $1{,}5$ grama po $5$ dobach."
+}

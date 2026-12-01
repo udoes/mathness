@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-19",
+  "exam": "cke-2025-05-p",
+  "number": "19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Punkty $A$, $B$ oraz $C$ leżą na okręgu o środku w punkcie $O$. Miara kąta $BCA$ jest równa $50^\\circ$, a punkt $O$ leży wewnątrz trójkąta $ABC$.\n\nMiara kąta ostrego $ABO$ jest równa",
+  "options": [
+    "$20^\\circ$",
+    "$35^\\circ$",
+    "$40^\\circ$",
+    "$50^\\circ$"
+  ],
+  "answer": 2,
+  "solution": "Kąt środkowy $AOB$ jest dwa razy większy od wpisanego: $100^\\circ$. Trójkąt $AOB$ jest równoramienny, więc $|\\angle ABO|=\\frac{180^\\circ-100^\\circ}{2}=40^\\circ$."
+}

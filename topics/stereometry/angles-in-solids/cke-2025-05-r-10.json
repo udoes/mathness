@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-10",
+  "exam": "cke-2025-05-r",
+  "number": "10",
+  "points": 5,
+  "type": "open",
+  "prompt": "Podstawą ostrosłupa $ABCDS$ jest kwadrat $ABCD$. Krawędź boczna $SA$ jest wysokością ostrosłupa, natomiast krawędź podstawy ma długość $3\\sqrt{34}$. Cosinus kąta $\\beta$ między ścianami bocznymi $CDS$ i $BCS$ tego ostrosłupa jest równy $\\left(-\\frac{9}{25}\\right)$.\n\nOblicz pole powierzchni bocznej tego ostrosłupa.",
+  "answer": "$918$",
+  "solution": "Niech $a=3\\sqrt{34}$, $h=|SA|$. Przyjmijmy $A=(0,0,0)$, $B=(a,0,0)$, $C=(a,a,0)$, $D=(0,a,0)$, $S=(0,0,h)$.\n\nWektory normalne ścian: $SBC$: $(h,0,a)$, $SCD$: $(0,h,a)$. Kąt dwuścienny jest rozwarty, więc $\\cos\\beta=-\\frac{a^2}{a^2+h^2}=-\\frac{9}{25}$.\n\nStąd $16a^2=9h^2$, $h=\\frac{4a}{3}$, a $|SB|=|SD|=\\sqrt{a^2+h^2}=\\frac{5a}{3}$.\n\nŚciany $SAB$ i $SAD$ to trójkąty prostokątne o polach $\\frac{1}{2}ah$, a ściany $SBC$ i $SCD$ – trójkąty prostokątne o polach $\\frac{1}{2}a\\cdot\\frac{5a}{3}$.\n\n$P_b=ah+\\frac{5a^2}{3}=\\frac{4a^2}{3}+\\frac{5a^2}{3}=3a^2=3\\cdot 306=918$."
+}

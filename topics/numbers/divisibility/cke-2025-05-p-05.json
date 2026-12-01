@@ -1,0 +1,9 @@
+{
+  "id": "cke-2025-05-p-05",
+  "exam": "cke-2025-05-p",
+  "number": "5",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej nieparzystej liczby naturalnej $n$ liczba $3n^2+2n+7$ jest podzielna przez $4$.",
+  "solution": "Niech $n=2k+1$, gdzie $k$ jest liczbą całkowitą nieujemną.\n\n$$3(2k+1)^2+2(2k+1)+7=12k^2+12k+3+4k+2+7=12k^2+16k+12=4(3k^2+4k+3)$$\n\nLiczba $3k^2+4k+3$ jest całkowita, więc $3n^2+2n+7$ dzieli się przez $4$."
+}

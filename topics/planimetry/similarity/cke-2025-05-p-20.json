@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-20",
+  "exam": "cke-2025-05-p",
+  "number": "20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W trójkącie równoramiennym $ABC$ dane są: $|AC|=|BC|=4$ i $|AB|=3$. Na boku $BC$, między punktami $B$ i $C$, wybrano taki punkt $D$, że trójkąty $ABC$ i $BDA$ są podobne.\n\nOdcinek $BD$ ma długość",
+  "options": [
+    "$2$",
+    "$2{,}25$",
+    "$2{,}5$",
+    "$3$"
+  ],
+  "answer": 1,
+  "solution": "Z podobieństwa ($A\\to B$, $B\\to D$, $C\\to A$): $\\frac{|BD|}{|AB|}=\\frac{|AB|}{|CA|}$, więc $|BD|=\\frac{9}{4}=2{,}25$."
+}

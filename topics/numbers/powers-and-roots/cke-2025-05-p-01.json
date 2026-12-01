@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-01",
+  "exam": "cke-2025-05-p",
+  "number": "1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\left(\\sqrt{32}-\\sqrt{2}\\right)^2$ jest równa",
+  "options": [
+    "$16$",
+    "$18$",
+    "$30$",
+    "$34$"
+  ],
+  "answer": 1,
+  "solution": "$\\sqrt{32}=4\\sqrt{2}$, więc $\\left(4\\sqrt{2}-\\sqrt{2}\\right)^2=\\left(3\\sqrt{2}\\right)^2=18$."
+}

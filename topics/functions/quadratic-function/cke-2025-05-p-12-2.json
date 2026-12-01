@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-12-2",
+  "exam": "cke-2025-05-p",
+  "number": "12.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wierzchołek paraboli, która jest wykresem funkcji kwadratowej $f$, ma współrzędne $(3,6)$.\n\nOsią symetrii wykresu funkcji $f$ jest prosta o równaniu",
+  "options": [
+    "$x=3$",
+    "$x=-3$",
+    "$y=6$",
+    "$y=-6$"
+  ],
+  "answer": 0,
+  "solution": "Oś symetrii paraboli przechodzi przez wierzchołek i jest pionowa: $x=3$."
+}

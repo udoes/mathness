@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-06",
+  "exam": "cke-2023-05-r",
+  "number": "6",
+  "points": 3,
+  "type": "open",
+  "prompt": "Rozwiąż równanie\n\n$$4\\sin(4x)\\cos(6x)=2\\sin(10x)+1$$",
+  "answer": "$x=\\frac{7\\pi}{12}+k\\pi$ lub $x=\\frac{11\\pi}{12}+k\\pi$, gdzie $k\\in\\mathbb{Z}$",
+  "solution": "Ze wzoru $2\\sin\\alpha\\cos\\beta=\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)$:\n\n$$4\\sin 4x\\cos 6x=2\\sin 10x-2\\sin 2x$$\n\nRównanie przyjmuje postać $-2\\sin 2x=1$, czyli $\\sin 2x=-\\frac{1}{2}$.\n\n$2x=\\frac{7\\pi}{6}+2k\\pi$ lub $2x=\\frac{11\\pi}{6}+2k\\pi$, więc $x=\\frac{7\\pi}{12}+k\\pi$ lub $x=\\frac{11\\pi}{12}+k\\pi$."
+}

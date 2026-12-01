@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-09",
+  "exam": "cke-2024-05-r",
+  "number": "9",
+  "points": 4,
+  "type": "open",
+  "prompt": "Dany jest kwadrat $ABCD$ o boku długości $a$. Punkt $E$ jest środkiem boku $CD$. Przekątna $BD$ przecina odcinek $AE$ w punkcie $F$, a przekątną $AC$ w punkcie $G$. Przekątna $BD$ dzieli trójkąt $ACE$ na dwie figury: trójkąt $AGF$ oraz czworokąt $CEFG$.\n\nOblicz pola figur $AGF$ oraz $CEFG$.",
+  "answer": "$P_{AGF}=\\frac{a^2}{12}$, $P_{CEFG}=\\frac{a^2}{6}$",
+  "solution": "Przyjmijmy $A=(0,0)$, $B=(a,0)$, $C=(a,a)$, $D=(0,a)$, $E=\\left(\\frac{a}{2},a\\right)$.\n\n$G=\\left(\\frac{a}{2},\\frac{a}{2}\\right)$. Prosta $AE$: $y=2x$, prosta $BD$: $y=a-x$, więc $F=\\left(\\frac{a}{3},\\frac{2a}{3}\\right)$.\n\n$P_{AGF}=\\frac{1}{2}\\left|\\frac{a}{2}\\cdot\\frac{2a}{3}-\\frac{a}{3}\\cdot\\frac{a}{2}\\right|=\\frac{a^2}{12}$.\n\n$P_{ACE}=\\frac{1}{2}\\cdot\\frac{a}{2}\\cdot a=\\frac{a^2}{4}$, więc $P_{CEFG}=\\frac{a^2}{4}-\\frac{a^2}{12}=\\frac{a^2}{6}$."
+}

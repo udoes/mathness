@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-03",
+  "exam": "cke-2025-05-p",
+  "number": "3",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_3 108-2\\log_3 2$ jest równa",
+  "options": [
+    "$3$",
+    "$9$",
+    "$\\log_3 104$",
+    "$2\\log_3 54$"
+  ],
+  "answer": 0,
+  "solution": "$\\log_3 108-\\log_3 4=\\log_3\\frac{108}{4}=\\log_3 27=3$."
+}

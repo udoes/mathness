@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-07",
+  "exam": "cke-2023-05-r",
+  "number": "7",
+  "points": 4,
+  "type": "open",
+  "prompt": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $6$ (podstawa $ABCD$, wierzchołki $E$, $F$, $G$, $H$ leżą odpowiednio nad $A$, $B$, $C$, $D$). Punkt $S$ jest punktem przecięcia przekątnych $AH$ i $DE$ ściany bocznej $ADHE$.\n\nOblicz wysokość trójkąta $SBH$ poprowadzoną z punktu $S$ na bok $BH$ tego trójkąta.",
+  "answer": "$\\sqrt{6}$",
+  "solution": "Przyjmijmy $A=(0,0,0)$, $B=(6,0,0)$, $D=(0,6,0)$, $H=(0,6,6)$. Wtedy $S=(0,3,3)$.\n\n$\\overrightarrow{BS}=(-6,3,3)$, $\\overrightarrow{BH}=(-6,6,6)$, $|BH|=6\\sqrt{3}$.\n\n$\\overrightarrow{BS}\\times\\overrightarrow{BH}=(0,18,-18)$, więc $P_{SBH}=\\frac{1}{2}\\cdot 18\\sqrt{2}=9\\sqrt{2}$.\n\n$h=\\frac{2P}{|BH|}=\\frac{18\\sqrt{2}}{6\\sqrt{3}}=\\sqrt{6}$."
+}

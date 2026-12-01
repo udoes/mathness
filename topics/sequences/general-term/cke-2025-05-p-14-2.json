@@ -1,0 +1,19 @@
+{
+  "id": "cke-2025-05-p-14-2",
+  "exam": "cke-2025-05-p",
+  "number": "14.2",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Ciąg $(a_n)$ jest określony następująco: $a_1=2$ oraz $a_{n+1}=2a_n+1$ dla każdej liczby naturalnej $n\\ge 1$.",
+  "statements": [
+    {
+      "text": "Ciąg $(a_n)$ jest arytmetyczny.",
+      "answer": false
+    },
+    {
+      "text": "Ciąg $(a_n)$ jest geometryczny.",
+      "answer": false
+    }
+  ],
+  "solution": "Pierwsze wyrazy: $2,5,11$. Różnice $3$ i $6$ są różne, więc ciąg nie jest arytmetyczny. Ilorazy $\\frac{5}{2}$ i $\\frac{11}{5}$ są różne, więc nie jest geometryczny."
+}

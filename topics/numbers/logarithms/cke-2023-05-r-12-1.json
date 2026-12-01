@@ -1,0 +1,9 @@
+{
+  "id": "cke-2023-05-r-12-1",
+  "exam": "cke-2023-05-r",
+  "number": "12.1",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Funkcja $f$ jest określona wzorem $f(x)=81^{\\log_3 x}+\\frac{2\\cdot\\log_2\\sqrt{27}\\cdot\\log_3 2}{3}\\cdot x^2-6x$ dla każdej liczby dodatniej $x$.\n\nWykaż, że dla każdej liczby dodatniej $x$ wyrażenie\n\n$$81^{\\log_3 x}+\\frac{2\\cdot\\log_2\\sqrt{27}\\cdot\\log_3 2}{3}\\cdot x^2-6x$$\n\nmożna równoważnie przekształcić do postaci $x^4+x^2-6x$.",
+  "solution": "$81^{\\log_3 x}=\\left(3^{\\log_3 x}\\right)^4=x^4$.\n\n$\\log_2\\sqrt{27}=\\frac{3}{2}\\log_2 3$ oraz $\\log_2 3\\cdot\\log_3 2=1$, więc\n\n$$\\frac{2\\cdot\\frac{3}{2}\\log_2 3\\cdot\\log_3 2}{3}=1$$\n\nZatem wyrażenie jest równe $x^4+x^2-6x$."
+}

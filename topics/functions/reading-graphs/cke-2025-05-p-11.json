@@ -1,0 +1,35 @@
+{
+  "id": "cke-2025-05-p-11",
+  "exam": "cke-2025-05-p",
+  "number": "11",
+  "points": 4,
+  "type": "fill",
+  "prompt": "Funkcja $f$ jest określona następująco:\n\n$$f(x)=\\begin{cases}x+5 & \\text{dla } x\\in[-4,-2]\\\\ 3 & \\text{dla } x\\in(-2,2]\\\\ -3x+9 & \\text{dla } x\\in(2,4)\\end{cases}$$",
+  "blanks": [
+    {
+      "text": "Dziedziną funkcji $f$ jest przedział",
+      "answers": [
+        "[-4,4)"
+      ]
+    },
+    {
+      "text": "Zbiorem wartości funkcji $f$ jest przedział",
+      "answers": [
+        "(-3,3]"
+      ]
+    },
+    {
+      "text": "Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości dodatnie, jest przedział",
+      "answers": [
+        "[-4,3)"
+      ]
+    },
+    {
+      "text": "Zbiorem wszystkich rozwiązań równania $f(x)=3$ jest przedział",
+      "answers": [
+        "[-2,2]"
+      ]
+    }
+  ],
+  "solution": "Dziedzina to suma przedziałów: $[-4,4)$.\n\nNa $[-4,-2]$ wartości od $1$ do $3$, na $(-2,2]$ stale $3$, na $(2,4)$ wartości z przedziału $(-3,3)$. Zbiór wartości: $(-3,3]$.\n\n$-3x+9>0\\Leftrightarrow x<3$, a na pozostałych częściach $f>0$, więc $f(x)>0$ dla $x\\in[-4,3)$.\n\n$x+5=3\\Rightarrow x=-2$, na $(-2,2]$ zawsze $f(x)=3$, a $-3x+9=3$ daje $x=2\\notin(2,4)$. Zatem $x\\in[-2,2]$."
+}

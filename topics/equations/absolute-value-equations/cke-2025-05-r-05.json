@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-05",
+  "exam": "cke-2025-05-r",
+  "number": "5",
+  "points": 4,
+  "type": "open",
+  "prompt": "Rozwiąż nierówność\n\n$$|x-2|-2\\cdot|x+3|<-2$$",
+  "answer": "$x\\in(-\\infty,-10)\\cup\\left(-\\frac{2}{3},+\\infty\\right)$",
+  "solution": "Dla $x<-3$: $2-x+2x+6<-2\\Rightarrow x<-10$.\n\nDla $-3\\le x<2$: $2-x-2x-6<-2\\Rightarrow x>-\\frac{2}{3}$, czyli $x\\in\\left(-\\frac{2}{3},2\\right)$.\n\nDla $x\\ge 2$: $x-2-2x-6<-2\\Rightarrow x>-6$, czyli każde $x\\ge 2$.\n\nOdpowiedź: $x\\in(-\\infty,-10)\\cup\\left(-\\frac{2}{3},+\\infty\\right)$."
+}

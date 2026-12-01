@@ -1,0 +1,9 @@
+{
+  "id": "cke-2023-05-r-05",
+  "exam": "cke-2023-05-r",
+  "number": "5",
+  "points": 3,
+  "type": "proof",
+  "prompt": "Dany jest trójkąt prostokątny $ABC$, w którym $|\\angle ABC|=90^\\circ$ oraz $|\\angle CAB|=60^\\circ$. Punkty $K$ i $L$ leżą na bokach – odpowiednio – $AB$ i $BC$ tak, że $|BK|=|BL|=1$. Odcinek $KL$ przecina wysokość $BD$ tego trójkąta w punkcie $N$, a ponadto $|AD|=2$.\n\nWykaż, że $|ND|=\\sqrt{3}+1$.",
+  "solution": "W trójkącie $ABD$ (kąt prosty przy $D$): $|AB|=\\frac{|AD|}{\\cos 60^\\circ}=4$, $|BD|=|AD|\\operatorname{tg}60^\\circ=2\\sqrt{3}$.\n\nPrzyjmijmy $B=(0,0)$, $A=(0,4)$, $C=(4\\sqrt{3},0)$. Wtedy $K=(0,1)$, $L=(1,0)$, a prosta $KL$: $x+y=1$.\n\n$|AC|=8$, więc $D=A+\\frac{1}{4}\\overrightarrow{AC}=(\\sqrt{3},3)$ i prosta $BD$: $y=\\sqrt{3}x$.\n\n$N$: $x+\\sqrt{3}x=1\\Rightarrow x=\\frac{\\sqrt{3}-1}{2}$. Prosta $BD$ tworzy z osią $Ox$ kąt $60^\\circ$, więc $|BN|=2x=\\sqrt{3}-1$.\n\n$|ND|=|BD|-|BN|=2\\sqrt{3}-\\sqrt{3}+1=\\sqrt{3}+1$."
+}

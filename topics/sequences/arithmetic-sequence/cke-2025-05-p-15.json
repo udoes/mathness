@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-p-15",
+  "exam": "cke-2025-05-p",
+  "number": "15",
+  "points": 3,
+  "type": "open",
+  "prompt": "Wyznacz wartość $m$, dla której trzywyrazowy ciąg\n\n$$\\left(2m+11,\\ m^2+3,\\ 5-m\\right)$$\n\njest arytmetyczny i malejący.",
+  "answer": "$m=\\frac{5}{2}$",
+  "solution": "Warunek ciągu arytmetycznego: $2(m^2+3)=2m+11+5-m\\Rightarrow 2m^2-m-10=0\\Rightarrow m=-2$ lub $m=\\frac{5}{2}$.\n\nDla $m=-2$ ciąg to $(7,7,7)$ – stały. Dla $m=\\frac{5}{2}$: $\\left(16,\\frac{37}{4},\\frac{5}{2}\\right)$ – malejący."
+}

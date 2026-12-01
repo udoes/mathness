@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-09",
+  "exam": "cke-2025-05-r",
+  "number": "9",
+  "points": 5,
+  "type": "open",
+  "prompt": "Rozwiąż równanie\n\n$$3\\cos^2x+\\sqrt{3}\\sin(2x)-3\\sin^2x=0$$\n\nw przedziale $[-\\pi,\\pi]$.",
+  "answer": "$x\\in\\left\\{-\\frac{2\\pi}{3},-\\frac{\\pi}{6},\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right\\}$",
+  "solution": "$3(\\cos^2x-\\sin^2x)+\\sqrt{3}\\sin 2x=3\\cos 2x+\\sqrt{3}\\sin 2x=0$.\n\nGdyby $\\cos 2x=0$, to $\\sin 2x=\\pm 1$ i równanie nie byłoby spełnione. Dzielimy przez $\\cos 2x$: $\\operatorname{tg}2x=-\\sqrt{3}$.\n\n$2x=-\\frac{\\pi}{3}+k\\pi\\Rightarrow x=-\\frac{\\pi}{6}+\\frac{k\\pi}{2}$.\n\nW przedziale $[-\\pi,\\pi]$: $x\\in\\left\\{-\\frac{2\\pi}{3},-\\frac{\\pi}{6},\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right\\}$."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-24",
+  "exam": "cke-2025-05-p",
+  "number": "24",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $P=(0,0)$ leży na okręgu $\\mathcal{O}$ o środku w punkcie $S=(2,4)$.\n\nOkrąg $\\mathcal{O}$ jest określony równaniem",
+  "options": [
+    "$(x-2)^2+(y-4)^2=2\\sqrt{5}$",
+    "$(x-2)^2+(y-4)^2=20$",
+    "$(x+2)^2+(y+4)^2=2\\sqrt{5}$",
+    "$(x+2)^2+(y+4)^2=20$"
+  ],
+  "answer": 1,
+  "solution": "$r^2=|SP|^2=4+16=20$, więc $(x-2)^2+(y-4)^2=20$."
+}

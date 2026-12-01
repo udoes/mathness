@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-05",
+  "exam": "cke-2024-05-p",
+  "number": "5",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdej liczby rzeczywistej $a$ i dla każdej liczby rzeczywistej $b$ wartość wyrażenia $(2a+b)^2-(2a-b)^2$ jest równa wartości wyrażenia",
+  "options": [
+    "$8a^2$",
+    "$8ab$",
+    "$-8ab$",
+    "$2b^2$"
+  ],
+  "answer": 1,
+  "solution": "$(4a^2+4ab+b^2)-(4a^2-4ab+b^2)=8ab$."
+}

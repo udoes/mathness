@@ -1,0 +1,9 @@
+{
+  "id": "cke-2025-05-r-07",
+  "exam": "cke-2025-05-r",
+  "number": "7",
+  "points": 4,
+  "type": "proof",
+  "prompt": "W trapezie $ABCD$ o podstawach $AB$ i $CD$ punkt $E$ jest środkiem ramienia $AD$, a punkt $F$ jest środkiem ramienia $BC$ trapezu. Stosunek pola trapezu $EFCD$ do pola trapezu $ABFE$ jest równy $\\frac{1}{2}$.\n\nWykaż, że $\\frac{|CD|}{|AB|}=\\frac{1}{5}$.",
+  "solution": "Niech $|AB|=a$, $|CD|=c$, $h$ – wysokość trapezu. $EF$ to linia środkowa: $|EF|=\\frac{a+c}{2}$, a oba mniejsze trapezy mają wysokość $\\frac{h}{2}$.\n\n$$\\frac{P_{EFCD}}{P_{ABFE}}=\\frac{c+\\frac{a+c}{2}}{a+\\frac{a+c}{2}}=\\frac{a+3c}{3a+c}=\\frac{1}{2}$$\n\n$2a+6c=3a+c\\Rightarrow a=5c$, czyli $\\frac{|CD|}{|AB|}=\\frac{1}{5}$."
+}

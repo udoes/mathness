@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-04",
+  "exam": "cke-2024-05-p",
+  "number": "4",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\log_{\\sqrt{3}}9$ jest równa",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$9$"
+  ],
+  "answer": 2,
+  "solution": "$\\left(\\sqrt{3}\\right)^4=9$, więc $\\log_{\\sqrt{3}}9=4$."
+}

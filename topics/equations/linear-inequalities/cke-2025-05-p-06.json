@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-06",
+  "exam": "cke-2025-05-p",
+  "number": "6",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich liczb rzeczywistych spełniających nierówność\n\n$$3-2(1-2x)\\ge 2x-17$$\n\njest przedział",
+  "options": [
+    "$(-\\infty,3]$",
+    "$[3,+\\infty)$",
+    "$(-\\infty,-9]$",
+    "$[-9,+\\infty)$"
+  ],
+  "answer": 3,
+  "solution": "$3-2+4x\\ge 2x-17\\Rightarrow 2x\\ge -18\\Rightarrow x\\ge -9$."
+}

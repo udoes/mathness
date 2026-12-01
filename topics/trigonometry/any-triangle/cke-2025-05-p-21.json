@@ -1,0 +1,19 @@
+{
+  "id": "cke-2025-05-p-21",
+  "exam": "cke-2025-05-p",
+  "number": "21",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Dany jest trójkąt $ABC$, w którym $|AB|=11$, $|BC|=12$ oraz $|\\angle ABC|=60^\\circ$.",
+  "statements": [
+    {
+      "text": "Trójkąt $ABC$ jest równoramienny.",
+      "answer": false
+    },
+    {
+      "text": "Pole trójkąta $ABC$ jest równe $33\\sqrt{3}$.",
+      "answer": true
+    }
+  ],
+  "solution": "Z twierdzenia cosinusów: $|AC|^2=121+144-2\\cdot 11\\cdot 12\\cdot\\frac{1}{2}=133$, więc $|AC|=\\sqrt{133}$ – boki $11$, $12$, $\\sqrt{133}$ są różne.\n\n$P=\\frac{1}{2}\\cdot 11\\cdot 12\\cdot\\sin 60^\\circ=33\\sqrt{3}$."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-07",
+  "exam": "cke-2024-05-r",
+  "number": "7",
+  "points": 4,
+  "type": "open",
+  "prompt": "Trzywyrazowy ciąg $(x,y,z)$ jest geometryczny i rosnący. Suma wyrazów tego ciągu jest równa $105$. Liczby $x$, $y$ oraz $z$ są – odpowiednio – pierwszym, drugim oraz szóstym wyrazem ciągu arytmetycznego $(a_n)$, określonego dla każdej liczby naturalnej $n\\ge 1$.\n\nOblicz $x$, $y$ oraz $z$.",
+  "answer": "$x=5$, $y=20$, $z=80$",
+  "solution": "$y=x+r$, $z=x+5r$. Z warunku ciągu geometrycznego: $(x+r)^2=x(x+5r)\\Rightarrow r^2=3xr$.\n\nCiąg jest rosnący, więc $r\\ne 0$ i $r=3x$. Wtedy $y=4x$, $z=16x$.\n\n$x+4x+16x=105\\Rightarrow x=5$, $y=20$, $z=80$."
+}

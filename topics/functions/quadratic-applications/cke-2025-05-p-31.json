@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-p-31",
+  "exam": "cke-2025-05-p",
+  "number": "31",
+  "points": 4,
+  "type": "open",
+  "prompt": "Rozważamy wszystkie prostopadłościany $ABCDEFGH$, w których krawędź $BC$ ma długość $4$ oraz suma długości wszystkich krawędzi wychodzących z wierzchołka $B$ jest równa $15$. Niech $P(x)$ oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości $x$ krawędzi $AB$.\n\nWyznacz wzór i dziedzinę funkcji $P$. Oblicz długość $x$ krawędzi $AB$ tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe.",
+  "answer": "$P(x)=-2x^2+22x+88$, $x\\in(0,11)$, największe pole dla $x=\\frac{11}{2}$",
+  "solution": "Z wierzchołka $B$ wychodzą krawędzie $AB=x$, $BC=4$ i $BF=h$: $x+4+h=15$, więc $h=11-x$, a $x\\in(0,11)$.\n\n$P(x)=2(4x+xh+4h)=2\\left(4x+x(11-x)+44-4x\\right)=-2x^2+22x+88$.\n\nWierzchołek paraboli: $x=\\frac{-22}{-4}=\\frac{11}{2}\\in(0,11)$, a ramiona są skierowane w dół, więc tam jest maksimum."
+}

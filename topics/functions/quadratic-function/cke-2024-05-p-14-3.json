@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-14-3",
+  "exam": "cke-2024-05-p",
+  "number": "14.3",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Parabola, która jest wykresem funkcji kwadratowej $f$, ma wierzchołek w punkcie $(1,9)$ i przecina oś $Ox$ w punktach $(-2,0)$ oraz $(4,0)$.\n\nDla funkcji $f$ prawdziwa jest równość",
+  "options": [
+    "$f(-4)=f(6)$",
+    "$f(-4)=f(5)$",
+    "$f(-4)=f(4)$",
+    "$f(-4)=f(7)$"
+  ],
+  "answer": 0,
+  "solution": "Wykres jest symetryczny względem prostej $x=1$. Punkt symetryczny do $-4$ to $2\\cdot 1-(-4)=6$."
+}

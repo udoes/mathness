@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-13-2",
+  "exam": "cke-2024-05-r",
+  "number": "13.2",
+  "points": 4,
+  "type": "open",
+  "prompt": "Pole $P$ powierzchni całkowitej graniastosłupa prawidłowego trójkątnego w zależności od długości $a$ krawędzi podstawy jest określone wzorem\n\n$$P(a)=\\frac{a^2\\cdot\\sqrt{3}}{2}+\\frac{13824\\sqrt{3}}{a}$$\n\ndla $a\\in\\left(0,8\\sqrt{3}\\right]$.\n\nWyznacz długość krawędzi podstawy tego z rozważanych graniastosłupów, którego pole powierzchni całkowitej jest najmniejsze. Oblicz to najmniejsze pole.",
+  "answer": "$a=8\\sqrt{3}$, $P=1728+96\\sqrt{3}$",
+  "solution": "$$P'(a)=\\sqrt{3}a-\\frac{13824\\sqrt{3}}{a^2}=\\frac{\\sqrt{3}(a^3-13824)}{a^2}$$\n\n$P'(a)=0$ dla $a=24$, ale $24>8\\sqrt{3}$. Na całym przedziale $\\left(0,8\\sqrt{3}\\right]$ pochodna jest ujemna, więc funkcja maleje i najmniejszą wartość osiąga dla $a=8\\sqrt{3}$.\n\n$P(8\\sqrt{3})=\\frac{192\\sqrt{3}}{2}+\\frac{13824\\sqrt{3}}{8\\sqrt{3}}=96\\sqrt{3}+1728$."
+}

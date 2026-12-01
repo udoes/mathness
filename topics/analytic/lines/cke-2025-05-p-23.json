@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-23",
+  "exam": "cke-2025-05-p",
+  "number": "23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ proste $k$ oraz $l$ są określone równaniami $k\\colon y=(m-2)x+5$ oraz $l\\colon y=-4x+(m+3)$.\n\nProste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa",
+  "options": [
+    "$(-4)$",
+    "$(-2)$",
+    "$2$",
+    "$5$"
+  ],
+  "answer": 1,
+  "solution": "$m-2=-4\\Rightarrow m=-2$. Wtedy $k\\colon y=-4x+5$, $l\\colon y=-4x+1$ – różne proste równoległe."
+}

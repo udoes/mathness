@@ -1,0 +1,19 @@
+{
+  "id": "cke-2024-05-p-15",
+  "exam": "cke-2024-05-p",
+  "number": "15",
+  "points": 1,
+  "type": "truefalse",
+  "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n=(-1)^n\\cdot(n-5)$ dla każdej liczby naturalnej $n\\ge 1$.",
+  "statements": [
+    {
+      "text": "Pierwszy wyraz ciągu $(a_n)$ jest dwa razy większy od trzeciego wyrazu tego ciągu.",
+      "answer": true
+    },
+    {
+      "text": "Wszystkie wyrazy ciągu $(a_n)$ są dodatnie.",
+      "answer": false
+    }
+  ],
+  "solution": "$a_1=4$, $a_3=2$ – prawda. $a_2=-3<0$ – fałsz."
+}

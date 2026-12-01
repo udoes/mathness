@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-03",
+  "exam": "cke-2025-05-r",
+  "number": "3",
+  "points": 3,
+  "type": "open",
+  "prompt": "W trójkącie równobocznym $ABC$ punkt $D$ leży na boku $BC$. Stosunek pola trójkąta $ABD$ do pola trójkąta $ADC$ jest równy $\\frac{\\sqrt{3}-1}{2}$.\n\nOblicz miarę kąta $DAC$.",
+  "answer": "$45^\\circ$",
+  "solution": "Trójkąty $ABD$ i $ADC$ mają wspólną wysokość z wierzchołka $A$, więc $\\frac{|BD|}{|DC|}=\\frac{\\sqrt{3}-1}{2}$.\n\nNiech $|\\angle DAC|=\\varphi$, wtedy $|\\angle BAD|=60^\\circ-\\varphi$. Z twierdzenia sinusów w obu trójkątach (wspólny bok $AD$, $|AB|=|AC|$, $\\sin\\angle ADB=\\sin\\angle ADC$):\n\n$$\\frac{|BD|}{|DC|}=\\frac{\\sin(60^\\circ-\\varphi)}{\\sin\\varphi}=\\frac{\\sqrt{3}}{2}\\operatorname{ctg}\\varphi-\\frac{1}{2}$$\n\n$\\frac{\\sqrt{3}}{2}\\operatorname{ctg}\\varphi-\\frac{1}{2}=\\frac{\\sqrt{3}-1}{2}\\Rightarrow\\operatorname{ctg}\\varphi=1\\Rightarrow\\varphi=45^\\circ$."
+}

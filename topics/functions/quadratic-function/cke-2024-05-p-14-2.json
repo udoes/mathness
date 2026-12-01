@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-14-2",
+  "exam": "cke-2024-05-p",
+  "number": "14.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Parabola, która jest wykresem funkcji kwadratowej $f$, ma wierzchołek w punkcie $(1,9)$ i przecina oś $Ox$ w punktach $(-2,0)$ oraz $(4,0)$.\n\nFunkcja kwadratowa $f$ jest określona wzorem",
+  "options": [
+    "$f(x)=-(x+1)^2-9$",
+    "$f(x)=-(x-1)^2+9$",
+    "$f(x)=-(x-1)^2-9$",
+    "$f(x)=-(x+1)^2+9$"
+  ],
+  "answer": 1,
+  "solution": "Postać kanoniczna: $f(x)=a(x-1)^2+9$. Z $f(4)=0$: $9a+9=0$, $a=-1$."
+}

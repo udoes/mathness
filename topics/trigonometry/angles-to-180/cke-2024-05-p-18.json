@@ -1,0 +1,35 @@
+{
+  "id": "cke-2024-05-p-18",
+  "exam": "cke-2024-05-p",
+  "number": "18",
+  "points": 2,
+  "type": "truefalse",
+  "prompt": "Kąt $\\alpha$ spełnia warunki: $\\operatorname{tg}\\alpha=-3$ oraz $90^\\circ<\\alpha<180^\\circ$.",
+  "statements": [
+    {
+      "text": "$\\sin\\alpha<0$",
+      "answer": false
+    },
+    {
+      "text": "$\\sin\\alpha\\cdot\\cos\\alpha<0$",
+      "answer": true
+    },
+    {
+      "text": "$\\sin\\alpha\\cdot\\cos\\alpha>0$",
+      "answer": false
+    },
+    {
+      "text": "$\\cos\\alpha>0$",
+      "answer": false
+    },
+    {
+      "text": "$\\sin\\alpha=-\\frac{1}{3}\\cos\\alpha$",
+      "answer": false
+    },
+    {
+      "text": "$\\sin\\alpha=-3\\cos\\alpha$",
+      "answer": true
+    }
+  ],
+  "solution": "Dla kąta rozwartego $\\sin\\alpha>0$ i $\\cos\\alpha<0$, więc $\\sin\\alpha\\cdot\\cos\\alpha<0$.\n\n$\\operatorname{tg}\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}=-3$, czyli $\\sin\\alpha=-3\\cos\\alpha$."
+}

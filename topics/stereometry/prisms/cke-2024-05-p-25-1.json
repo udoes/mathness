@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-25-1",
+  "exam": "cke-2024-05-p",
+  "number": "25.1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Wysokość graniastosłupa prawidłowego sześciokątnego jest równa $6$. Pole podstawy tego graniastosłupa jest równe $15\\sqrt{3}$.\n\nPole jednej ściany bocznej tego graniastosłupa jest równe",
+  "options": [
+    "$36\\sqrt{10}$",
+    "$60$",
+    "$6\\sqrt{10}$",
+    "$360$"
+  ],
+  "answer": 2,
+  "solution": "$6\\cdot\\frac{a^2\\sqrt{3}}{4}=15\\sqrt{3}\\Rightarrow a^2=10\\Rightarrow a=\\sqrt{10}$. Ściana boczna: $6\\sqrt{10}$."
+}

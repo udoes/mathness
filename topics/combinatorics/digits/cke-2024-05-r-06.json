@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-06",
+  "exam": "cke-2024-05-r",
+  "number": "6",
+  "points": 3,
+  "type": "open",
+  "prompt": "Rozważamy wszystkie liczby naturalne, w których zapisie dziesiętnym nie powtarza się jakakolwiek cyfra oraz dokładnie trzy cyfry są nieparzyste i dokładnie dwie cyfry są parzyste.\n\nOblicz, ile jest wszystkich takich liczb.",
+  "answer": "$11\\,040$",
+  "solution": "To liczby pięciocyfrowe. Wybór cyfr: $\\binom{5}{3}\\cdot\\binom{5}{2}=100$ zestawów, każdy można ustawić na $5!=120$ sposobów: $12\\,000$ ciągów.\n\nOdrzucamy ciągi zaczynające się od $0$: zestawów z zerem jest $\\binom{5}{3}\\cdot\\binom{4}{1}=40$, a ustawień z zerem na początku $4!=24$, czyli $960$.\n\n$12\\,000-960=11\\,040$."
+}

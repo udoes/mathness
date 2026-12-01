@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-10",
+  "exam": "cke-2024-05-p",
+  "number": "10",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W październiku 2022 roku założono dwa sady, w których posadzono łącznie $1960$ drzew. Po roku stwierdzono, że uschło $5\\%$ drzew w pierwszym sadzie i $10\\%$ drzew w drugim sadzie. Uschnięte drzewa usunięto, a nowych nie dosadzano. Liczba drzew, które pozostały w drugim sadzie, stanowiła $60\\%$ liczby drzew, które pozostały w pierwszym sadzie. Niech $x$ oraz $y$ oznaczają liczby drzew posadzonych – odpowiednio – w pierwszym i drugim sadzie.\n\nUkładem równań, którego poprawne rozwiązanie prowadzi do obliczenia liczb $x$ i $y$, jest",
+  "options": [
+    "$\\begin{cases}x+y=1960\\\\ 0{,}6\\cdot 0{,}95x=0{,}9y\\end{cases}$",
+    "$\\begin{cases}x+y=1960\\\\ 0{,}95x=0{,}6\\cdot 0{,}9y\\end{cases}$",
+    "$\\begin{cases}x+y=1960\\\\ 0{,}05x=0{,}6\\cdot 0{,}1y\\end{cases}$",
+    "$\\begin{cases}x+y=1960\\\\ 0{,}4\\cdot 0{,}95x=0{,}9y\\end{cases}$"
+  ],
+  "answer": 0,
+  "solution": "W pierwszym sadzie zostało $0{,}95x$ drzew, w drugim $0{,}9y$. Warunek zadania: $0{,}9y=0{,}6\\cdot 0{,}95x$."
+}

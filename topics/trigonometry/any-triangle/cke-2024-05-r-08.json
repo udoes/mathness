@@ -1,0 +1,9 @@
+{
+  "id": "cke-2024-05-r-08",
+  "exam": "cke-2024-05-r",
+  "number": "8",
+  "points": 4,
+  "type": "proof",
+  "prompt": "Dany jest trójkąt $ABC$, który nie jest równoramienny. W tym trójkącie miara kąta $ABC$ jest dwa razy większa od miary kąta $BAC$.\n\nWykaż, że długości boków tego trójkąta spełniają warunek\n\n$$|AC|^2=|BC|^2+|AB|\\cdot|BC|$$",
+  "solution": "Niech $|\\angle BAC|=\\alpha$, $|\\angle ABC|=2\\alpha$, $|\\angle ACB|=180^\\circ-3\\alpha$. Z twierdzenia sinusów: $|BC|=2R\\sin\\alpha$, $|AC|=2R\\sin 2\\alpha$, $|AB|=2R\\sin 3\\alpha$.\n\n$$|AC|^2-|BC|^2=4R^2(\\sin^2 2\\alpha-\\sin^2\\alpha)=4R^2\\sin 3\\alpha\\sin\\alpha=|AB|\\cdot|BC|$$\n\nSkorzystaliśmy z tożsamości $\\sin^2x-\\sin^2y=\\sin(x+y)\\sin(x-y)$."
+}

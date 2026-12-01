@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-23",
+  "exam": "cke-2024-05-p",
+  "number": "23",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ proste $k$ oraz $l$ są określone równaniami $k$: $y=(m+1)x+7$ oraz $l$: $y=-2x+7$.\n\nProste $k$ oraz $l$ są prostopadłe, gdy liczba $m$ jest równa",
+  "options": [
+    "$\\left(-\\frac{1}{2}\\right)$",
+    "$\\frac{1}{2}$",
+    "$(-3)$",
+    "$1$"
+  ],
+  "answer": 0,
+  "solution": "$(m+1)\\cdot(-2)=-1\\Rightarrow m+1=\\frac{1}{2}\\Rightarrow m=-\\frac{1}{2}$."
+}

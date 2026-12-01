@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-08",
+  "exam": "cke-2025-05-r",
+  "number": "8",
+  "points": 5,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są okręgi $\\mathcal{O}_1$ oraz $\\mathcal{O}_2$ o równaniach:\n\n$\\mathcal{O}_1$: $(x-1)^2+(y+3)^2=5$\n\n$\\mathcal{O}_2$: $(x-2)^2+(y-4)^2=45$\n\nTe okręgi przecinają się w punktach $A$ oraz $B$. Punkt $A$ ma pierwszą współrzędną dodatnią. Punkt $M$ spełnia warunek $\\overrightarrow{AM}=-2\\cdot\\overrightarrow{BM}$.\n\nOblicz współrzędne punktów $A$, $B$ oraz $M$.",
+  "answer": "$A=\\left(\\frac{16}{5},-\\frac{13}{5}\\right)$, $B=(-1,-2)$, $M=\\left(\\frac{2}{5},-\\frac{11}{5}\\right)$",
+  "solution": "Po rozwinięciu: $x^2+y^2-2x+6y+5=0$ oraz $x^2+y^2-4x-8y-25=0$. Odejmujemy: $2x+14y+30=0$, czyli $x=-7y-15$.\n\nPodstawiamy do $\\mathcal{O}_1$: $(-7y-16)^2+(y+3)^2=5\\Rightarrow 5y^2+23y+26=0\\Rightarrow y=-2$ lub $y=-\\frac{13}{5}$.\n\n$A=\\left(\\frac{16}{5},-\\frac{13}{5}\\right)$, $B=(-1,-2)$.\n\n$M-A=-2(M-B)\\Rightarrow M=\\frac{A+2B}{3}=\\left(\\frac{2}{5},-\\frac{11}{5}\\right)$."
+}

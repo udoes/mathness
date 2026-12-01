@@ -1,0 +1,9 @@
+{
+  "id": "cke-2024-05-r-13-1",
+  "exam": "cke-2024-05-r",
+  "number": "13.1",
+  "points": 2,
+  "type": "proof",
+  "prompt": "Rozważamy wszystkie graniastosłupy prawidłowe trójkątne o objętości $3456$, których krawędź podstawy ma długość nie większą niż $8\\sqrt{3}$.\n\nWykaż, że pole $P$ powierzchni całkowitej graniastosłupa w zależności od długości $a$ krawędzi podstawy graniastosłupa jest określone wzorem\n\n$$P(a)=\\frac{a^2\\cdot\\sqrt{3}}{2}+\\frac{13824\\sqrt{3}}{a}$$",
+  "solution": "Pole podstawy: $\\frac{a^2\\sqrt{3}}{4}$. Z objętości: $H=\\frac{3456\\cdot 4}{a^2\\sqrt{3}}=\\frac{13824}{a^2\\sqrt{3}}$.\n\n$$P(a)=2\\cdot\\frac{a^2\\sqrt{3}}{4}+3aH=\\frac{a^2\\sqrt{3}}{2}+\\frac{41472}{a\\sqrt{3}}=\\frac{a^2\\sqrt{3}}{2}+\\frac{13824\\sqrt{3}}{a}$$"
+}

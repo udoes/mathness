@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-03",
+  "exam": "cke-2024-05-r",
+  "number": "3",
+  "points": 3,
+  "type": "open",
+  "prompt": "W pewnym zakładzie mleczarskim śmietana produkowana jest w $200$-gramowych opakowaniach. Prawdopodobieństwo zdarzenia, że w losowo wybranym opakowaniu śmietana zawiera mniej niż $36\\%$ tłuszczu, jest równe $0{,}01$. Kontroli poddajemy $10$ losowo wybranych opakowań ze śmietaną.\n\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że wśród opakowań poddanych tej kontroli będzie co najwyżej jedno opakowanie ze śmietaną, która zawiera mniej niż $36\\%$ tłuszczu. Wynik zapisz w postaci ułamka dziesiętnego w zaokrągleniu do części tysięcznych.",
+  "answer": "$0{,}996$",
+  "solution": "Schemat Bernoulliego: $n=10$, $p=0{,}01$.\n\n$$P=(0{,}99)^{10}+\\binom{10}{1}\\cdot 0{,}01\\cdot(0{,}99)^9=(0{,}99)^9\\cdot(0{,}99+0{,}1)=(0{,}99)^9\\cdot 1{,}09\\approx 0{,}996$$"
+}

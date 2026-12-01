@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-08",
+  "exam": "cke-2025-05-p",
+  "number": "8",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dla każdej liczby rzeczywistej $x$ różnej od $(-2)$ oraz różnej od $0$ wartość wyrażenia $\\frac{x^2+x}{x^2+4x+4}\\cdot\\frac{x+2}{x}$ jest równa wartości wyrażenia",
+  "options": [
+    "$\\frac{x+2}{4x+4}$",
+    "$\\frac{x+1}{4x+5}$",
+    "$\\frac{x+1}{x+2}$",
+    "$\\frac{2x}{x+2}$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac{x(x+1)}{(x+2)^2}\\cdot\\frac{x+2}{x}=\\frac{x+1}{x+2}$."
+}

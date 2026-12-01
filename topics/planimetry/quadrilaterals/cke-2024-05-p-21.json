@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-21",
+  "exam": "cke-2024-05-p",
+  "number": "21",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dany jest równoległobok o bokach długości $3$ i $4$ oraz o kącie między nimi o mierze $120^\\circ$.\n\nPole tego równoległoboku jest równe",
+  "options": [
+    "$12$",
+    "$12\\sqrt{3}$",
+    "$6$",
+    "$6\\sqrt{3}$"
+  ],
+  "answer": 3,
+  "solution": "$P=3\\cdot 4\\cdot\\sin 120^\\circ=12\\cdot\\frac{\\sqrt{3}}{2}=6\\sqrt{3}$."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-08",
+  "exam": "cke-2023-05-r",
+  "number": "8",
+  "points": 4,
+  "type": "open",
+  "prompt": "Czworokąt $ABCD$, w którym $|BC|=4$ i $|CD|=5$, jest opisany na okręgu. Przekątna $AC$ tego czworokąta tworzy z bokiem $BC$ kąt o mierze $60^\\circ$, natomiast z bokiem $AB$ – kąt ostry, którego sinus jest równy $\\frac{1}{4}$.\n\nOblicz obwód czworokąta $ABCD$.",
+  "answer": "$16\\sqrt{3}+10$",
+  "solution": "W trójkącie $ABC$: $|\\angle ACB|=60^\\circ$, $\\sin\\angle BAC=\\frac{1}{4}$. Z twierdzenia sinusów:\n\n$$|AB|=\\frac{|BC|\\cdot\\sin 60^\\circ}{\\sin\\angle BAC}=\\frac{4\\cdot\\frac{\\sqrt{3}}{2}}{\\frac{1}{4}}=8\\sqrt{3}$$\n\nCzworokąt jest opisany na okręgu, więc $|AB|+|CD|=|BC|+|AD|$, a obwód to $2(|AB|+|CD|)=2(8\\sqrt{3}+5)=16\\sqrt{3}+10$."
+}

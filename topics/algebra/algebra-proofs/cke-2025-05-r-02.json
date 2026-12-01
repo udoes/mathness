@@ -1,0 +1,9 @@
+{
+  "id": "cke-2025-05-r-02",
+  "exam": "cke-2025-05-r",
+  "number": "2",
+  "points": 3,
+  "type": "proof",
+  "prompt": "Wykaż, że dla każdej dodatniej liczby rzeczywistej $a$ i dla każdej dodatniej liczby rzeczywistej $b$ takich, że $b\\ne\\frac{1}{2}a$, prawdziwa jest nierówność\n\n$$(a+2b)^3>8a^2b+16ab^2$$",
+  "solution": "$(a+2b)^3-8a^2b-16ab^2=a^3+6a^2b+12ab^2+8b^3-8a^2b-16ab^2=a^3-2a^2b-4ab^2+8b^3$.\n\n$$a^2(a-2b)-4b^2(a-2b)=(a-2b)(a^2-4b^2)=(a-2b)^2(a+2b)$$\n\nPonieważ $b\\ne\\frac{1}{2}a$, to $(a-2b)^2>0$, a $a+2b>0$. Zatem różnica jest dodatnia, co kończy dowód."
+}

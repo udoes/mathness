@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-11",
+  "exam": "cke-2024-05-r",
+  "number": "11",
+  "points": 5,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ środek $S$ okręgu o promieniu $\\sqrt{5}$ leży na prostej o równaniu $y=x+1$. Przez punkt $A=(1,2)$, którego odległość od punktu $S$ jest większa od $\\sqrt{5}$, poprowadzono dwie proste styczne do tego okręgu w punktach – odpowiednio – $B$ i $C$. Pole czworokąta $ABSC$ jest równe $15$.\n\nOblicz współrzędne punktu $S$. Rozważ wszystkie przypadki.",
+  "answer": "$S=(6,7)$ lub $S=(-4,-3)$",
+  "solution": "Czworokąt $ABSC$ składa się z dwóch przystających trójkątów prostokątnych o przyprostokątnych $|AB|$ i $r=\\sqrt{5}$, więc $P=|AB|\\cdot\\sqrt{5}=15$ i $|AB|=3\\sqrt{5}$.\n\n$|AS|^2=|AB|^2+r^2=45+5=50$.\n\n$S=(s,s+1)$: $(s-1)^2+(s-1)^2=50\\Rightarrow(s-1)^2=25\\Rightarrow s=6$ lub $s=-4$."
+}

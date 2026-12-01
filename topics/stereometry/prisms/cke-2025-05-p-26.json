@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-26",
+  "exam": "cke-2025-05-p",
+  "number": "26",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Objętość sześcianu jest równa $729$.\n\nDługość przekątnej tego sześcianu jest równa",
+  "options": [
+    "$9\\sqrt{3}$",
+    "$9\\sqrt{2}$",
+    "$3\\sqrt{3}$",
+    "$3\\sqrt{2}$"
+  ],
+  "answer": 0,
+  "solution": "$a^3=729\\Rightarrow a=9$, przekątna: $a\\sqrt{3}=9\\sqrt{3}$."
+}

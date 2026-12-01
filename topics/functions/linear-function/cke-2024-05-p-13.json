@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-13",
+  "exam": "cke-2024-05-p",
+  "number": "13",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcje liniowe $f$ oraz $g$, określone wzorami $f(x)=3x+6$ oraz $g(x)=ax+7$, mają to samo miejsce zerowe.\n\nWspółczynnik $a$ we wzorze funkcji $g$ jest równy",
+  "options": [
+    "$\\left(-\\frac{7}{2}\\right)$",
+    "$\\left(-\\frac{2}{7}\\right)$",
+    "$\\frac{2}{7}$",
+    "$\\frac{7}{2}$"
+  ],
+  "answer": 3,
+  "solution": "Miejsce zerowe $f$: $x=-2$. $g(-2)=-2a+7=0\\Rightarrow a=\\frac{7}{2}$."
+}

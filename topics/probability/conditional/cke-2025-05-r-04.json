@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-04",
+  "exam": "cke-2025-05-r",
+  "number": "4",
+  "points": 3,
+  "type": "open",
+  "prompt": "Doświadczenie losowe polega na czterokrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek.\n\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że otrzymamy co najmniej jeden raz sześć oczek, pod warunkiem że otrzymamy dokładnie dwa razy pięć oczek.",
+  "answer": "$\\frac{9}{25}$",
+  "solution": "$B$ – dokładnie dwa razy pięć oczek: $|B|=\\binom{4}{2}\\cdot 5^2=150$.\n\n$A\\cap B$ – dokładnie dwie piątki i co najmniej jedna szóstka. Na pozostałych dwóch miejscach są wyniki z $\\{1,2,3,4,6\\}$, ale nie oba różne od $6$: $5^2-4^2=9$. Zatem $|A\\cap B|=6\\cdot 9=54$.\n\n$P(A|B)=\\frac{54}{150}=\\frac{9}{25}$."
+}

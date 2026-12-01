@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-p-24",
+  "exam": "cke-2024-05-p",
+  "number": "24",
+  "points": 2,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest równoległobok $ABCD$, w którym $A=(-2,6)$ oraz $B=(10,2)$. Przekątne $AC$ oraz $BD$ tego równoległoboku przecinają się w punkcie $P=(6,7)$.\n\nOblicz długość boku $BC$ tego równoległoboku.",
+  "answer": "$|BC|=\\sqrt{52}=2\\sqrt{13}$",
+  "solution": "Przekątne równoległoboku dzielą się na połowy, więc $P$ jest środkiem $AC$: $C=2P-A=(14,8)$.\n\n$|BC|=\\sqrt{(14-10)^2+(8-2)^2}=\\sqrt{52}=2\\sqrt{13}$."
+}

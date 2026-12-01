@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-01",
+  "exam": "cke-2024-05-r",
+  "number": "1",
+  "points": 2,
+  "type": "open",
+  "prompt": "W chwili początkowej ($t=0$) filiżanka z gorącą kawą znajduje się w pokoju, a temperatura tej kawy jest równa $80^\\circ\\text{C}$. Temperatura w pokoju (temperatura otoczenia) jest stała i równa $20^\\circ\\text{C}$. Temperatura $T$ tej kawy zmienia się w czasie zgodnie z zależnością\n\n$$T(t)=(T_p-T_z)\\cdot k^{-t}+T_z\\quad\\text{dla}\\quad t\\ge 0$$\n\ngdzie $t$ to czas w minutach, $T_p$ – temperatura początkowa kawy, $T_z$ – temperatura otoczenia, $k$ – stała charakterystyczna dla danej cieczy.\n\nPo $10$ minutach kawa ostygła do temperatury $65^\\circ\\text{C}$.\n\nOblicz temperaturę tej kawy po następnych pięciu minutach. Wynik podaj w stopniach Celsjusza, w zaokrągleniu do jedności.",
+  "answer": "$59^\\circ\\text{C}$",
+  "solution": "$T(t)=60\\cdot k^{-t}+20$. Z warunku $T(10)=65$: $60\\cdot k^{-10}=45$, czyli $k^{-10}=\\frac{3}{4}$.\n\n$$T(15)=60\\cdot\\left(k^{-10}\\right)^{\\frac{3}{2}}+20=60\\cdot\\frac{3}{4}\\cdot\\frac{\\sqrt{3}}{2}+20=\\frac{45\\sqrt{3}}{2}+20\\approx 59$$"
+}

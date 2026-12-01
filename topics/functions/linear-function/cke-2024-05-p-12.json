@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-12",
+  "exam": "cke-2024-05-p",
+  "number": "12",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x)=(-2k+3)x+k-1$, gdzie $k\\in\\mathbb{R}$.\n\nFunkcja $f$ jest malejąca dla każdej liczby $k$ należącej do przedziału",
+  "options": [
+    "$(-\\infty,1)$",
+    "$\\left(-\\infty,-\\frac{3}{2}\\right)$",
+    "$(1,+\\infty)$",
+    "$\\left(\\frac{3}{2},+\\infty\\right)$"
+  ],
+  "answer": 3,
+  "solution": "$-2k+3<0\\Leftrightarrow k>\\frac{3}{2}$."
+}

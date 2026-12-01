@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-22",
+  "exam": "cke-2024-05-p",
+  "number": "22",
+  "points": 1,
+  "type": "choice",
+  "prompt": "W trójkącie $ABC$, wpisanym w okrąg o środku w punkcie $S$, kąt $ACB$ ma miarę $42^\\circ$.\n\nMiara kąta ostrego $BAS$ jest równa",
+  "options": [
+    "$42^\\circ$",
+    "$45^\\circ$",
+    "$48^\\circ$",
+    "$69^\\circ$"
+  ],
+  "answer": 2,
+  "solution": "Kąt środkowy $ASB$ ma miarę $2\\cdot 42^\\circ=84^\\circ$. Trójkąt $ASB$ jest równoramienny, więc $|\\angle BAS|=\\frac{180^\\circ-84^\\circ}{2}=48^\\circ$."
+}

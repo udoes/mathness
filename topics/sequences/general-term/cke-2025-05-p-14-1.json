@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-14-1",
+  "exam": "cke-2025-05-p",
+  "number": "14.1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Ciąg $(a_n)$ jest określony następująco: $a_1=2$ oraz $a_{n+1}=2a_n+1$ dla każdej liczby naturalnej $n\\ge 1$.\n\nTrzeci wyraz ciągu $(a_n)$ jest równy",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$11$"
+  ],
+  "answer": 3,
+  "solution": "$a_2=2\\cdot 2+1=5$, $a_3=2\\cdot 5+1=11$."
+}

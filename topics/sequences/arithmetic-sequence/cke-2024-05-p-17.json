@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-p-17",
+  "exam": "cke-2024-05-p",
+  "number": "17",
+  "points": 2,
+  "type": "open",
+  "prompt": "Ciąg arytmetyczny $(a_n)$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Trzeci wyraz tego ciągu jest równy $(-1)$, a suma piętnastu początkowych kolejnych wyrazów tego ciągu jest równa $(-165)$.\n\nOblicz różnicę tego ciągu.",
+  "answer": "$r=-2$",
+  "solution": "$S_{15}=\\frac{2a_1+14r}{2}\\cdot 15=15(a_1+7r)=-165$, więc $a_1+7r=-11$. Z $a_3$: $a_1+2r=-1$.\n\nOdejmujemy: $5r=-10$, $r=-2$."
+}

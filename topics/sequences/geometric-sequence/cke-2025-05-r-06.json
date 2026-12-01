@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-06",
+  "exam": "cke-2025-05-r",
+  "number": "6",
+  "points": 4,
+  "type": "open",
+  "prompt": "Ciąg $(a_n)$, określony dla każdej liczby naturalnej $n\\ge 1$, jest geometryczny i zbieżny. W tym ciągu $a_1+a_3=20$ i $a_1^2+a_3^2=328$.\n\nOblicz sumę wszystkich wyrazów tego ciągu. Rozważ wszystkie przypadki.",
+  "answer": "$27$ lub $\\frac{27}{2}$",
+  "solution": "$(a_1+a_3)^2=a_1^2+a_3^2+2a_1a_3\\Rightarrow 400=328+2a_1a_3\\Rightarrow a_1a_3=36$.\n\n$a_1$ i $a_3$ są rozwiązaniami $t^2-20t+36=0$, czyli $\\{a_1,a_3\\}=\\{2,18\\}$.\n\nDla $a_1=2$, $a_3=18$: $q^2=9$, ciąg nie jest zbieżny. Dla $a_1=18$, $a_3=2$: $q^2=\\frac{1}{9}$, $q=\\pm\\frac{1}{3}$.\n\n$q=\\frac{1}{3}$: $S=\\frac{18}{1-\\frac{1}{3}}=27$. $q=-\\frac{1}{3}$: $S=\\frac{18}{1+\\frac{1}{3}}=\\frac{27}{2}$."
+}

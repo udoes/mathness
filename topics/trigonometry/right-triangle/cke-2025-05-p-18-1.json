@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-18-1",
+  "exam": "cke-2025-05-p",
+  "number": "18.1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dany jest trójkąt prostokątny $ABC$, w którym bok $BC$ jest przeciwprostokątną, przyprostokątna $AB$ ma długość $6$, a środkowa $CD$ ma długość $5$. Oznaczmy kąt $ADC$ przez $\\alpha$.\n\nTangens kąta $\\alpha$ jest równy",
+  "options": [
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{4}{3}$"
+  ],
+  "answer": 3,
+  "solution": "$D$ jest środkiem $AB$, więc $|AD|=3$. Kąt przy $A$ jest prosty: $|AC|=\\sqrt{25-9}=4$, $\\operatorname{tg}\\alpha=\\frac{4}{3}$."
+}

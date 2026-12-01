@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-r-12-2",
+  "exam": "cke-2025-05-r",
+  "number": "12.2",
+  "points": 4,
+  "type": "open",
+  "prompt": "Objętość $V$ stożka, jako funkcja wysokości $h$ stożka, wyraża się wzorem\n\n$$V(h)=\\frac{\\pi}{3}\\cdot\\frac{25h^3}{h^2-25}$$\n\ndla $h\\in(5,+\\infty)$.\n\nWyznacz wysokość tego z rozważanych stożków, którego objętość jest najmniejsza. Oblicz tę najmniejszą objętość.",
+  "answer": "$h=5\\sqrt{3}$, $V=\\frac{125\\sqrt{3}}{2}\\pi$",
+  "solution": "$$V'(h)=\\frac{25\\pi}{3}\\cdot\\frac{3h^2(h^2-25)-2h\\cdot h^3}{(h^2-25)^2}=\\frac{25\\pi}{3}\\cdot\\frac{h^2(h^2-75)}{(h^2-25)^2}$$\n\n$V'(h)=0$ dla $h=5\\sqrt{3}$. Dla $h\\in(5,5\\sqrt{3})$ pochodna jest ujemna, a dla $h>5\\sqrt{3}$ dodatnia, więc to minimum.\n\n$V(5\\sqrt{3})=\\frac{\\pi}{3}\\cdot\\frac{25\\cdot 375\\sqrt{3}}{50}=\\frac{125\\sqrt{3}}{2}\\pi$."
+}

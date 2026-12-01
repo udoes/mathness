@@ -1,0 +1,25 @@
+{
+  "id": "cke-2025-05-p-30",
+  "exam": "cke-2025-05-p",
+  "number": "30",
+  "points": 2,
+  "type": "fill",
+  "prompt": "Klasa maturalna liczy $24$ uczniów. Wyniki sprawdzianu z matematyki: ocenę $1$ otrzymał $1$ uczeń, ocenę $2$ – $3$ uczniów, ocenę $3$ – $4$ uczniów, ocenę $4$ – $4$ uczniów, ocenę $5$ – $5$ uczniów, a ocenę $6$ – $7$ uczniów.",
+  "blanks": [
+    {
+      "text": "Mediana ocen uzyskanych z tego sprawdzianu jest równa",
+      "answers": [
+        "4,5",
+        "4.5",
+        "9/2"
+      ]
+    },
+    {
+      "text": "Dominanta ocen uzyskanych z tego sprawdzianu jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "Uporządkowane oceny: na miejscach $1$–$12$ są oceny od $1$ do $4$, a $13$. ocena to $5$. Mediana to średnia $12.$ i $13.$ wyniku: $\\frac{4+5}{2}=4{,}5$.\n\nNajczęściej występuje ocena $6$ (7 razy) – to dominanta."
+}

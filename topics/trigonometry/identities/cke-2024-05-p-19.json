@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-19",
+  "exam": "cke-2024-05-p",
+  "number": "19",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Liczba $\\sin^3 20^\\circ+\\cos^2 20^\\circ\\cdot\\sin 20^\\circ$ jest równa",
+  "options": [
+    "$\\cos 20^\\circ$",
+    "$\\sin 20^\\circ$",
+    "$\\operatorname{tg}20^\\circ$",
+    "$\\sin 20^\\circ\\cdot\\cos 20^\\circ$"
+  ],
+  "answer": 1,
+  "solution": "$\\sin 20^\\circ\\left(\\sin^2 20^\\circ+\\cos^2 20^\\circ\\right)=\\sin 20^\\circ$."
+}

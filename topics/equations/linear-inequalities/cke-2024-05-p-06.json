@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-06",
+  "exam": "cke-2024-05-p",
+  "number": "6",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich rozwiązań nierówności\n\n$$1-\\frac{3}{2}x<\\frac{2}{3}-x$$\n\njest przedział",
+  "options": [
+    "$\\left(-\\infty,-\\frac{2}{3}\\right)$",
+    "$\\left(-\\infty,\\frac{2}{3}\\right)$",
+    "$\\left(-\\frac{2}{3},+\\infty\\right)$",
+    "$\\left(\\frac{2}{3},+\\infty\\right)$"
+  ],
+  "answer": 3,
+  "solution": "$1-\\frac{2}{3}<\\frac{3}{2}x-x\\Rightarrow\\frac{1}{3}<\\frac{1}{2}x\\Rightarrow x>\\frac{2}{3}$."
+}

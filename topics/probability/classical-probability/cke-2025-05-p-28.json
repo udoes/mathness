@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-28",
+  "exam": "cke-2025-05-p",
+  "number": "28",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry. Zdarzenie $A$ polega na tym, że suma liczb wyrzuconych oczek będzie równa $11$.\n\nPrawdopodobieństwo zdarzenia $A$ jest równe",
+  "options": [
+    "$\\frac{1}{36}$",
+    "$\\frac{6}{36}$",
+    "$\\frac{11}{36}$",
+    "$\\frac{2}{36}$"
+  ],
+  "answer": 3,
+  "solution": "Sprzyjają wyniki $(5,6)$ i $(6,5)$: $P(A)=\\frac{2}{36}$."
+}

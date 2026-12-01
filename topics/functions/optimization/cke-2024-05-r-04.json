@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-r-04",
+  "exam": "cke-2024-05-r",
+  "number": "4",
+  "points": 3,
+  "type": "open",
+  "prompt": "Funkcja $f$ jest określona wzorem\n\n$$f(x)=\\frac{x^3-3x+2}{x}$$\n\ndla każdej liczby rzeczywistej $x$ różnej od zera. W kartezjańskim układzie współrzędnych $(x,y)$ punkt $P$, o pierwszej współrzędnej równej $2$, należy do wykresu funkcji $f$. Prosta o równaniu $y=ax+b$ jest styczna do wykresu funkcji $f$ w punkcie $P$.\n\nOblicz współczynniki $a$ oraz $b$ w równaniu tej stycznej.",
+  "answer": "$a=\\frac{7}{2}$, $b=-5$",
+  "solution": "$f(x)=x^2-3+\\frac{2}{x}$, więc $f(2)=2$ i $P=(2,2)$.\n\n$f'(x)=2x-\\frac{2}{x^2}$, $a=f'(2)=4-\\frac{1}{2}=\\frac{7}{2}$.\n\n$2=\\frac{7}{2}\\cdot 2+b\\Rightarrow b=-5$."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-07",
+  "exam": "cke-2024-05-p",
+  "number": "7",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Równanie $\\frac{x+1}{(x+2)(x-3)}=0$ w zbiorze liczb rzeczywistych",
+  "options": [
+    "nie ma rozwiązania",
+    "ma dokładnie jedno rozwiązanie: $(-1)$",
+    "ma dokładnie dwa rozwiązania: $(-2)$ oraz $3$",
+    "ma dokładnie trzy rozwiązania: $(-1)$, $(-2)$ oraz $3$"
+  ],
+  "answer": 1,
+  "solution": "Ułamek jest równy zero, gdy licznik jest zerem, a mianownik nie: $x=-1$ (dla $x=-1$ mianownik jest równy $-4\\ne 0$)."
+}

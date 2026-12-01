@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-02",
+  "exam": "cke-2023-05-r",
+  "number": "2",
+  "points": 3,
+  "type": "open",
+  "prompt": "Tomek i Romek postanowili rozegrać między sobą pięć partii szachów. Prawdopodobieństwo wygrania pojedynczej partii przez Tomka jest równe $\\frac{1}{4}$.\n\nOblicz prawdopodobieństwo wygrania przez Tomka co najmniej czterech z pięciu partii. Wynik podaj w postaci ułamka zwykłego nieskracalnego.",
+  "answer": "$\\frac{1}{64}$",
+  "solution": "Schemat Bernoulliego: $n=5$, $p=\\frac{1}{4}$.\n\n$$P=\\binom{5}{4}\\left(\\frac{1}{4}\\right)^4\\cdot\\frac{3}{4}+\\left(\\frac{1}{4}\\right)^5=\\frac{15}{1024}+\\frac{1}{1024}=\\frac{16}{1024}=\\frac{1}{64}$$"
+}

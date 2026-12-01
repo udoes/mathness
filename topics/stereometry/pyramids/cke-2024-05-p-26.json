@@ -1,0 +1,17 @@
+{
+  "id": "cke-2024-05-p-26",
+  "exam": "cke-2024-05-p",
+  "number": "26",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Ostrosłup $F_1$ jest podobny do ostrosłupa $F_2$. Objętość ostrosłupa $F_1$ jest równa $64$. Objętość ostrosłupa $F_2$ jest równa $512$.",
+  "blanks": [
+    {
+      "text": "Stosunek pola powierzchni całkowitej ostrosłupa $F_2$ do pola powierzchni całkowitej ostrosłupa $F_1$ jest równy",
+      "answers": [
+        "4"
+      ]
+    }
+  ],
+  "solution": "Stosunek objętości to $k^3=\\frac{512}{64}=8$, więc skala podobieństwa $k=2$, a stosunek pól $k^2=4$."
+}

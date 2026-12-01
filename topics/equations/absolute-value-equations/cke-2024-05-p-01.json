@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-01",
+  "exam": "cke-2024-05-p",
+  "number": "1",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Zbiorem wszystkich liczb rzeczywistych spełniających nierówność $|x-1|\\ge 3$ jest",
+  "options": [
+    "$[-2,4]$",
+    "$(-\\infty,-2]\\cup[4,+\\infty)$",
+    "$(-2,4)$",
+    "$(-\\infty,-2)\\cup(4,+\\infty)$"
+  ],
+  "answer": 1,
+  "solution": "$x-1\\ge 3$ lub $x-1\\le -3$, czyli $x\\ge 4$ lub $x\\le -2$."
+}

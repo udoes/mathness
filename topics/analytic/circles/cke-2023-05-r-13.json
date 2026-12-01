@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-13",
+  "exam": "cke-2023-05-r",
+  "number": "13",
+  "points": 6,
+  "type": "open",
+  "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ prosta $l$ o równaniu $x-y-2=0$ przecina parabolę o równaniu $y=4x^2-7x+1$ w punktach $A$ oraz $B$. Odcinek $AB$ jest średnicą okręgu $\\mathcal{O}$. Punkt $C$ leży na okręgu $\\mathcal{O}$ nad prostą $l$, a kąt $BAC$ jest ostry i ma miarę $\\alpha$ taką, że $\\operatorname{tg}\\alpha=\\frac{1}{3}$.\n\nOblicz współrzędne punktu $C$.",
+  "answer": "$C=\\left(\\frac{11}{10},-\\frac{3}{10}\\right)$",
+  "solution": "$x-2=4x^2-7x+1\\Rightarrow 4x^2-8x+3=0\\Rightarrow x=\\frac{1}{2}$ lub $x=\\frac{3}{2}$. $A=\\left(\\frac{1}{2},-\\frac{3}{2}\\right)$, $B=\\left(\\frac{3}{2},-\\frac{1}{2}\\right)$, $|AB|=\\sqrt{2}$.\n\n$AB$ jest średnicą, więc $|\\angle ACB|=90^\\circ$ i $|AC|=|AB|\\cos\\alpha=\\sqrt{2}\\cdot\\frac{3}{\\sqrt{10}}=\\frac{3}{\\sqrt{5}}$.\n\nProsta $l$ tworzy z osią $Ox$ kąt $45^\\circ$. Punkt $C$ leży nad $l$, więc $\\overrightarrow{AC}$ tworzy z osią $Ox$ kąt $45^\\circ+\\alpha$: $\\cos(45^\\circ+\\alpha)=\\frac{1}{\\sqrt{5}}$, $\\sin(45^\\circ+\\alpha)=\\frac{2}{\\sqrt{5}}$.\n\n$C=A+\\frac{3}{\\sqrt{5}}\\left(\\frac{1}{\\sqrt{5}},\\frac{2}{\\sqrt{5}}\\right)=\\left(\\frac{11}{10},-\\frac{3}{10}\\right)$."
+}

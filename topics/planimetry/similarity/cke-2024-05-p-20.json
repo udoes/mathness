@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-20",
+  "exam": "cke-2024-05-p",
+  "number": "20",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dany jest trójkąt $KLM$, w którym $|KM|=a$, $|LM|=b$ oraz $a\\ne b$. Dwusieczna kąta $KML$ przecina bok $KL$ w punkcie $N$ takim, że $|KN|=c$, $|NL|=d$ oraz $|MN|=e$.\n\nW trójkącie $KLM$ prawdziwa jest równość",
+  "options": [
+    "$a\\cdot b=c\\cdot d$",
+    "$a\\cdot d=b\\cdot c$",
+    "$a\\cdot c=b\\cdot d$",
+    "$a\\cdot b=e\\cdot e$"
+  ],
+  "answer": 1,
+  "solution": "Z twierdzenia o dwusiecznej: $\\frac{|KN|}{|NL|}=\\frac{|KM|}{|LM|}$, czyli $\\frac{c}{d}=\\frac{a}{b}$, więc $a\\cdot d=b\\cdot c$."
+}

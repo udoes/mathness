@@ -1,0 +1,16 @@
+{
+  "id": "cke-2025-05-p-18-2",
+  "exam": "cke-2025-05-p",
+  "number": "18.2",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Dany jest trójkąt prostokątny $ABC$, w którym bok $BC$ jest przeciwprostokątną, przyprostokątna $AB$ ma długość $6$, a środkowa $CD$ ma długość $5$. Oznaczmy kąt $ABC$ przez $\\beta$.\n\nSinus kąta $\\beta$ jest równy",
+  "options": [
+    "$\\frac{2}{\\sqrt{13}}$",
+    "$\\frac{3}{\\sqrt{13}}$",
+    "$\\frac{5}{2\\sqrt{13}}$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 0,
+  "solution": "$|AD|=3$, $|AC|=4$, $|BC|=\\sqrt{36+16}=2\\sqrt{13}$. $\\sin\\beta=\\frac{4}{2\\sqrt{13}}=\\frac{2}{\\sqrt{13}}$."
+}

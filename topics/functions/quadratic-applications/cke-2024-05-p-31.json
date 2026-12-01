@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-p-31",
+  "exam": "cke-2024-05-p",
+  "number": "31",
+  "points": 4,
+  "type": "open",
+  "prompt": "W schronisku dla zwierząt, na płaskiej powierzchni, należy zbudować ogrodzenie z siatki wydzielające trzy identyczne wybiegi o wspólnych ścianach wewnętrznych. Podstawą każdego wybiegu jest prostokąt o wymiarach $x$ na $y$, a wybiegi stoją obok siebie wzdłuż boku $y$ – razem tworzą prostokąt $x$ na $3y$ podzielony dwiema ściankami długości $x$. Do wykonania ogrodzenia należy zużyć $36$ metrów bieżących siatki.\n\nOblicz wymiary $x$ oraz $y$ jednego wybiegu, przy których suma pól podstaw tych trzech wybiegów będzie największa. Pomiń szerokość wejścia na każdy z wybiegów.",
+  "answer": "$x=4{,}5$ m, $y=3$ m",
+  "solution": "Siatka: $4x+6y=36$, więc $y=6-\\frac{2}{3}x$, gdzie $x\\in(0,9)$.\n\n$P(x)=3xy=3x\\left(6-\\frac{2}{3}x\\right)=-2x^2+18x$.\n\nMaksimum w wierzchołku: $x=\\frac{18}{4}=4{,}5$, wtedy $y=6-3=3$."
+}

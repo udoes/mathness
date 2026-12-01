@@ -1,0 +1,17 @@
+{
+  "id": "cke-2025-05-p-12-3",
+  "exam": "cke-2025-05-p",
+  "number": "12.3",
+  "points": 1,
+  "type": "fill",
+  "prompt": "Wierzchołek paraboli, która jest wykresem funkcji kwadratowej $f$, ma współrzędne $(3,6)$, a parabola przecina oś $Oy$ w punkcie $(0,3)$. Funkcja $g$ jest określona dla każdej liczby rzeczywistej $x$ wzorem $g(x)=f(x)-3$. Liczby $x_1$ oraz $x_2$ są różnymi miejscami zerowymi funkcji $g$.",
+  "blanks": [
+    {
+      "text": "Suma $x_1+x_2$ jest równa",
+      "answers": [
+        "6"
+      ]
+    }
+  ],
+  "solution": "Wykres $g$ to wykres $f$ przesunięty o $3$ w dół, więc ma tę samą oś symetrii $x=3$. Miejsca zerowe leżą symetrycznie względem niej: $x_1+x_2=2\\cdot 3=6$ (są to $0$ i $6$)."
+}

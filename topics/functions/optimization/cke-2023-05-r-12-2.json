@@ -1,0 +1,10 @@
+{
+  "id": "cke-2023-05-r-12-2",
+  "exam": "cke-2023-05-r",
+  "number": "12.2",
+  "points": 4,
+  "type": "open",
+  "prompt": "Funkcja $f$ jest określona wzorem $f(x)=x^4+x^2-6x$ dla każdej liczby dodatniej $x$.\n\nOblicz najmniejszą wartość funkcji $f$.",
+  "answer": "$-4$",
+  "solution": "$f'(x)=4x^3+2x-6=2(x-1)(2x^2+2x+3)$.\n\nCzynnik $2x^2+2x+3$ jest zawsze dodatni ($\\Delta<0$), więc $f'(x)<0$ dla $x\\in(0,1)$ i $f'(x)>0$ dla $x>1$.\n\nNajmniejsza wartość: $f(1)=1+1-6=-4$."
+}

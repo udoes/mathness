@@ -1,0 +1,10 @@
+{
+  "id": "cke-2024-05-p-09",
+  "exam": "cke-2024-05-p",
+  "number": "9",
+  "points": 3,
+  "type": "open",
+  "prompt": "Rozwiąż równanie\n\n$$x^3-2x^2-3x+6=0$$",
+  "answer": "$x\\in\\left\\{-\\sqrt{3},\\sqrt{3},2\\right\\}$",
+  "solution": "$x^2(x-2)-3(x-2)=(x-2)(x^2-3)=0$.\n\n$x=2$ lub $x^2=3$, czyli $x=\\sqrt{3}$ lub $x=-\\sqrt{3}$."
+}

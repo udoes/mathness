@@ -1,0 +1,9 @@
+{
+  "id": "cke-2023-05-r-04",
+  "exam": "cke-2023-05-r",
+  "number": "4",
+  "points": 3,
+  "type": "proof",
+  "prompt": "Liczby rzeczywiste $x$ oraz $y$ spełniają jednocześnie równanie $x+y=4$ i nierówność $x^3-x^2y\\le xy^2-y^3$.\n\nWykaż, że $x=2$ oraz $y=2$.",
+  "solution": "Przenosimy wszystko na lewą stronę: $x^3+y^3-x^2y-xy^2\\le 0$.\n\n$$x^3+y^3-xy(x+y)=(x+y)(x^2-xy+y^2-xy)=(x+y)(x-y)^2$$\n\nDla $x+y=4$: $4(x-y)^2\\le 0$, więc $(x-y)^2=0$ i $x=y$. Z $x+y=4$ mamy $x=y=2$."
+}

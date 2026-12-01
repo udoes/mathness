@@ -1,0 +1,10 @@
+{
+  "id": "cke-2025-05-p-12-1",
+  "exam": "cke-2025-05-p",
+  "number": "12.1",
+  "points": 2,
+  "type": "open",
+  "prompt": "Wierzchołek paraboli, która jest wykresem funkcji kwadratowej $f$, ma współrzędne $(3,6)$. Ta parabola przecina oś $Oy$ w punkcie o współrzędnych $(0,3)$.\n\nWyznacz wzór funkcji $f$ w postaci kanonicznej.",
+  "answer": "$f(x)=-\\frac{1}{3}(x-3)^2+6$",
+  "solution": "$f(x)=a(x-3)^2+6$. Z $f(0)=3$: $9a+6=3$, więc $a=-\\frac{1}{3}$."
+}

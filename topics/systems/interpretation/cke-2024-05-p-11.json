@@ -1,0 +1,16 @@
+{
+  "id": "cke-2024-05-p-11",
+  "exam": "cke-2024-05-p",
+  "number": "11",
+  "points": 1,
+  "type": "choice",
+  "prompt": "Interpretacją geometryczną pewnego układu równań są dwie różne proste równoległe, które są wykresami funkcji malejących.\n\nTym układem równań może być",
+  "options": [
+    "$\\begin{cases}y=-\\frac{3}{2}x+3\\\\ y=-\\frac{3}{2}x-1\\end{cases}$",
+    "$\\begin{cases}y=\\frac{3}{2}x+3\\\\ y=-\\frac{2}{3}x-1\\end{cases}$",
+    "$\\begin{cases}y=\\frac{3}{2}x+3\\\\ y=\\frac{3}{2}x-1\\end{cases}$",
+    "$\\begin{cases}y=-\\frac{3}{2}x-3\\\\ y=\\frac{3}{2}x+1\\end{cases}$"
+  ],
+  "answer": 0,
+  "solution": "Proste równoległe mają równe współczynniki kierunkowe, a funkcje malejące – ujemne. Tylko w układzie A obie proste mają współczynnik $-\\frac{3}{2}$ i różne wyrazy wolne."
+}
